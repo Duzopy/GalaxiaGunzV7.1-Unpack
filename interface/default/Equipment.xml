@@ -1,0 +1,962 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<XML ID="Equipment">
+	<Schema xmlns="MaietData" xmlns:dt="MaietDataTypes" />
+
+<!--
+   Lugar       : Equipament   
+   Last Update : 27/12/2017
+   Editor      : Pedro Gonzalez
+   Gunz        : GalaxiaGunz
+-->
+
+
+<!-- FRAME : Equipment 화면 구성 -->
+	<FRAME item="Equipment">
+      <FRAMELOOK>DefaultFrameLook</FRAMELOOK>
+      <BOUNDS>
+              <X>0</X>
+             <Y>0</Y>
+              <W>700</W>
+              <H>550</H>
+      </BOUNDS>
+      <ALIGN>
+              <HALIGN>center</HALIGN>
+              <VALIGN>center</VALIGN>
+      </ALIGN>
+      <VISIBLE>TRUE</VISIBLE>
+      <RESIZABLE>false</RESIZABLE>
+      <TEXT></TEXT>
+    </FRAME> 
+
+	<!-- Picture : 상단 바탕화면 이미지 -->
+	<PICTURE item="Equip_Background" parent="Equipment">
+		<BOUNDS>
+			<X>0</X>
+			<Y>0</Y>
+			<W>700</W>
+			<H>550</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>GalaxiaShop.png</BITMAP>
+	</PICTURE>
+
+	<!-- CHARACTERVIEW : 캐릭터 뷰 -->
+	<CHARACTERVIEW item="EquipmentInformation" parent="Equipment">
+		<BOUNDS>
+			<X>-30</X>
+			<Y>95</Y>
+			<W>460</W>
+			<H>420</H>
+		</BOUNDS>
+		<STRETCH/>
+		<VISIBLEEQUIPMENT>true</VISIBLEEQUIPMENT>
+	</CHARACTERVIEW>
+	
+	<!-- Label : 장비 정보 표시 -->
+	<LABEL item="Equip_Message" parent="Equipment">
+		<FONT>FONTa9b</FONT>
+		<TEXTCOLOR>
+			<R>210</R>
+			<G>210</G>
+			<B>210</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>38</X>
+			<Y>75</Y>
+			<W>380</W>
+			<H>20</H>
+		</BOUNDS>
+		<TEXT>Equipment</TEXT>
+	</LABEL>
+
+	<!-- Picture : 장비 프레임 이미지 출력 -->
+	<PICTURE item ="Equip_Frame" parent="Equipment">
+		<BOUNDS>
+			<X>285</X>
+			<Y>133</Y>
+			<W>404</W>
+			<H>364</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>framepanel.tga</BITMAP>
+	</PICTURE>
+	
+	<!-- Picture : 탭 라밸 이미지 출력 -->
+	<PICTURE item ="Equip_TabLabel" parent="Equipment">
+		<BOUNDS>
+			<X>285</X>
+			<Y>53</Y>
+			<W>404</W>
+			<H>80</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>framepaneltab1.tga</BITMAP>
+	</PICTURE>
+
+	<!-- BMBUTTON : 내 장비 탭 버튼 -->
+	<BMBUTTON item="Equipment_CharacterTab" parent="Equipment">
+		<BOUNDS>
+			<X>309</X>
+			<Y>59</Y>
+			<W>98</W>
+			<H>23</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP type="up">equip_myequip_off.tga</BITMAP>
+		<BITMAP type="over">equip_myequip_on.tga</BITMAP>
+		<BITMAP type="down">equip_myequip_on.tga</BITMAP>
+	</BMBUTTON>		
+	
+	<!-- Picture : 내 장비 프레임 탭 라벨 -->
+	<PICTURE item ="Equipment_FrameTabLabel1" parent="Equipment">
+		<BOUNDS>
+			<X>309</X>
+			<Y>59</Y>
+			<W>98</W>
+			<H>23</H>
+		</BOUNDS>
+		<STRETCH/>
+		<VISIBLE>false</VISIBLE>
+		<BITMAP>equip_myequip_on.tga</BITMAP>
+	</PICTURE>
+
+	<!-- BMBUTTON : 중앙은행 탭 버튼 -->
+	<BMBUTTON item="Equipment_AccountTab" parent="Equipment">
+		<BOUNDS>
+			<X>400</X>
+			<Y>59</Y>
+			<W>98</W>
+			<H>23</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP type="up">equip_centralbank_off.tga</BITMAP>
+		<BITMAP type="over">equip_centralbank_on.tga</BITMAP>
+		<BITMAP type="down">equip_centralbank_on.tga</BITMAP>
+	</BMBUTTON>
+
+	<!-- Picture : 중앙은행 탭 라벨 출력 -->
+	<PICTURE item ="Equipment_FrameTabLabel2" parent="Equipment">
+		<BOUNDS>
+			<X>400</X>
+			<Y>59</Y>
+			<W>98</W>
+			<H>23</H>
+		</BOUNDS>
+		<STRETCH/>
+		<VISIBLE>false</VISIBLE>
+		<BITMAP>equip_centralbank_on.tga</BITMAP>
+	</PICTURE>
+
+	<!-- EQUIPMENTLISTBOX : 내 장비 목록 -->
+	<EQUIPMENTLISTBOX item="EquipmentList" parent="Equipment">
+		<LISTBOXLOOK>EquipListBoxLook</LISTBOXLOOK>
+		<ARROWLOOK>CustomtArrowLook</ARROWLOOK>
+		<THUMBLOOK>CustomThumbLook</THUMBLOOK>
+		<BOUNDS>
+			<X>308</X>
+			<Y>135</Y>
+			<W>370</W>
+			<H>260</H>
+		</BOUNDS>
+		<STRETCH/>
+		<NUMCOLUMN>2</NUMCOLUMN>
+	</EQUIPMENTLISTBOX>
+	
+	<!-- LABEL : 장비 종류 -->
+	<LABEL item="lavel" parent="Equipment">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>309</X>
+			<Y>98</Y>
+			<W>100</W>
+			<H>25</H>
+		</BOUNDS>
+		<TEXT>STR:UI_EQUIPMENT_01</TEXT> <!-- 장비 종류 :  -->
+	</LABEL>
+		
+	<!-- COMBOBOX : 종류별로 보기 -->
+	<COMBOBOX item="Equip_AllEquipmentFilter" parent="Equipment">
+		<BUTTONLOOK>ListBoxButtonLook</BUTTONLOOK>
+		<LISTBOXLOOK>CustomListBoxLook</LISTBOXLOOK>
+		<FONT>FONTa9</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<TEXTALIGN>
+				<HALIGN>right</HALIGN>
+				<VALIGN>center</VALIGN>
+		</TEXTALIGN>
+		<BOUNDS>
+				<X>354</X>
+				<Y>98</Y>
+				<W>170</W>
+				<H>25</H>
+		</BOUNDS>
+		<LISTITEM selected="true">STR:UI_EQUIPMENT_LIST_01_01</LISTITEM> <!--    모든 장비 보기 -->
+		<LISTITEM>STR:UI_EQUIPMENT_LIST_01_02</LISTITEM>					<!--	머리 -->
+		<LISTITEM>STR:UI_EQUIPMENT_LIST_01_03</LISTITEM>					<!--	상의 -->
+		<LISTITEM>STR:UI_EQUIPMENT_LIST_01_04</LISTITEM>					<!--	장갑 -->
+		<LISTITEM>STR:UI_EQUIPMENT_LIST_01_05</LISTITEM>					<!--	하의 -->
+		<LISTITEM>STR:UI_EQUIPMENT_LIST_01_06</LISTITEM>					<!--	신발 -->
+		<LISTITEM>STR:UI_EQUIPMENT_LIST_01_07</LISTITEM>					<!--	반지 -->
+		<LISTITEM>STR:UI_EQUIPMENT_LIST_01_09</LISTITEM>					<!--	아바타 -->
+		<LISTITEM>STR:UI_EQUIPMENT_LIST_01_10</LISTITEM>					<!--	근거리 무기 -->
+		<LISTITEM>STR:UI_EQUIPMENT_LIST_01_11</LISTITEM>					<!--	원거리 무기 -->
+		<LISTITEM>STR:UI_EQUIPMENT_LIST_01_12</LISTITEM>					<!--	전투 보조 아이템 -->
+		<LISTITEM>STR:UI_EQUIPMENT_LIST_01_15</LISTITEM>
+		<LISTITEM>STR:UI_EQUIPMENT_LIST_01_17</LISTITEM>					<!--	퀘스트 아이템 -->
+		<LISTITEM>STR:UI_EQUIPMENT_LIST_01_20</LISTITEM>
+		<LISTITEM>STR:UI_EQUIPMENT_LIST_01_21</LISTITEM>
+			
+		<ITEMHEIGHT>18</ITEMHEIGHT>
+		<DROPSIZE>400</DROPSIZE>
+	</COMBOBOX>
+
+	<!-- LABEL : 장비 종류 -->
+	<LABEL item="label_subfilter" parent="Equipment">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>530</X>
+			<Y>98</Y>
+			<W>120</W>
+			<H>25</H>
+		</BOUNDS>
+		<TEXT>SFilter:</TEXT>
+	</LABEL>
+	
+	<!-- COMBOBOX : 종류별로 보기 -->
+	<COMBOBOX item="Equip_AllEquipmentSubFilter" parent="Equipment">
+		<BUTTONLOOK>ListBoxButtonLook</BUTTONLOOK>
+		<LISTBOXLOOK>CustomListBoxLook</LISTBOXLOOK>
+		<FONT>FONTa9</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<TEXTALIGN>
+			<HALIGN>center</HALIGN>
+			<VALIGN>center</VALIGN>
+		</TEXTALIGN>
+		<BOUNDS>
+			<X>580</X>
+			<Y>98</Y>
+			<W>100</W>
+			<H>25</H>
+		</BOUNDS>
+		<LISTITEM selected="true">Select</LISTITEM>
+		<ITEMHEIGHT>18</ITEMHEIGHT>
+		<DROPSIZE>200</DROPSIZE>
+	</COMBOBOX>
+
+	<!-- EQUIPMENTLISTBOX : 중앙 은행 장비 목록 -->
+	<EQUIPMENTLISTBOX item="AccountItemList" parent="Equipment">
+		<LISTBOXLOOK>EquipListBoxLook</LISTBOXLOOK>
+		<ARROWLOOK>CustomtArrowLook</ARROWLOOK>
+		<THUMBLOOK>CustomThumbLook</THUMBLOOK>
+		<BOUNDS>
+			<X>308</X>
+			<Y>135</Y>
+			<W>370</W>
+			<H>253</H>
+		</BOUNDS>
+		<STRETCH/>
+		<NUMCOLUMN>2</NUMCOLUMN>
+	</EQUIPMENTLISTBOX>
+	
+ 	<!-- BMBUTTON : 장비 구입 버튼 -->
+	<BMBUTTON item="SwitchViewCaller" parent="Equipment">
+		<BOUNDS>
+			<X>305</X>
+			<Y>415</Y>
+			<W>82</W>
+			<H>25</H>
+		</BOUNDS>
+		<STRETCH/>
+		<TOOLTIP>Switch View</TOOLTIP>
+		<BITMAP type="up">shop_eye_off.png</BITMAP>
+		<BITMAP type="over">shop_eye_on.png</BITMAP>
+		<BITMAP type="down">shop_eye_on.png</BITMAP>
+	</BMBUTTON>
+
+	<!-- BUTTON : 장비 장착하기 버튼 -->
+	<BUTTON item="Equip" parent="Equipment">
+		<BUTTONLOOK>DefaultButtonLook</BUTTONLOOK>
+		<BOUNDS>
+			<X>381</X>
+			<Y>412</Y>
+			<W>60</W>
+			<H>28</H>
+		</BOUNDS>
+		<STRETCH/>
+		<DEFAULTKEY>ENTER</DEFAULTKEY>
+		<TEXT>STR:UI_EQUIPMENT_02</TEXT> <!-- 장착 -->
+	</BUTTON>
+
+	<!-- BUTTON : 장비 장착하기 버튼 -->
+	<BUTTON item="TakeOffAllItemsCaller" parent="Equipment">
+		<BUTTONLOOK>DefaultButtonLook</BUTTONLOOK>
+		<BOUNDS>
+			<X>572</X>
+			<Y>412</Y>
+			<W>100</W>
+			<H>30</H>
+		</BOUNDS>
+		<STRETCH/>
+		<TEXT>STR:UI_EQUIPMENT_20</TEXT> <!-- 장착 -->
+	</BUTTON>	
+
+	<!-- BUTTON : 중앙은행으로 보내기 버튼 -->
+	<BUTTON item="SendAccountItemBtn" parent="Equipment">
+		<BUTTONLOOK>DefaultButtonLook</BUTTONLOOK>
+		<BOUNDS>
+			<X>442</X>
+			<Y>412</Y>
+			<W>130</W>
+			<H>28</H>
+		</BOUNDS>
+		<STRETCH/>
+		<TEXT>STR:UI_EQUIPMENT_03</TEXT> <!-- 중앙은행에 보냄 -->
+	</BUTTON>	
+
+	<!-- BUTTON : 장비 가져오기 버튼 -->
+	<BUTTON item="BringAccountItemBtn" parent="Equipment">
+		<BUTTONLOOK>DefaultButtonLook</BUTTONLOOK>
+		<BOUNDS>
+			<X>442</X>
+			<Y>412</Y>
+			<W>130</W>
+			<H>28</H>
+		</BOUNDS>
+		<STRETCH/>
+		<DEFAULTKEY>ENTER</DEFAULTKEY>
+		<TEXT>STR:UI_EQUIPMENT_04</TEXT> <!-- 내 장비로 가져오기 -->
+	</BUTTON>	
+
+	<!-- TEXTAREA : 캐릭터 정보 표시 (1단)-->
+	<TEXTAREA item="Equip_MyInfo1" parent="Equipment">
+		<BOUNDS>
+			<X>313</X>
+			<Y>459</Y>
+			<W>140</W>
+			<H>48</H>
+		</BOUNDS>
+		<VISIBLE>true</VISIBLE>
+		<EDITABLE>false</EDITABLE>
+	</TEXTAREA>
+	
+	<!-- TEXTAREA : 캐릭터 정보 표시 (2단)-->
+	<TEXTAREA item="Equip_MyInfo2" parent="Equipment">
+		<BOUNDS>
+			<X>445</X>
+			<Y>459</Y>
+			<W>140</W>
+			<H>48</H>
+		</BOUNDS>
+		<VISIBLE>true</VISIBLE>
+		<EDITABLE>false</EDITABLE>
+	</TEXTAREA>
+	
+	<!-- TEXTAREA : 캐릭터 정보 표시 (3단)-->
+	<TEXTAREA item="Equip_MyInfo3" parent="Equipment">
+		<BOUNDS>
+			<X>539</X>
+			<Y>459</Y>
+			<W>140</W>
+			<H>48</H>
+		</BOUNDS>
+		<VISIBLE>true</VISIBLE>
+		<EDITABLE>false</EDITABLE>
+	</TEXTAREA>
+	
+	<TEXTAREA item="Equip_MyInfo4" parent="Equipment">
+		<BOUNDS>
+			<X>646</X>
+			<Y>505</Y>
+			<W>140</W>
+			<H>48</H>
+		</BOUNDS>
+		<VISIBLE>true</VISIBLE>
+		<EDITABLE>false</EDITABLE>
+	</TEXTAREA>
+	
+	<!-- TEXTAREA : 장비 설명 -->
+	<TEXTAREA item="Equip_ItemDescription" parent="Equipment">
+		<BOUNDS>
+			<X>0</X>
+			<Y>0</Y>
+			<W>280</W>
+			<H>260</H>
+		</BOUNDS>
+		<VISIBLE>false</VISIBLE>
+		<EDITABLE>false</EDITABLE>
+	</TEXTAREA>
+	
+<!-- 장비 리스트 -->
+	<FRAME item="Equip_MyEquipListFrame" parent="Equipment">
+		<FRAMELOOK>NullFrameLook</FRAMELOOK>
+		<BOUNDS>
+			<X>5</X>
+			<Y>94</Y>
+			<W>300</W>
+			<H>450</H>
+		</BOUNDS>
+		<TEXT></TEXT>
+		<TITLEBAR>false</TITLEBAR>
+		<RESIZABLE>false</RESIZABLE>
+		<MOVABLE>false</MOVABLE>
+		<FOCUSABLE>false</FOCUSABLE>
+		<VISIBLE>true</VISIBLE>
+	</FRAME>
+
+	<!-- BMBUTTON : 장착된 장비 탭 버튼 -->
+	<BMBUTTON item="Equip_ArmorEquipmentTab" parent="Equip_MyEquipListFrame">
+		<BOUNDS>
+			<X>2</X>
+			<Y>26</Y>
+			<W>27</W>
+			<H>20</H>
+		</BOUNDS>
+		<STRETCH/>
+		<PUSHBUTTON/>
+		<GROUP>ArmorWeaponTabEquipDlg</GROUP>
+		<TOOLTIP>STR:UI_SHOP_24</TOOLTIP>
+		<BITMAP type="up">equiptab_armor_off.tga</BITMAP>
+		<BITMAP type="over">equiptab_armor_over.tga</BITMAP>
+		<BITMAP type="down">equiptab_armor_on.tga</BITMAP>
+	</BMBUTTON>
+
+	<BMBUTTON item="Equip_WeaponEquipmentTab" parent="Equip_MyEquipListFrame">
+		<BOUNDS>
+			<X>32</X>
+			<Y>26</Y>
+			<W>27</W>
+			<H>20</H>
+		</BOUNDS>
+		<STRETCH/>
+		<PUSHBUTTON/>
+		<SETCHECK/>
+		<GROUP>ArmorWeaponTabEquipDlg</GROUP>
+		<TOOLTIP>STR:UI_SHOP_25</TOOLTIP>
+		<BITMAP type="up">equiptab_weapon_off.tga</BITMAP>
+		<BITMAP type="over">equiptab_weapon_over.tga</BITMAP>
+		<BITMAP type="down">equiptab_weapon_on.tga</BITMAP>
+	</BMBUTTON>
+	
+	<BMBUTTON item="Equip_MiscEquipmentTab" parent="Equip_MyEquipListFrame">
+		<BOUNDS>
+			<X>62</X>
+			<Y>26</Y>
+			<W>27</W>
+			<H>20</H>
+		</BOUNDS>
+		<STRETCH/>
+		<PUSHBUTTON/>
+		<SETCHECK/>
+		<GROUP>ArmorWeaponTabEquipDlg</GROUP>
+		<TOOLTIP>Misc. Equipment</TOOLTIP>
+		<BITMAP type="up">m_off.png</BITMAP>
+		<BITMAP type="over">m_on.png</BITMAP>
+		<BITMAP type="down">m_on.png</BITMAP>
+	</BMBUTTON>	
+
+	<!-- Picture : 리스트 프레임 배경 이미지(Close) - 일반 아이템일 경우 -->
+	<PICTURE item="Equip_ArmorBGListFrameClose" parent="Equip_MyEquipListFrame">
+		<BOUNDS>
+			<X>2</X>
+			<Y>46</Y>
+			<W>72</W>
+			<H>396</H>
+		</BOUNDS>
+		<STRETCH/>
+		<VISIBLE>false</VISIBLE>
+		<BITMAP>listframeclose.tga</BITMAP>
+	</PICTURE>
+
+	<!-- Picture : 리스트 프레임 배경 이미지(Open) - 일반 아이템일 경우 -->
+	<PICTURE item="Equip_ArmorBGListFrameOpen" parent="Equip_MyEquipListFrame">
+		<BOUNDS>
+			<X>2</X>
+			<Y>46</Y>
+			<W>265</W>
+			<H>396</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>listframeopen.tga</BITMAP>
+	</PICTURE>
+
+	<!-- Picture : 리스트 프레임 배경 이미지(Close) - 캡슐 아이템일 경우 -->
+	<PICTURE item="Equip_WeaponBGListFrameClose" parent="Equip_MyEquipListFrame">
+		<BOUNDS>
+			<X>2</X>
+			<Y>46</Y>
+			<W>72</W>
+			<H>396</H>
+		</BOUNDS>
+		<STRETCH/>
+		<VISIBLE>false</VISIBLE>
+		<BITMAP>listframeclose.tga</BITMAP>
+	</PICTURE>
+
+	<!-- Picture : 리스트 프레임 배경 이미지(Open) - 캡슐 아이템일 경우 -->
+	<PICTURE item="Equip_WeaponBGListFrameOpen" parent="Equip_MyEquipListFrame">
+		<BOUNDS>
+			<X>2</X>
+			<Y>46</Y>
+			<W>265</W>
+			<H>396</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>listframeopen.tga</BITMAP>
+	</PICTURE>
+	
+	<!-- Picture : 리스트 프레임 배경 이미지(Close) - 캡슐 아이템일 경우 -->
+	<PICTURE item="Equip_MiscBGListFrameClose" parent="Equip_MyEquipListFrame">
+		<BOUNDS>
+			<X>2</X>
+			<Y>46</Y>
+			<W>72</W>
+			<H>396</H>
+		</BOUNDS>
+		<STRETCH/>
+		<VISIBLE>false</VISIBLE>
+		<BITMAP>listframeclose.tga</BITMAP>
+	</PICTURE>
+	<!-- Picture : 리스트 프레임 배경 이미지(Open) - 캡슐 아이템일 경우 -->
+	<PICTURE item="Equip_MiscBGListFrameOpen" parent="Equip_MyEquipListFrame">
+		<BOUNDS>
+			<X>2</X>
+			<Y>46</Y>
+			<W>265</W>
+			<H>396</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>listframeopen.tga</BITMAP>
+	</PICTURE>	
+
+	<!-- ITEMSLOT : 머리 -->
+	<ITEMSLOT item="Equip_EquipmentSlot_Head" parent="Equip_MyEquipListFrame" parts="head">
+		<BOUNDS>
+			<X>10</X>
+			<Y>52</Y>
+			<W>220</W>
+			<H>40</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>slot_empty.tga</BITMAP>			
+	</ITEMSLOT>
+
+	<!-- ITEMSLOT : 가슴 -->
+	<ITEMSLOT item="Equip_EquipmentSlot_Chest" parent="Equip_MyEquipListFrame" parts="chest">
+		<BOUNDS>
+			<X>10</X>
+			<Y>95</Y>
+			<W>220</W>
+			<H>40</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>slot_empty.tga</BITMAP>	
+	</ITEMSLOT>
+
+	<!-- ITEMSLOT : 손 -->
+	<ITEMSLOT item="Equip_EquipmentSlot_Hands" parent="Equip_MyEquipListFrame" parts="hands">
+		<BOUNDS>
+			<X>10</X>
+			<Y>138</Y>
+			<W>220</W>
+			<H>40</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>slot_empty.tga</BITMAP>
+	</ITEMSLOT>
+
+	<!-- ITEMSLOT : 다리 -->
+	<ITEMSLOT item="Equip_EquipmentSlot_Legs" parent="Equip_MyEquipListFrame" parts="legs">
+		<BOUNDS>
+			<X>10</X>
+			<Y>181</Y>
+			<W>220</W>
+			<H>40</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>slot_empty.tga</BITMAP>	
+	</ITEMSLOT>
+	
+	<!-- ITEMSLOT : 발 -->
+	<ITEMSLOT item="Equip_EquipmentSlot_Feet" parent="Equip_MyEquipListFrame" parts="feet">
+		<BOUNDS>
+			<X>10</X>
+			<Y>224</Y>
+			<W>220</W>
+			<H>40</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>slot_empty.tga</BITMAP>	
+	</ITEMSLOT>
+
+	<!-- ITEMSLOT : 머리 -->
+	<ITEMSLOT item="Equip_EquipmentSlot_AvatarHead" parent="Equip_MyEquipListFrame" parts="avatarhead">
+		<BOUNDS>
+			<X>85</X>
+			<Y>52</Y>
+			<W>70</W>
+			<H>40</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>slot_empty.tga</BITMAP>			
+	</ITEMSLOT>
+
+	<!-- ITEMSLOT : 가슴 -->
+	<ITEMSLOT item="Equip_EquipmentSlot_AvatarChest" parent="Equip_MyEquipListFrame" parts="avatarchest">
+		<BOUNDS>
+			<X>85</X>
+			<Y>95</Y>
+			<W>70</W>
+			<H>40</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>slot_empty.tga</BITMAP>	
+	</ITEMSLOT>
+
+	<!-- ITEMSLOT : 손 -->
+	<ITEMSLOT item="Equip_EquipmentSlot_AvatarHands" parent="Equip_MyEquipListFrame" parts="avatarhands">
+		<BOUNDS>
+			<X>85</X>
+			<Y>138</Y>
+			<W>70</W>
+			<H>40</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>slot_empty.tga</BITMAP>
+	</ITEMSLOT>
+
+	<!-- ITEMSLOT : 다리 -->
+	<ITEMSLOT item="Equip_EquipmentSlot_AvatarLegs" parent="Equip_MyEquipListFrame" parts="avatarlegs">
+		<BOUNDS>
+			<X>85</X>
+			<Y>181</Y>
+			<W>70</W>
+			<H>40</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>slot_empty.tga</BITMAP>	
+	</ITEMSLOT>
+	
+	<!-- ITEMSLOT : 발 -->
+	<ITEMSLOT item="Equip_EquipmentSlot_AvatarFeet" parent="Equip_MyEquipListFrame" parts="avatarfeet">
+		<BOUNDS>
+			<X>85</X>
+			<Y>224</Y>
+			<W>70</W>
+			<H>40</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>slot_empty.tga</BITMAP>	
+	</ITEMSLOT>
+
+	<!-- ITEMSLOT : 아이템1 -->
+	<ITEMSLOT item="Equip_EquipmentSlot_FingerL" parent="Equip_MyEquipListFrame" parts="fingerl">
+		<BOUNDS>
+			<X>10</X>
+			<Y>267</Y>
+			<W>220</W>
+			<H>40</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>slot_empty.tga</BITMAP>	
+	</ITEMSLOT>
+
+	<!-- ITEMSLOT : 아이템2-->
+	<ITEMSLOT item="Equip_EquipmentSlot_FingerR" parent="Equip_MyEquipListFrame" parts="fingerr">
+		<BOUNDS>
+			<X>10</X>
+			<Y>310</Y>
+			<W>220</W>
+			<H>40</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>slot_empty.tga</BITMAP>	
+	</ITEMSLOT>
+
+	<!-- ITEMSLOT : 아바타 -->
+	<ITEMSLOT item="Equip_EquipmentSlot_Avatar" parent="Equip_MyEquipListFrame" parts="avatar">
+		<BOUNDS>
+			<X>10</X>
+			<Y>353</Y>
+			<W>220</W>
+			<H>40</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>slot_empty.tga</BITMAP>	
+	</ITEMSLOT>
+
+	<!-- ITEMSLOT : 보조 무기 -->
+	<ITEMSLOT item="Equip_EquipmentSlot_Melee" parent="Equip_MyEquipListFrame" parts="melee">
+		<BOUNDS>
+			<X>10</X>
+			<Y>52</Y>
+			<W>220</W>
+			<H>40</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>slot_empty.tga</BITMAP>	
+	</ITEMSLOT>
+	
+	<!-- ITEMSLOT : 주 무기1 -->
+	<ITEMSLOT item="Equip_EquipmentSlot_Primary" parent="Equip_MyEquipListFrame" parts="primary">
+		<BOUNDS>
+			<X>10</X>
+			<Y>95</Y>
+			<W>220</W>
+			<H>40</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>slot_empty.tga</BITMAP>	
+	</ITEMSLOT>
+	
+	<!-- ITEMSLOT : 주 무기2 -->
+	<ITEMSLOT item="Equip_EquipmentSlot_Secondary" parent="Equip_MyEquipListFrame" parts="secondary">
+		<BOUNDS>
+			<X>10</X>
+			<Y>138</Y>
+			<W>220</W>
+			<H>40</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>slot_empty.tga</BITMAP>	
+	</ITEMSLOT>
+	
+	<!-- ITEMSLOT : 아이템 1 -->
+	<ITEMSLOT item="Equip_EquipmentSlot_Custom1" parent="Equip_MyEquipListFrame" parts="custom1">
+		<BOUNDS>
+			<X>10</X>
+			<Y>181</Y>
+			<W>220</W>
+			<H>40</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>slot_empty.tga</BITMAP>	
+	</ITEMSLOT>
+
+	
+	<!-- ITEMSLOT : 아이템 2 -->
+	<ITEMSLOT item="Equip_EquipmentSlot_Custom2" parent="Equip_MyEquipListFrame" parts="custom2">
+		<BOUNDS>
+			<X>10</X>
+			<Y>224</Y>
+			<W>220</W>
+			<H>40</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>slot_empty.tga</BITMAP>	
+	</ITEMSLOT>
+	
+	<!-- ITEMSLOT : 아이템 3 -->
+	<ITEMSLOT item="Equip_EquipmentSlot_Custom3" parent="Equip_MyEquipListFrame" parts="custom3">
+		<BOUNDS>
+			<X>10</X>
+			<Y>267</Y>
+			<W>220</W>
+			<H>40</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>slot_empty.tga</BITMAP>	
+	</ITEMSLOT>
+
+	<ITEMSLOT item="Equip_EquipmentSlot_Dance" parent="Equip_MyEquipListFrame" parts="dance">
+		<BOUNDS>
+			<X>10</X>
+			<Y>52</Y>
+			<W>220</W>
+			<H>40</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>slot_empty.tga</BITMAP>	
+	</ITEMSLOT>
+
+	<ITEMSLOT item="Equip_EquipmentSlot_Dash" parent="Equip_MyEquipListFrame" parts="dash">
+		<BOUNDS>
+			<X>10</X>
+			<Y>95</Y>
+			<W>220</W>
+			<H>40</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>slot_empty.tga</BITMAP>	
+	</ITEMSLOT>
+	
+	<ITEMSLOT item="Equip_EquipmentSlot_Jjang" parent="Equip_MyEquipListFrame" parts="jjang">
+		<BOUNDS>
+			<X>10</X>
+			<Y>138</Y>
+			<W>220</W>
+			<H>40</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>slot_empty.tga</BITMAP>	
+	</ITEMSLOT>
+
+	<!-- BMBUTTON : 리스트 프레임 Open 버튼 -->
+	<BMBUTTON item="Equip_EquipListFrameOpenButton" parent="Equip_MyEquipListFrame">
+	<BUTTONLOOK>NormalBmButtonLook</BUTTONLOOK>
+		<BOUNDS>
+			<X>55</X>
+			<Y>159</Y>
+			<W>22</W>
+			<H>110</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP type="up">listframeopenbtn_off.png</BITMAP>
+		<BITMAP type="over">listframeopenbtn_on.png</BITMAP>
+		<BITMAP type="down">listframeopenbtn_on.png</BITMAP>
+		<TEXT></TEXT>
+		<VISIBLE>false</VISIBLE>
+	</BMBUTTON>
+
+	<!-- BMBUTTON : 리스트 프레임 Close 버튼 -->
+	<BMBUTTON item="Equip_EquipListFrameCloseButton" parent="Equip_MyEquipListFrame">
+	<BUTTONLOOK>NormalBmButtonLook</BUTTONLOOK>
+		<BOUNDS>
+			<X>248</X>
+			<Y>159</Y>
+			<W>22</W>
+			<H>110</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP type="up">listframeclosebtn_off.png</BITMAP>
+		<BITMAP type="over">listframeclosebtn_on.png</BITMAP>
+		<BITMAP type="down">listframeclosebtn_on.png</BITMAP>
+		<TEXT></TEXT>
+	</BMBUTTON>
+	
+
+	
+<!-- 상단 버튼 배열 -->
+	<!-- Picture : 장비버튼 -->
+	<PICTURE item="Equip_nullbutton" parent="Equipment">
+		<BOUNDS>
+			<X>436</X>
+			<Y>26</Y>
+			<W>64</W>
+			<H>25</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>Inventario_on.png</BITMAP>
+	</PICTURE>
+
+	<!-- BMBUTTON : 장비버튼
+	<BMBUTTON item="Equip_nullbutton" parent="Equipment">
+	<BUTTONLOOK>NormalBmButtonLook</BUTTONLOOK>
+		<BOUNDS>
+			<X>676</X>
+			<Y>54</Y>
+			<W>95</W>
+			<H>30</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP type="up">Inventario_off.png</BITMAP>
+		<BITMAP type="over">Inventario_on.png</BITMAP>
+		<BITMAP type="down">Inventario_on.png</BITMAP>
+		<TEXT></TEXT>
+		<ENABLE>false</ENABLE>
+	</BMBUTTON> -->
+
+	<!-- BMBUTTON : 상점버튼 -->
+	<BMBUTTON item="Equipment_to_Shop" parent="Equipment">
+		<BUTTONLOOK>NormalBmButtonLook</BUTTONLOOK>
+		<BOUNDS>
+			<X>374</X>
+			<Y>26</Y>
+			<W>64</W>
+			<H>25</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP type="up">shop_off.png</BITMAP>
+		<BITMAP type="over">shop_on.png</BITMAP>
+		<BITMAP type="down">shop_on.png</BITMAP>
+		<TEXT></TEXT>
+	</BMBUTTON>
+
+	<BMBUTTON item="CashShopCaller" parent="Equipment">
+	<BUTTONLOOK>NormalBmButtonLook</BUTTONLOOK>
+		<BOUNDS>
+			<X>105</X>
+			<Y>558</Y>
+			<W>80</W>
+			<H>25</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP type="up">shopladder_off.png</BITMAP>
+		<BITMAP type="over">shopladder_on.png</BITMAP>
+		<BITMAP type="down">shopladder_on.png</BITMAP>
+		<TEXT></TEXT>
+	</BMBUTTON>
+	
+	<BMBUTTON item="LobbyOptionFrame" parent="Equipment">
+		<BOUNDS>
+			<X>710</X>
+			<Y>26</Y>
+			<W>64</W>
+			<H>25</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP type="up">opciones_off.png</BITMAP>
+		<BITMAP type="over">opciones_on.png</BITMAP>
+		<BITMAP type="down">opciones_on.png</BITMAP>
+		<TEXT></TEXT>
+	</BMBUTTON>	
+	
+	<BMBUTTON item ="ReplayCaller" parent="Equipment">
+		<BUTTONLOOK>NormalBmButtonLook</BUTTONLOOK>
+		<BOUNDS>
+			<X>19</X>
+			<Y>558</Y>
+			<W>80</W>
+			<H>25</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP type="up">replay_off.png</BITMAP>
+		<BITMAP type="over">replay_on.png</BITMAP>
+		<BITMAP type="down">replay_on.png</BITMAP>
+	</BMBUTTON>
+	
+	<!-- BMBUTTON : 나가기 버튼 -->
+	<BMBUTTON item ="EquipmentClose" parent="Equipment">
+		<BUTTONLOOK>NormalBmButtonLook</BUTTONLOOK>
+		<BOUNDS>
+			<X>595</X>
+			<Y>26</Y>
+			<W>80</W>
+			<H>25</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP type="up">logout_off.png</BITMAP>
+		<BITMAP type="over">logout_on.png</BITMAP>
+		<BITMAP type="down">logout_on.png</BITMAP>
+		<DEFAULTKEY>ESC</DEFAULTKEY>
+	</BMBUTTON>
+
+	<!-- BUTTON : 나가기 버튼 -->
+	<BUTTON item ="EquipmentClose" parent="Equipment">
+		<BUTTONLOOK>NormalBmButtonLook</BUTTONLOOK>
+		<BOUNDS>
+			<X>599</X>
+			<Y>416</Y>
+			<W>80</W>
+			<H>28</H>
+		</BOUNDS>
+		<DEFAULTKEY>ESC</DEFAULTKEY>
+	</BUTTON>
+</XML>

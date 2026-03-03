@@ -1,0 +1,205 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<XML>
+<MAP id="0" MapName ="Mansion" MapImageName= "map_Mansion.jpg" BannerName = "banner_Mansion.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" bIsCTFMap="True"></MAP>
+<MAP id="1" MapName ="Prison" MapImageName= "map_Prison.jpg" BannerName = "banner_Prison.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" bIsCTFMap="True"></MAP>
+<MAP id="2" MapName ="Station" MapImageName= "map_Station.jpg" BannerName = "banner_Station.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" bIsCTFMap="True"></MAP>
+<MAP id="3" MapName ="Prison II" MapImageName= "map_Prison2.jpg" BannerName = "banner_Prison2.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" bIsCTFMap="True"></MAP>
+<MAP id="4" MapName ="Battle Arena" MapImageName= "map_Battle Arena.jpg" BannerName = "banner_Battle Arena.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" bIsCTFMap="True"></MAP>
+<MAP id="5" MapName ="Town" MapImageName= "map_Town.jpg" BannerName = "banner_Town.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" bIsCTFMap="True"></MAP>
+<MAP id="6" MapName ="Dungeon" MapImageName= "map_Dungeon.jpg" BannerName = "banner_Dungeon.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" bIsCTFMap="True"></MAP>
+<MAP id="7" MapName ="Ruin" MapImageName= "map_Ruin.jpg" BannerName = "banner_Ruin.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" bIsCTFMap="True"></MAP>
+<MAP id="8" MapName ="Island" MapImageName= "map_island.jpg" BannerName = "banner_island.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" bIsCTFMap="True"></MAP>
+<MAP id="9" MapName ="Garden" MapImageName= "map_Garden.jpg" BannerName = "banner_Garden.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" bIsCTFMap="True"></MAP>
+<MAP id="10" MapName ="Castle" MapImageName= "map_Castle.jpg" BannerName = "banner_Castle.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" bIsCTFMap="True"></MAP>
+<MAP id="11" MapName ="Factory" MapImageName= "map_Factory.jpg" BannerName = "banner_Factory.png" ExpRatio ="0.8" MaxPlayers ="32" bOnlyDuelMap = "false" bIsCTFMap="True"></MAP>
+<MAP id="12" MapName ="Port" MapImageName= "map_Port.jpg" BannerName = "banner_port.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" bIsCTFMap="True"></MAP>
+<MAP id="13" MapName ="Lost Shrine" MapImageName= "map_Lost-Shrine.jpg" BannerName = "banner_Lost Shrine.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" bIsCTFMap="True"></MAP>
+<MAP id="14" MapName ="Stairway" MapImageName= "map_Stairway.jpg" BannerName = "banner_Stairway.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" bIsCTFMap="True"></MAP>
+<MAP id="15" MapName ="Snow_Town" MapImageName= "map_Snow_Town.jpg" BannerName = "banner_Snow_Town.png" ExpRatio ="1.5" MaxPlayers ="32" bOnlyDuelMap = "false" bIsCTFMap="True"></MAP>
+<MAP id="16" MapName ="Hall" MapImageName= "map_Hall.jpg" BannerName = "banner_Hall.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="17" MapName ="Catacomb" MapImageName= "map_Catacomb.jpg" BannerName = "banner_Catacomb.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="18" MapName ="Jail" MapImageName= "map_jail.jpg" BannerName = "banner_Jail.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="19" MapName ="Shower Room" MapImageName= "map_Shower Room.jpg" BannerName = "banner_ShowerRoom.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="20" MapName ="High_Haven" MapImageName= "map_High_Haven.jpg" BannerName = "banner_High_Haven.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" bIsCTFMap="True"></MAP>
+<MAP id="21" MapName ="Citadel" MapImageName= "map_Citadel.jpg" BannerName = "banner_Citadel.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="22" MapName ="RelayMap" MapImageName= "map_RelayMap.jpg" BannerName = "banner_RelayMap.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="23" MapName ="Halloween Town" MapImageName= "map_HalloweenTown.jpg" BannerName = "banner_Halloween Town.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="24" MapName ="WeaponShop" MapImageName= "map_WeaponShop.jpg" BannerName = "banner_WeaponShop.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" bIsCTFMap="True"></MAP>
+<MAP id="25" MapName ="Dungeon II" MapImageName= "map_Dungeon2.jpg" BannerName = "banner_Dungeon.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="26" MapName ="MarioCastle" MapImageName= "map_MarioCastle.jpg" BannerName = "banner_MarioCastle.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="27" MapName ="Athena" MapImageName= "map_Athena.jpg" BannerName = "banner_Athena.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="28" MapName ="AirDuel" MapImageName= "map_AirDuel.jpg" BannerName = "banner_AirDuel.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="29" MapName ="Atack-Defense" MapImageName= "map_Atack-Defense.jpg" BannerName = "banner_Atack-Defense.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="30" MapName ="darker" MapImageName= "map_darker.jpg" BannerName = "banner_darker.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="31" MapName ="1vs1" MapImageName= "map_1vs1.jpg" BannerName = "banner_1vs1.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="32" MapName ="eRing" MapImageName= "map_eRing.jpg" BannerName = "banner_eRing.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="33" MapName ="De_Dust" MapImageName= "map_De_Dust2.jpg" BannerName = "banner_De_Dust2.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="34" MapName ="Dojo" MapImageName= "map_Dojo.jpg" BannerName = "banner_Dojo.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="35" MapName ="Tenchu" MapImageName= "map_Tenchu.jpg" BannerName = "banner_Tenchu.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="36" MapName ="MatrixHall" MapImageName= "map_MatrixHall.jpg" BannerName = "banner_MatrixHall.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="37" MapName ="Cs_deathmatchz" MapImageName= "map_Cs_deathmatchz.jpg" BannerName = "banner_Cs_deathmatchz.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="38" MapName ="Professional-Duel" MapImageName= "map_Professional-Duel.jpg" BannerName = "banner_Professional-Duel.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="39" MapName ="CyberSports" MapImageName= "map_CyberSports.jpg" BannerName = "banner_CyberSports.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="40" MapName ="CTFzor" MapImageName= "map_CTFzor.jpg" BannerName = "banner_CTFzor.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="41" MapName ="CastleCTF" MapImageName= "map_CastleCTF.jpg" BannerName = "banner_CastleCTF.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="42" MapName ="DBZ" MapImageName= "map_DBZ.jpg" BannerName = "banner_DBZ.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="43" MapName ="M_House" MapImageName= "map_M_House.jpg" BannerName = "banner_M_House.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="44" MapName ="Omega" MapImageName= "map_Omega.jpg" BannerName = "banner_Omega.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="45" MapName ="Mine" MapImageName= "map_Mine.jpg" BannerName = "banner_Mine.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="46" MapName ="Old_Mansion" MapImageName= "map_Old_Mansion.jpg" BannerName = "banner_Old_Mansion.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="47" MapName ="RobotFactory" MapImageName= "map_RobotFactory.jpg" BannerName = "banner_RobotFactory.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="48" MapName ="Skillmap" MapImageName= "map_Skillmap.jpg" BannerName = "banner_Skillmap.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="49" MapName ="skillmapv2" MapImageName= "map_skillmapv2.jpg" BannerName = "banner_skillmapv2.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="50" MapName ="skillmapv3" MapImageName= "map_skillmapv3.jpg" BannerName = "banner_skillmapv3.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="51" MapName ="SkillmapV4" MapImageName= "map_SkillmapV4.jpg" BannerName = "banner_SkillmapV4.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="52" MapName ="SkillMapV8" MapImageName= "map_SkillMapV8.jpg" BannerName = "banner_SkillMapV8.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="53" MapName ="SkillFutureMap" MapImageName= "map_SkillFutureMap.jpg" BannerName = "banner_SkillFutureMap.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="54" MapName ="DusteRSkillTrail_V1" MapImageName= "map_DusteRV1.jpg" BannerName = "banner_DusteRskillTrailV1.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="55" MapName ="DusteRSkillTrail_V2" MapImageName= "map_DusteRV2.jpg" BannerName = "banner_DusteRSkillTrail_V2.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="56" MapName ="DusteRSkillTrail_V3" MapImageName= "map_DusteRV3.jpg" BannerName = "banner_DusteRSkillTrail_V3.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="57" MapName ="DusteRSkillTrail_V4" MapImageName= "map_DusteRV4.jpg" BannerName = "banner_DusteRSkillTrail_V4.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="58" MapName ="MastersMap" MapImageName= "map_MasterMaps.jpg" BannerName = "banner_MasterMaps.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="59" MapName ="MasterskillV1" MapImageName= "map_MasterskillV1.jpg" BannerName = "banner_MasterskillV1.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="60" MapName ="MasterSkillerV2" MapImageName= "map_MasterSkillV2.jpg" BannerName = "banner_MasterSkillV2.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="61" MapName ="MasterSkillerv3" MapImageName= "map_MasterSkillV3.jpg" BannerName = "banner_MasterSkillV3.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="62" MapName ="Superflip" MapImageName= "map_Superflip.jpg" BannerName = "banner_Superflip.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="63" MapName ="DusapposeRace" MapImageName= "map_DusapposeRace.jpg" BannerName = "banner_DusapposeRace.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="64" MapName ="League Of Teams" MapImageName= "map_LeagueOfTeams.jpg" BannerName = "banner_LeagueOfTeams.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="65" MapName ="ExtremeSkillV1" MapImageName= "map_ExtremeSkillV1.jpg" BannerName = "banner_ExtremeSkillV1.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false" ></MAP>
+<MAP id="66" MapName ="AgilitySkillTrailV1" MapImageName= "map_AgilitySkillTrailV1.jpg" BannerName = "banner_AgilitySkillTrailV1.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="67" MapName ="AgilitySkillTrailV2" MapImageName= "map_AgilitySkillTrailV2.jpg" BannerName = "banner_AgilitySkillTrailV2.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="68" MapName ="AgilitySkillTrailV3" MapImageName= "map_AgilitySkillTrailV3.jpg" BannerName = "banner_AgilitySkillTrailV3.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="69" MapName ="AgilitySkillTrailV4" MapImageName= "map_AgilitySkillTrailV4.jpg" BannerName = "banner_AgilitySkillTrailV4.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="70" MapName ="AgilitySkillTrailV5" MapImageName= "map_AgilitySkillTrailV5.jpg" BannerName = "banner_AgilitySkillTrailV5.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="71" MapName ="Aim_HeadShot" MapImageName= "map_Aim_HeadShot.jpg" BannerName = "banner_Aim_HeadShot.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="72" MapName ="ChallengeMapV3" MapImageName= "map_ChallengeMapV3.jpg" BannerName = "banner_ChallengeMapV3.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="73" MapName ="cs_assaultV3" MapImageName= "map_cs_assaultV3.jpg" BannerName = "banner_cs_assaultV3.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="74" MapName ="DashSkillHardMap" MapImageName= "map_DashSkillHardMap.jpg" BannerName = "banner_DashSkillHardMap.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="75" MapName ="Duel-KG" MapImageName= "map_Duel-KG.jpg" BannerName = "banner_Duel-KG.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="76" MapName ="DusterNoobTrail" MapImageName= "map_DusterNoobTrail.jpg" BannerName = "banner_DusterNoobTrail.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="77" MapName ="E-BTrailV1" MapImageName= "map_E-BTrailV1.jpg" BannerName = "banner_E-BTrailV1.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="78" MapName ="E-BTrailV3" MapImageName= "map_E-BTrailV3.jpg" BannerName = "banner_E-BTrailV3.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="79" MapName ="EthernalSkillFinal" MapImageName= "map_EthernalSkillFinal.jpg" BannerName = "banner_EthernalSkillFinal.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="80" MapName ="EthernalSkillV1" MapImageName= "map_EthernalSkillV1.jpg" BannerName = "banner_EthernalSkillV1.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="81" MapName ="EthernalSkillV3" MapImageName= "map_EthernalSkillV3.jpg" BannerName = "banner_EthernalSkillV3.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="82" MapName ="EuroSkillsV1" MapImageName= "map_EuroSkillsV1.jpg" BannerName = "banner_EuroSkillsV1.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="83" MapName ="GatoSkillTrailv1" MapImageName= "map_GatoSkillTrailv1.jpg" BannerName = "banner_GatoSkillTrailv1.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="84" MapName ="GatoSkillTrailv2" MapImageName= "map_GatoSkillTrailv2.jpg" BannerName = "banner_GatoSkillTrailv2.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="85" MapName ="GatoSkillTrailv3" MapImageName= "map_GatoSkillTrailv3.jpg" BannerName = "banner_GatoSkillTrailv3.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="86" MapName ="GatoSkillTrailv4" MapImageName= "map_GatoSkillTrailv4.jpg" BannerName = "banner_GatoSkillTrailv4.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="87" MapName ="GatoSkillTrailv5" MapImageName= "map_GatoSkillTrailv5.jpg" BannerName = "banner_GatoSkillTrailv5.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="88" MapName ="HallOfHonor" MapImageName= "map_HallOfHonor.jpg" BannerName = "banner_HallOfHonor.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="89" MapName ="HellmapV1" MapImageName= "map_HellmapV1.jpg" BannerName = "banner_HellmapV1.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="90" MapName ="HellmapV2" MapImageName= "map_HellmapV2.jpg" BannerName = "banner_HellmapV2.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="91" MapName ="HellmapV3" MapImageName= "map_HellmapV3.jpg" BannerName = "banner_HellmapV3.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="92" MapName ="HellSecretRoom" MapImageName= "map_HellSecrectRoom.jpg" BannerName = "banner_HellSecrectRoom.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="93" MapName ="HeroSkillTheLast" MapImageName= "map_HeroSkillTheLast.jpg" BannerName = "banner_HeroSkillTheLast.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="94" MapName ="HeroSkillV1" MapImageName= "map_HeroSkillV1.jpg" BannerName = "banner_HeroSkillV1.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="95" MapName ="HeroSkillV10" MapImageName= "map_HeroSkillV10.jpg" BannerName = "banner_HeroSkillV10.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="96" MapName ="HeroSkillV12" MapImageName= "map_HeroSkillV12.jpg" BannerName = "banner_HeroSkillV12.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="97" MapName ="HeroSkillV13" MapImageName= "map_HeroSkillV13.jpg" BannerName = "banner_HeroSkillV13.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="98" MapName ="HeroSkillV2" MapImageName= "map_HeroSkillV2.jpg" BannerName = "banner_HeroSkillV2.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="99" MapName ="HeroSkillV3" MapImageName= "map_HeroSkillV3.jpg" BannerName = "banner_HeroSkillV3.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="100" MapName ="HeroSkillV4" MapImageName= "map_HeroSkillV4.jpg" BannerName = "banner_HeroSkillV4.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="101" MapName ="HeroSkillV5" MapImageName= "map_HeroSkillV5.jpg" BannerName = "banner_HeroSkillV5.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="102" MapName ="HeroSkillV6" MapImageName= "map_HeroSkillV6.jpg" BannerName = "banner_HeroSkillV6.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="103" MapName ="HeroSkillV7" MapImageName= "map_HeroSkillV7.jpg" BannerName = "banner_HeroSkillV7.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="104" MapName ="HeroSkillV8" MapImageName= "map_HeroSkillV8.jpg" BannerName = "banner_HeroSkillV8.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="105" MapName ="HeroSkillV9" MapImageName= "map_HeroSkillV9.jpg" BannerName = "banner_HeroSkillV9.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="106" MapName ="HighSkillV1" MapImageName= "map_HighSkillV1.jpg" BannerName = "banner_HighSkillV1.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="107" MapName ="HighSkillV2" MapImageName= "map_HighSkillV2.jpg" BannerName = "banner_HighSkillV2.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="108" MapName ="HighSkillV3" MapImageName= "map_HighSkillV3.jpg" BannerName = "banner_HighSkillV3.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="109" MapName ="KaanSkillsv1" MapImageName= "map_KaanSkillsv1.jpg" BannerName = "banner_KaanSkillsv1.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="110" MapName ="LegendSkillV1" MapImageName= "map_LegendSkillV1.jpg" BannerName = "banner_LegendSkillV1.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="111" MapName ="Lego_Awp_Map" MapImageName= "map_Lego_Awp_Map.jpg" BannerName = "banner_Lego_Awp_Map.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="112" MapName ="LightSkillTrailV1" MapImageName= "map_LightSkillTrailV1.jpg" BannerName = "banner_LightSkillTrailV1.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="113" MapName ="LightSkillTrailV2" MapImageName= "map_LightSkillTrailV2.jpg" BannerName = "banner_LightSkillTrailV2.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="114" MapName ="LightSkillTrailV3" MapImageName= "map_LightSkillTrailV3.jpg" BannerName = "banner_LightSkillTrailV3.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="115" MapName ="LightSkillTrailV4" MapImageName= "map_LightSkillTrailV4.jpg" BannerName = "banner_LightSkillTrailV4.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="116" MapName ="LightSkillTrailV5" MapImageName= "map_LightSkillTrailV5.jpg" BannerName = "banner_LightSkillTrailV5.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="117" MapName ="Mansion_Shadow" MapImageName= "map_Mansion_Shadow.jpg" BannerName = "banner_Mansion_Shadow.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="118" MapName ="MatrixMansion" MapImageName= "map_MatrixMansion.jpg" BannerName = "banner_MatrixMansion.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="119" MapName ="MatrixSkillV1" MapImageName= "map_MatrixSkillV1.jpg" BannerName = "banner_MatrixSkillV1.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="120" MapName ="MatrixSkillV2" MapImageName= "map_MatrixSkillV2.jpg" BannerName = "banner_MatrixSkillV2.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="121" MapName ="MC_Skills_V1" MapImageName= "map_MC_Skills_V1.jpg" BannerName = "banner_MC_Skills_V1.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="122" MapName ="MC_Skills_V2" MapImageName= "map_MC_Skills_V2.jpg" BannerName = "banner_MC_Skills_V2.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="123" MapName ="MC_Skills_V3" MapImageName= "map_MC_Skills_V3.jpg" BannerName = "banner_MC_Skills_V3.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="124" MapName ="MC_Skills_V4" MapImageName= "map_MC_Skills_V4.jpg" BannerName = "banner_MC_Skills_V4.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="125" MapName ="NewSkillV1" MapImageName= "map_NewSkillV1.jpg" BannerName = "banner_NewSkillV1.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="126" MapName ="NewSkillV2" MapImageName= "map_NewSkillV2.jpg" BannerName = "banner_NewSkillV2.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="127" MapName ="NewSkillV3" MapImageName= "map_NewSkillV3.jpg" BannerName = "banner_NewSkillV3.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="128" MapName ="Night Arena" MapImageName= "map_Night-Arena.jpg" BannerName = "banner_Night-Arena.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="129" MapName ="SkillColorFull" MapImageName= "map_SkillColorFull.jpg" BannerName = "banner_SkillColorFull.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="130" MapName ="SkillDashMap" MapImageName= "map_SkillDashMap.jpg" BannerName = "banner_SkillDashMap.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="131" MapName ="SkillDeathMap" MapImageName= "map_SkillDeathMap.jpg" BannerName = "banner_SkillDeathMap.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="132" MapName ="SkillDeathMapV2" MapImageName= "map_SkillDeathMapV2.jpg" BannerName = "banner_SkillDeathMapV2.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="133" MapName ="SkillDuel" MapImageName= "map_SkillDuel.jpg" BannerName = "banner_SkillDuel.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="134" MapName ="SkillEasyMap" MapImageName= "map_SkillEasyMap.jpg" BannerName = "banner_SkillEasyMap.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="135" MapName ="SkillFreezeMap" MapImageName= "map_SkillFreezeMap.jpg" BannerName = "banner_SkillFreezeMap.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="136" MapName ="SkillGalaxyV2" MapImageName= "map_SkillGalaxyV2.jpg" BannerName = "banner_SkillGalaxyV2.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="137" MapName ="SkillIceMap" MapImageName= "map_SkillIceMap.jpg" BannerName = "banner_SkillIceMap.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="138" MapName ="SkillKingV2" MapImageName= "map_SkillKingV2.jpg" BannerName = "banner_SkillKingV2.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="139" MapName ="SkillKingV3" MapImageName= "map_SkillKingV3.jpg" BannerName = "banner_SkillKingV3.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="140" MapName ="SkillKnackV1" MapImageName= "map_SkillKnackV1.jpg" BannerName = "banner_SkillKnackV1.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="141" MapName ="SkillKnackV2" MapImageName= "map_SkillKnackV2.jpg" BannerName = "banner_SkillKnackV2.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="142" MapName ="SkillKrossV1" MapImageName= "map_SkillKrossV1.jpg" BannerName = "banner_SkillKrossV1.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="143" MapName ="SkillKrossV2" MapImageName= "map_SkillKrossV2.jpg" BannerName = "banner_SkillKrossV2.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="144" MapName ="SkillKrossV3" MapImageName= "map_SkillKrossV3.jpg" BannerName = "banner_SkillKrossV3.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="145" MapName ="SkillKrossV4" MapImageName= "map_SkillKrossV4.jpg" BannerName = "banner_SkillKrossV4.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="146" MapName ="SkillKrossV5" MapImageName= "map_SkillKrossV5.jpg" BannerName = "banner_SkillKrossV5.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="147" MapName ="SkillmapAirstrip" MapImageName= "map_SkillmapAirstrip.jpg" BannerName = "banner_SkillmapAirstrip.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="148" MapName ="SkillmapBlood" MapImageName= "map_SkillmapBlood.jpg" BannerName = "banner_SkillmapBlood.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="149" MapName ="SkillmapCleanV1" MapImageName= "map_SkillmapCleanV1.jpg" BannerName = "banner_SkillmapCleanV1.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="150" MapName ="SkillmapCleanV2" MapImageName= "map_SkillmapCleanV2.jpg" BannerName = "banner_SkillmapCleanV2.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="151" MapName ="SkillmapCleanV3" MapImageName= "map_SkillmapCleanV3.jpg" BannerName = "banner_SkillmapCleanV3.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="152" MapName ="SkillMapDigital" MapImageName= "map_SkillMapDigital.jpg" BannerName = "banner_SkillMapDigital.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="153" MapName ="SkillMapFire" MapImageName= "map_SkillMapFire.jpg" BannerName = "banner_SkillMapFire.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="154" MapName ="SkillmapFireV2" MapImageName= "map_SkillmapFireV2.jpg" BannerName = "banner_SkillmapFireV2.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="155" MapName ="SkillMapFireV3" MapImageName= "map_SkillMapFireV3.jpg" BannerName = "banner_SkillMapFireV3.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="156" MapName ="SkillMapNG" MapImageName= "map_SkillMapNG.jpg" BannerName = "banner_SkillMapNG.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="157" MapName ="SkillmapSGV2" MapImageName= "map_SkillmapSGV2.jpg" BannerName = "banner_SkillmapSGV2.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="158" MapName ="SkillMapSGV3" MapImageName= "map_SkillMapSGV3.jpg" BannerName = "banner_SkillMapSGV3.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="159" MapName ="SkillMapV10" MapImageName= "map_SkillMapV10.jpg" BannerName = "banner_SkillMapV10.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="160" MapName ="SkillMapV11" MapImageName= "map_SkillMapV11.jpg" BannerName = "banner_SkillMapV11.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="161" MapName ="SkillMapV12" MapImageName= "map_SkillMapV12.jpg" BannerName = "banner_SkillMapV12.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="162" MapName ="SkillMapV13" MapImageName= "map_SkillMapV13.jpg" BannerName = "banner_SkillMapV13.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="163" MapName ="SkillMapV14" MapImageName= "map_SkillMapV14.jpg" BannerName = "banner_SkillMapV14.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="164" MapName ="SkillMapV15" MapImageName= "map_SkillMapV15.jpg" BannerName = "banner_SkillMapV15.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="165" MapName ="SkillMapV16" MapImageName= "map_SkillMapV16.jpg" BannerName = "banner_SkillMapV16.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="166" MapName ="SkillMapV17" MapImageName= "map_SkillMapV17.jpg" BannerName = "banner_SkillMapV17.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="167" MapName ="SkillMapv18" MapImageName= "map_SkillMapv18.jpg" BannerName = "banner_SkillMapv18.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="168" MapName ="SkillMapv19" MapImageName= "map_SkillMapv19.jpg" BannerName = "banner_SkillMapv19.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="169" MapName ="SkillMapv20" MapImageName= "map_SkillMapv20.jpg" BannerName = "banner_SkillMapv20.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="170" MapName ="SkillMapv21" MapImageName= "map_SkillMapv21.jpg" BannerName = "banner_SkillMapv21.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="171" MapName ="SkillMapv22" MapImageName= "map_SkillMapv22.jpg" BannerName = "banner_SkillMapv22.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="172" MapName ="SkillMapv23" MapImageName= "map_SkillMapv23.jpg" BannerName = "banner_SkillMapv23.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="173" MapName ="SkillMapv26" MapImageName= "map_SkillMapv26.jpg" BannerName = "banner_SkillMapv26.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="174" MapName ="SkillMapv27" MapImageName= "map_SkillMapv27.jpg" BannerName = "banner_SkillMapv27.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="175" MapName ="SkillMapv28" MapImageName= "map_SkillMapv28.jpg" BannerName = "banner_SkillMapv28.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="176" MapName ="SkillMapv29" MapImageName= "map_SkillMapv29.jpg" BannerName = "banner_SkillMapv29.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="177" MapName ="SkillMapv46" MapImageName= "map_SkillMapv46.jpg" BannerName = "banner_SkillMapv46.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="178" MapName ="SkillMapv5" MapImageName= "map_SkillMapv5.jpg" BannerName = "banner_SkillMapv5.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="179" MapName ="SkillmapV6" MapImageName= "map_SkillmapV6.jpg" BannerName = "banner_SkillmapV6.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="180" MapName ="SkillmapV7" MapImageName= "map_SkillmapV7.jpg" BannerName = "banner_SkillmapV7.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="181" MapName ="SkillmapVirtual" MapImageName= "map_SkillmapVirtual.jpg" BannerName = "banner_SkillmapVirtual.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="182" MapName ="SkillmapVirtualV2" MapImageName= "map_SkillmapVirtualV2.jpg" BannerName = "banner_SkillmapVirtualV2.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="183" MapName ="SkillMapWoodV1" MapImageName= "map_SkillMapWoodV1.jpg" BannerName = "banner_SkillMapWoodV1.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="184" MapName ="SkillmapXtremV1" MapImageName= "map_SkillmapXtremV1.jpg" BannerName = "banner_SkillmapXtremV1.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="185" MapName ="SkillMapXtremV2" MapImageName= "map_SkillMapXtremV2.jpg" BannerName = "banner_SkillMapXtremV2.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="186" MapName ="skillrockmap" MapImageName= "map_skillrockmap.jpg" BannerName = "banner_skillrockmap.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="187" MapName ="SkillSpeedMap" MapImageName= "map_SkillSpeedMap.jpg" BannerName = "banner_SkillSpeedMap.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="188" MapName ="Skilltrack" MapImageName= "map_Skilltrack.jpg" BannerName = "banner_Skilltrack.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="189" MapName ="SkillTrailGP" MapImageName= "map_SkillTrailGP.jpg" BannerName = "banner_SkillTrailGP.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="190" MapName ="SkillTrainning" MapImageName= "map_SkillTrainning.jpg" BannerName = "banner_SkillTrainning.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="191" MapName ="SkillTronic" MapImageName= "map_SkillTronic.jpg" BannerName = "banner_SkillTronic.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="192" MapName ="Skyline" MapImageName= "map_Skyline.jpg" BannerName = "banner_Skyline.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="193" MapName ="Sky_Ruin" MapImageName= "map_Sky_Ruin.jpg" BannerName = "banner_Sky_Ruin.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="194" MapName ="SnakeTrialv1" MapImageName= "map_SnakeTrialv1.jpg" BannerName = "banner_SnakeTrialv1.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="195" MapName ="stairway2" MapImageName= "map_stairway2.jpg" BannerName = "banner_stairway2.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="196" MapName ="tournament" MapImageName= "map_tournament.jpg" BannerName = "banner_tournament.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="197" MapName ="Town of Anarchy" MapImageName= "map_Town-of-Anarchy.jpg" BannerName = "banner_Town-of-Anarchy.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="198" MapName ="[CHRIS]_Dasher" MapImageName= "map_[CHRIS]_Dasher.jpg" BannerName = "banner_[CHRIS]_Dasher.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="199" MapName ="SkirmishHall" MapImageName= "map_SkirmishHall.jpg" BannerName = "banner_SkirmishHall.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="200" MapName ="Test_a" MapImageName= "map_Test_a.jpg" BannerName = "banner_Test_a.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+<MAP id="201" MapName ="Test_B" MapImageName= "map_Test_B.jpg" BannerName = "banner_Test_B.png" ExpRatio ="1" MaxPlayers ="32" bOnlyDuelMap = "false"></MAP>
+</XML>

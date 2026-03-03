@@ -1,0 +1,405 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<XML id="gungame">
+<RULE maxlevel="100" randomize="true" />
+
+<WEAPON level="1" id="502006" parts="melee" />
+<WEAPON level="1" id="400507" parts="primary" />
+<WEAPON level="1" id="505001" parts="secondary" />
+
+<WEAPON level="2" id="500003" parts="melee" />
+<WEAPON level="2" id="550928" parts="primary" />
+<WEAPON level="2" id="550930" parts="secondary" />
+
+<WEAPON level="3" id="72" parts="melee" />
+<WEAPON level="3" id="508001" parts="primary" />
+<WEAPON level="3" id="509012" parts="secondary" />
+
+<WEAPON level="4" id="400508" parts="melee" />
+<WEAPON level="4" id="10002" parts="primary" />
+<WEAPON level="4" id="508001" parts="secondary" />
+
+<WEAPON level="5" id="500007" parts="melee" />
+<WEAPON level="5" id="506016" parts="primary" />
+<WEAPON level="5" id="0" parts="secondary" />
+
+<WEAPON level="6" id="500006" parts="melee" />
+<WEAPON level="6" id="550938" parts="primary" />
+<WEAPON level="6" id="509008" parts="secondary" />
+
+<WEAPON level="7" id="550914" parts="melee" />
+<WEAPON level="7" id="505004" parts="primary" />
+<WEAPON level="7" id="507006" parts="secondary" />
+
+<WEAPON level="8" id="19" parts="melee" />
+<WEAPON level="8" id="504005" parts="primary" />
+<WEAPON level="8" id="504501" parts="secondary" />
+
+<WEAPON level="9" id="500007" parts="melee" />
+<WEAPON level="9" id="509009" parts="primary" />
+<WEAPON level="9" id="509012" parts="secondary" />
+
+<WEAPON level="10" id="900923" parts="melee" />
+<WEAPON level="10" id="901026" parts="primary" />
+<WEAPON level="10" id="901055" parts="secondary" />
+
+<WEAPON level="11" id="500005" parts="melee" />
+<WEAPON level="11" id="505004" parts="primary" />
+<WEAPON level="11" id="504501" parts="secondary" />
+
+<WEAPON level="12" id="550910" parts="melee" />
+<WEAPON level="12" id="508001" parts="primary" />
+<WEAPON level="12" id="400528" parts="secondary" />
+
+<WEAPON level="13" id="500008" parts="melee" />
+<WEAPON level="13" id="10003" parts="primary" />
+<WEAPON level="13" id="0" parts="secondary" />
+
+<WEAPON level="14" id="550904" parts="melee" />
+<WEAPON level="14" id="504501" parts="primary" />
+<WEAPON level="14" id="504503" parts="secondary" />
+
+<WEAPON level="15" id="300000" parts="melee" />
+<WEAPON level="15" id="506004" parts="primary" />
+<WEAPON level="15" id="506005" parts="secondary" />
+
+<WEAPON level="16" id="400508" parts="melee" />
+<WEAPON level="16" id="550930" parts="primary" />
+<WEAPON level="16" id="504503" parts="secondary" />
+
+<WEAPON level="17" id="62" parts="melee" />
+<WEAPON level="17" id="509003" parts="primary" />
+<WEAPON level="17" id="10002" parts="secondary" />
+
+<WEAPON level="18" id="69" parts="melee" />
+<WEAPON level="18" id="5020" parts="primary" />
+<WEAPON level="18" id="550929" parts="secondary" />
+
+<WEAPON level="19" id="550901" parts="melee" />
+<WEAPON level="19" id="509008" parts="primary" />
+<WEAPON level="19" id="509012" parts="secondary" />
+
+<WEAPON level="20" id="900884" parts="melee" />
+<WEAPON level="20" id="901078" parts="primary" />
+<WEAPON level="20" id="0" parts="secondary" />
+
+<WEAPON level="21" id="500006" parts="melee" />
+<WEAPON level="21" id="505002" parts="primary" />
+<WEAPON level="21" id="505004" parts="secondary" />
+
+<WEAPON level="22" id="550911" parts="melee" />
+<WEAPON level="22" id="506009" parts="primary" />
+<WEAPON level="22" id="506015" parts="secondary" />
+
+<WEAPON level="23" id="71" parts="melee" />
+<WEAPON level="23" id="400501" parts="primary" />
+<WEAPON level="23" id="10003" parts="secondary" />
+
+<WEAPON level="24" id="500001" parts="melee" />
+<WEAPON level="24" id="509004" parts="primary" />
+<WEAPON level="24" id="0" parts="secondary" />
+
+<WEAPON level="25" id="500006" parts="melee" />
+<WEAPON level="25" id="509009" parts="primary" />
+<WEAPON level="25" id="508001" parts="secondary" />
+
+<WEAPON level="26" id="502003" parts="melee" />
+<WEAPON level="26" id="10002" parts="primary" />
+<WEAPON level="26" id="506005" parts="secondary" />
+
+<WEAPON level="27" id="500005" parts="melee" />
+<WEAPON level="27" id="504003" parts="primary" />
+<WEAPON level="27" id="505002" parts="secondary" />
+
+<WEAPON level="28" id="550914" parts="melee" />
+<WEAPON level="28" id="509012" parts="primary" />
+<WEAPON level="28" id="400522" parts="secondary" />
+
+<WEAPON level="29" id="500002" parts="melee" />
+<WEAPON level="29" id="504502" parts="primary" />
+<WEAPON level="29" id="506009" parts="secondary" />
+
+<WEAPON level="30" id="900885" parts="melee" />
+<WEAPON level="30" id="901074" parts="primary" />
+<WEAPON level="30" id="901079" parts="secondary" />
+
+<WEAPON level="31" id="35" parts="melee" />
+<WEAPON level="31" id="504501" parts="primary" />
+<WEAPON level="31" id="504503" parts="secondary" />
+
+<WEAPON level="32" id="550909" parts="melee" />
+<WEAPON level="32" id="550932" parts="primary" />
+<WEAPON level="32" id="10002" parts="secondary" />
+
+<WEAPON level="33" id="550906" parts="melee" />
+<WEAPON level="33" id="550929" parts="primary" />
+<WEAPON level="33" id="550927" parts="secondary" />
+
+<WEAPON level="34" id="550913" parts="melee" />
+<WEAPON level="34" id="504501" parts="primary" />
+<WEAPON level="34" id="505002" parts="secondary" />
+
+<WEAPON level="35" id="500001" parts="melee" />
+<WEAPON level="35" id="4020" parts="primary" />
+<WEAPON level="35" id="5017" parts="secondary" />
+
+<WEAPON level="36" id="550915" parts="melee" />
+<WEAPON level="36" id="550926" parts="primary" />
+<WEAPON level="36" id="0" parts="secondary" />
+
+<WEAPON level="37" id="550903" parts="melee" />
+<WEAPON level="37" id="508001" parts="primary" />
+<WEAPON level="37" id="550931" parts="secondary" />
+
+<WEAPON level="38" id="500003" parts="melee" />
+<WEAPON level="38" id="504003" parts="primary" />
+<WEAPON level="38" id="504502" parts="secondary" />
+
+<WEAPON level="39" id="550910" parts="melee" />
+<WEAPON level="39" id="509009" parts="primary" />
+<WEAPON level="39" id="10002" parts="secondary" />
+
+<WEAPON level="40" id="0" parts="melee" />
+<WEAPON level="40" id="901079" parts="primary" />
+<WEAPON level="40" id="0" parts="secondary" />
+
+<WEAPON level="41" id="500004" parts="melee" />
+<WEAPON level="41" id="5020" parts="primary" />
+<WEAPON level="41" id="505001" parts="secondary" />
+
+<WEAPON level="42" id="400519" parts="melee" />
+<WEAPON level="42" id="506016" parts="primary" />
+<WEAPON level="42" id="550927" parts="secondary" />
+
+<WEAPON level="43" id="500005" parts="melee" />
+<WEAPON level="43" id="505003" parts="primary" />
+<WEAPON level="43" id="8004" parts="secondary" />
+
+<WEAPON level="44" id="550914" parts="melee" />
+<WEAPON level="44" id="505003" parts="primary" />
+<WEAPON level="44" id="505004" parts="secondary" />
+
+<WEAPON level="45" id="500005" parts="melee" />
+<WEAPON level="45" id="509012" parts="primary" />
+<WEAPON level="45" id="550938" parts="secondary" />
+
+<WEAPON level="46" id="550911" parts="melee" />
+<WEAPON level="46" id="506009" parts="primary" />
+<WEAPON level="46" id="550926" parts="secondary" />
+
+<WEAPON level="47" id="500004" parts="melee" />
+<WEAPON level="47" id="505004" parts="primary" />
+<WEAPON level="47" id="506012" parts="secondary" />
+
+<WEAPON level="48" id="550919" parts="melee" />
+<WEAPON level="48" id="10003" parts="primary" />
+<WEAPON level="48" id="0" parts="secondary" />
+
+<WEAPON level="49" id="550900" parts="melee" />
+<WEAPON level="49" id="504007" parts="primary" />
+<WEAPON level="49" id="504502" parts="secondary" />
+
+<WEAPON level="50" id="900930" parts="melee" />
+<WEAPON level="50" id="901025" parts="primary" />
+<WEAPON level="50" id="901057" parts="secondary" />
+
+<WEAPON level="51" id="900889" parts="melee" />
+<WEAPON level="51" id="901088" parts="primary" />
+<WEAPON level="51" id="901076" parts="secondary" />
+
+<WEAPON level="52" id="900927" parts="melee" />
+<WEAPON level="52" id="901057" parts="primary" />
+<WEAPON level="52" id="901031" parts="secondary" />
+
+<WEAPON level="53" id="400525" parts="melee" />
+<WEAPON level="53" id="506005" parts="primary" />
+<WEAPON level="53" id="550927" parts="secondary" />
+
+<WEAPON level="54" id="500006" parts="melee" />
+<WEAPON level="54" id="509008" parts="primary" />
+<WEAPON level="54" id="0" parts="secondary" />
+
+<WEAPON level="55" id="550916" parts="melee" />
+<WEAPON level="55" id="550926" parts="primary" />
+<WEAPON level="55" id="506015" parts="secondary" />
+
+<WEAPON level="56" id="500004" parts="melee" />
+<WEAPON level="56" id="504005" parts="primary" />
+<WEAPON level="56" id="505002" parts="secondary" />
+
+<WEAPON level="57" id="550910" parts="melee" />
+<WEAPON level="57" id="509003" parts="primary" />
+<WEAPON level="57" id="509001" parts="secondary" />
+
+<WEAPON level="58" id="550911" parts="melee" />
+<WEAPON level="58" id="508003" parts="primary" />
+<WEAPON level="58" id="400522" parts="secondary" />
+
+<WEAPON level="59" id="550915" parts="melee" />
+<WEAPON level="59" id="10002" parts="primary" />
+<WEAPON level="59" id="550930" parts="secondary" />
+
+<WEAPON level="60" id="6000000" parts="melee" />
+<WEAPON level="60" id="0" parts="primary" />
+<WEAPON level="60" id="0" parts="secondary" />
+
+<WEAPON level="61" id="900890" parts="melee" />
+<WEAPON level="61" id="901058" parts="primary" />
+<WEAPON level="61" id="901056" parts="secondary" />
+
+<WEAPON level="62" id="900937" parts="melee" />
+<WEAPON level="62" id="901087" parts="primary" />
+<WEAPON level="62" id="901089" parts="secondary" />
+
+<WEAPON level="63" id="500007" parts="melee" />
+<WEAPON level="63" id="550927" parts="primary" />
+<WEAPON level="63" id="550928" parts="secondary" />
+
+<WEAPON level="64" id="550912" parts="melee" />
+<WEAPON level="64" id="550932" parts="primary" />
+<WEAPON level="64" id="508001" parts="secondary" />
+
+<WEAPON level="65" id="500002" parts="melee" />
+<WEAPON level="65" id="509012" parts="primary" />
+<WEAPON level="65" id="509005" parts="secondary" />
+
+<WEAPON level="66" id="550920" parts="melee" />
+<WEAPON level="66" id="504007" parts="primary" />
+<WEAPON level="66" id="10003" parts="secondary" />
+
+<WEAPON level="67" id="550913" parts="melee" />
+<WEAPON level="67" id="509005" parts="primary" />
+<WEAPON level="67" id="505003" parts="secondary" />
+
+<WEAPON level="68" id="500008" parts="melee" />
+<WEAPON level="68" id="504502" parts="primary" />
+<WEAPON level="68" id="505004" parts="secondary" />
+
+<WEAPON level="69" id="500006" parts="melee" />
+<WEAPON level="69" id="550928" parts="primary" />
+<WEAPON level="69" id="506005" parts="secondary" />
+
+<WEAPON level="70" id="900939" parts="melee" />
+<WEAPON level="70" id="0" parts="primary" />
+<WEAPON level="70" id="0" parts="secondary" />
+
+<WEAPON level="71" id="900892" parts="melee" />
+<WEAPON level="71" id="901073" parts="primary" />
+<WEAPON level="71" id="901075" parts="secondary" />
+
+<WEAPON level="72" id="900888" parts="melee" />
+<WEAPON level="72" id="0" parts="primary" />
+<WEAPON level="72" id="0" parts="secondary" />
+
+<WEAPON level="73" id="502012" parts="melee" />
+<WEAPON level="73" id="504501" parts="primary" />
+<WEAPON level="73" id="10002" parts="secondary" />
+
+<WEAPON level="74" id="500007" parts="melee" />
+<WEAPON level="74" id="505004" parts="primary" />
+<WEAPON level="74" id="550927" parts="secondary" />
+
+<WEAPON level="75" id="550918" parts="melee" />
+<WEAPON level="75" id="8004" parts="primary" />
+<WEAPON level="75" id="507001" parts="secondary" />
+
+<WEAPON level="76" id="300000" parts="melee" />
+<WEAPON level="76" id="507003" parts="primary" />
+<WEAPON level="76" id="508003" parts="secondary" />
+
+<WEAPON level="77" id="550904" parts="melee" />
+<WEAPON level="77" id="509009" parts="primary" />
+<WEAPON level="77" id="505001" parts="secondary" />
+
+<WEAPON level="78" id="550917" parts="melee" />
+<WEAPON level="78" id="505002" parts="primary" />
+<WEAPON level="78" id="400522" parts="secondary" />
+
+<WEAPON level="79" id="500007" parts="melee" />
+<WEAPON level="79" id="504504" parts="primary" />
+<WEAPON level="79" id="0" parts="secondary" />
+
+<WEAPON level="80" id="6000000" parts="melee" />
+<WEAPON level="80" id="901076" parts="primary" />
+<WEAPON level="80" id="0" parts="secondary" />
+
+<WEAPON level="81" id="900929" parts="melee" />
+<WEAPON level="81" id="0" parts="primary" />
+<WEAPON level="81" id="0" parts="secondary" />
+
+<WEAPON level="82" id="900938" parts="melee" />
+<WEAPON level="82" id="901048" parts="primary" />
+<WEAPON level="82" id="901059" parts="secondary" />
+
+<WEAPON level="83" id="550912" parts="melee" />
+<WEAPON level="83" id="508003" parts="primary" />
+<WEAPON level="83" id="400501" parts="secondary" />
+
+<WEAPON level="84" id="500007" parts="melee" />
+<WEAPON level="84" id="509005" parts="primary" />
+<WEAPON level="84" id="509003" parts="secondary" />
+
+<WEAPON level="85" id="550910" parts="melee" />
+<WEAPON level="85" id="0" parts="primary" />
+<WEAPON level="85" id="0" parts="secondary" />
+
+<WEAPON level="86" id="500006" parts="melee" />
+<WEAPON level="86" id="550932" parts="primary" />
+<WEAPON level="86" id="10003" parts="secondary" />
+
+<WEAPON level="87" id="550905" parts="melee" />
+<WEAPON level="87" id="504007" parts="primary" />
+<WEAPON level="87" id="550931" parts="secondary" />
+
+<WEAPON level="88" id="550909" parts="melee" />
+<WEAPON level="88" id="504005" parts="primary" />
+<WEAPON level="88" id="400522" parts="secondary" />
+
+<WEAPON level="89" id="500005" parts="melee" />
+<WEAPON level="89" id="507002" parts="primary" />
+<WEAPON level="89" id="508001" parts="secondary" />
+
+<WEAPON level="90" id="900916" parts="melee" />
+<WEAPON level="90" id="901057" parts="primary" />
+<WEAPON level="90" id="0" parts="secondary" />
+
+<WEAPON level="91" id="900928" parts="melee" />
+<WEAPON level="91" id="901058" parts="primary" />
+<WEAPON level="91" id="901079" parts="secondary" />
+
+<WEAPON level="92" id="900885" parts="melee" />
+<WEAPON level="92" id="0" parts="primary" />
+<WEAPON level="92" id="900982" parts="secondary" />
+
+<WEAPON level="93" id="550917" parts="melee" />
+<WEAPON level="93" id="509007" parts="primary" />
+<WEAPON level="93" id="509011" parts="secondary" />
+
+<WEAPON level="94" id="500006" parts="melee" />
+<WEAPON level="94" id="550927" parts="primary" />
+<WEAPON level="94" id="508003" parts="secondary" />
+
+<WEAPON level="95" id="550907" parts="melee" />
+<WEAPON level="95" id="504502" parts="primary" />
+<WEAPON level="95" id="504503" parts="secondary" />
+
+<WEAPON level="96" id="550917" parts="melee" />
+<WEAPON level="96" id="10002" parts="primary" />
+<WEAPON level="96" id="550927" parts="secondary" />
+
+<WEAPON level="97" id="900915" parts="melee" />
+<WEAPON level="97" id="901021" parts="primary" />
+<WEAPON level="97" id="901039" parts="secondary" />
+
+<WEAPON level="98" id="900930" parts="melee" />
+<WEAPON level="98" id="901056" parts="primary" />
+<WEAPON level="98" id="901054" parts="secondary" />
+
+<WEAPON level="99" id="6000000" parts="melee" />
+<WEAPON level="99" id="0" parts="primary" />
+<WEAPON level="99" id="0" parts="secondary" />
+
+<WEAPON level="100" id="900888" parts="melee" />
+<WEAPON level="100" id="901079" parts="primary" />
+<WEAPON level="100" id="901088" parts="secondary" />
+
+</XML>

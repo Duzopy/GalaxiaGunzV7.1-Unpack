@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" ?>
+<XML>
+	<XMLHEADER>version="1.0"</XMLHEADER>
+
+	<SKIN>Default</SKIN>
+
+	<DEFFONT>Tahoma</DEFFONT>
+
+	<IME>false</IME>
+
+	<BAREPORT>
+		<ADDR>www.battlearena.com</ADDR>
+		<DIR>incoming/gunz_US</DIR>
+	</BAREPORT>
+
+	<EMBLEM_URL>https://i.imgur.com/</EMBLEM_URL>
+	<TEMBLEM_URL>https://i.imgur.com/</TEMBLEM_URL>
+
+	<CASHSHOP_URL>https://gunz.galxiagamers.net/</CASHSHOP_URL>
+
+	<HOMEPAGE>
+	    <URL>https://gunz.galxiagamers.net/</URL>
+	    <TITLE>Galaxia GunZ</TITLE>
+	</HOMEPAGE>
+
+	<LOCATORLIST>
+		<LOCATOR id="1" IP="173.44.35.215" />
+		<LOCATOR id="2" IP="173.44.35.215" />
+	</LOCATORLIST>
+
+	<TLOCATORLIST>
+		<LOCATOR id="1" IP="173.44.35.215" />
+		<LOCATOR id="2" IP="173.44.35.215" />
+	</TLOCATORLIST>
+</XML>

@@ -1,0 +1,4601 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<XML ID="Option">
+	<Schema xmlns="MaietData" xmlns:dt="MaietDataTypes" />
+	<FRAME item="Option">
+		<FRAMELOOK>NullFrameLook</FRAMELOOK>
+		<BOUNDS>
+			<X>0</X>
+			<Y>0</Y>
+			<W>-1</W>
+			<H>-1</H>
+		</BOUNDS>
+		<VISIBLE>false</VISIBLE>
+	</FRAME>
+
+	<FRAME item="OptionGroup" parent="Option">
+		<FRAMELOOK>DefaultFrameLook</FRAMELOOK>
+		<BOUNDS>
+			<X>0</X>
+			<Y>0</Y>
+			<W>608</W>
+			<H>480</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>center</HALIGN>
+			<VALIGN>center</VALIGN>
+		</ALIGN>
+		<VISIBLE>TRUE</VISIBLE>
+		<RESIZABLE>false</RESIZABLE>
+		<TEXT>STR:UI_OPTION_01</TEXT> <!-- 옵션 -->
+	</FRAME>
+
+	<!-- Video -->
+	<FRAME item="VideoOptionGroup" parent="OptionGroup">
+		<FRAMELOOK>NullFrameLook</FRAMELOOK>
+		<BOUNDS>
+			<X>180</X>
+			<Y>70</Y>
+			<W>350</W>
+			<H>350</H>
+		</BOUNDS>
+		<VISIBLE>TRUE</VISIBLE>
+		<RESIZABLE>false</RESIZABLE>
+		<FOCUSABLE>false</FOCUSABLE>
+		<MOVABLE>false</MOVABLE>
+	</FRAME>
+
+	<LABEL item="Label" parent="VideoOptionGroup">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>0</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_02</TEXT> <!-- ??? -->
+	</LABEL>
+	<COMBOBOX item="ScreenResolution" parent="VideoOptionGroup">
+		<LISTBOXLOOK>CustomListBoxLook</LISTBOXLOOK>
+		<BUTTONLOOK>ListBoxButtonLook</BUTTONLOOK>
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<TEXTALIGN>
+			<VALIGN>center</VALIGN>
+			<HALIGN>left</HALIGN>
+		</TEXTALIGN>
+		<BOUNDS>
+			<X>105</X>
+			<Y>0</Y>
+			<W>140</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</COMBOBOX>
+	
+	<LABEL item="Label" parent="VideoOptionGroup">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>30</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Fullscreen Mode</TEXT> <!-- ????? -->
+	</LABEL>
+	<COMBOBOX item="FullscreenMode" parent="VideoOptionGroup">
+		<LISTBOXLOOK>CustomListBoxLook</LISTBOXLOOK>
+		<BUTTONLOOK>ListBoxButtonLook</BUTTONLOOK>
+		<FONT>FONTa9</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<TEXTALIGN>
+			<VALIGN>center</VALIGN>
+			<HALIGN>center</HALIGN>
+		</TEXTALIGN>
+		<BOUNDS>
+			<X>105</X>
+			<Y>30</Y>
+			<W>140</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+		<LISTITEM selected="true">FullScreen</LISTITEM>				
+		<LISTITEM>Borderless</LISTITEM>
+		<LISTITEM>Windowed</LISTITEM>
+		<DROPSIZE>80</DROPSIZE> <!-- 140 -->
+		<COMBOTYPE>1</COMBOTYPE>
+	</COMBOBOX>
+
+	<LABEL item="Label" parent="VideoOptionGroup">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>60</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_03</TEXT> <!-- ?? -->
+	</LABEL>
+	<SLIDER item="VideoGamma" parent="VideoOptionGroup">
+		<BOUNDS>
+			<X>105</X>
+			<Y>60</Y>
+			<W>140</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</SLIDER>
+
+	<LABEL item="Label" parent="VideoOptionGroup">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>90</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_04</TEXT> <!-- 반사효과 -->
+	</LABEL>
+	<BUTTON item="Reflection" parent="VideoOptionGroup">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>90</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+
+	<LABEL item="Lightmap Label" parent="VideoOptionGroup">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>120</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_05</TEXT> <!-- 라이트맵 -->
+	</LABEL>
+	<BUTTON item="LightMap" parent="VideoOptionGroup">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>120</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+
+	<LABEL item="Shader Label" parent="VideoOptionGroup">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>150</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_06</TEXT> <!-- 쉐이더 -->
+	</LABEL>
+	<BUTTON item="Shader" parent="VideoOptionGroup">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>150</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+
+	<LABEL item="Label" parent="VideoOptionGroup">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>180</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_07</TEXT>
+	</LABEL>
+	<BUTTON item="DynamicLight" parent="VideoOptionGroup">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>180</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+		<CUSTOM/>
+	</BUTTON>
+
+	<LABEL item="Label" parent="VideoOptionGroup">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>210</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_08</TEXT> <!-- 캐릭터 이미지 품질 -->
+	</LABEL>
+
+	<LABEL item="Label" parent="VideoOptionGroup">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>240</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_09</TEXT> <!-- 배경 이미지 품질 -->
+	</LABEL>
+
+	<LABEL item="Label" parent="VideoOptionGroup">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>270</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_10</TEXT> <!-- 이펙트 품질 -->
+	</LABEL>
+
+	<LABEL item="Label" parent="VideoOptionGroup">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>300</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_11</TEXT> <!-- 텍스쳐 품질 -->
+	</LABEL>
+
+	<COMBOBOX item="CharTexLevel" parent="VideoOptionGroup">
+		<LISTBOXLOOK>CustomListBoxLook</LISTBOXLOOK>
+		<BUTTONLOOK>ListBoxButtonLook</BUTTONLOOK>
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<TEXTALIGN>
+			<VALIGN>center</VALIGN>
+			<HALIGN>center</HALIGN>
+		</TEXTALIGN>
+		<BOUNDS>
+			<X>165</X>
+			<Y>210</Y>
+			<W>80</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+		<LISTITEM selected="true">STR:UI_OPTION_LIST_01_01</LISTITEM> <!-- 좋음 -->
+		<LISTITEM>STR:UI_OPTION_LIST_01_02</LISTITEM> <!-- 보통 -->
+		<LISTITEM>STR:UI_OPTION_LIST_01_03</LISTITEM> <!-- 낮음 -->
+		<LISTITEM>Clean</LISTITEM>
+		<LISTITEM>SClean</LISTITEM>	
+		<DROPSIZE>200</DROPSIZE>
+		<COMBOTYPE>1</COMBOTYPE>
+	</COMBOBOX>
+
+	<COMBOBOX item="MapTexLevel" parent="VideoOptionGroup">
+		<LISTBOXLOOK>CustomListBoxLook</LISTBOXLOOK>
+		<BUTTONLOOK>ListBoxButtonLook</BUTTONLOOK>
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<TEXTALIGN>
+			<VALIGN>center</VALIGN>
+			<HALIGN>center</HALIGN>
+		</TEXTALIGN>
+		<BOUNDS>
+			<X>165</X>
+			<Y>240</Y>
+			<W>80</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+		<LISTITEM selected="true">STR:UI_OPTION_LIST_01_01</LISTITEM> <!-- 좋음 -->
+		<LISTITEM>STR:UI_OPTION_LIST_01_02</LISTITEM> <!-- 보통 -->
+		<LISTITEM>STR:UI_OPTION_LIST_01_03</LISTITEM> <!-- 낮음 -->
+		<DROPSIZE>80</DROPSIZE>
+		<COMBOTYPE>1</COMBOTYPE>
+	</COMBOBOX>
+
+	<COMBOBOX item="EffectLevel" parent="VideoOptionGroup">
+		<LISTBOXLOOK>CustomListBoxLook</LISTBOXLOOK>
+		<BUTTONLOOK>ListBoxButtonLook</BUTTONLOOK>
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<TEXTALIGN>
+			<VALIGN>center</VALIGN>
+			<HALIGN>center</HALIGN>
+		</TEXTALIGN>
+		<BOUNDS>
+			<X>165</X>
+			<Y>270</Y>
+			<W>80</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+		<LISTITEM selected="true">STR:UI_OPTION_LIST_01_01</LISTITEM> <!-- 좋음 -->
+		<LISTITEM>STR:UI_OPTION_LIST_01_02</LISTITEM> <!-- 보통 -->
+		<LISTITEM>STR:UI_OPTION_LIST_01_03</LISTITEM> <!-- 낮음 -->
+		<DROPSIZE>80</DROPSIZE>
+		<COMBOTYPE>1</COMBOTYPE>
+	</COMBOBOX>
+
+	<COMBOBOX item="TextureFormat" parent="VideoOptionGroup">
+		<LISTBOXLOOK>CustomListBoxLook</LISTBOXLOOK>
+		<BUTTONLOOK>ListBoxButtonLook</BUTTONLOOK>
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<TEXTALIGN>
+			<VALIGN>center</VALIGN>
+			<HALIGN>center</HALIGN>
+		</TEXTALIGN>
+		<BOUNDS>
+			<X>165</X>
+			<Y>300</Y>
+			<W>80</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+		<LISTITEM>16bit</LISTITEM>
+		<LISTITEM selected="true">32bit</LISTITEM>
+		<DROPSIZE>80</DROPSIZE>
+		<COMBOTYPE>1</COMBOTYPE>
+	</COMBOBOX>
+
+	<BUTTON item="Optimization" parent="VideoOptionGroup">
+		<BOUNDS>
+			<X>165</X>
+			<Y>330</Y>
+			<W>110</W>
+			<H>25</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+		<TEXT>STR:UI_OPTION_12</TEXT> <!-- ????? -->
+	</BUTTON>
+
+	<!-- Audio -->
+	<FRAME item="AudioOptionGroup" parent="OptionGroup">
+		<FRAMELOOK>NullFrameLook</FRAMELOOK>
+		<BOUNDS>
+			<X>180</X>
+			<Y>70</Y>
+			<W>350</W>
+			<H>480</H>
+		</BOUNDS>
+		<VISIBLE>FALSE</VISIBLE>
+		<RESIZABLE>false</RESIZABLE>
+		<FOCUSABLE>false</FOCUSABLE>
+		<MOVABLE>false</MOVABLE>
+	</FRAME>
+
+	<FRAME item="AudioOptionGroup1" parent="AudioOptionGroup">
+		<FRAMELOOK>NullFrameLook</FRAMELOOK>
+		<BOUNDS>
+			<X>0</X>
+			<Y>0</Y>
+			<W>350</W>
+			<H>480</H>
+		</BOUNDS>
+		<VISIBLE>TRUE</VISIBLE>
+		<RESIZABLE>false</RESIZABLE>
+		<FOCUSABLE>false</FOCUSABLE>
+		<MOVABLE>false</MOVABLE>
+	</FRAME>
+
+	<FRAME item="AudioOptionGroup2" parent="AudioOptionGroup">
+		<FRAMELOOK>NullFrameLook</FRAMELOOK>
+		<BOUNDS>
+			<X>0</X>
+			<Y>0</Y>
+			<W>350</W>
+			<H>480</H>
+		</BOUNDS>
+		<VISIBLE>FALSE</VISIBLE>
+		<RESIZABLE>false</RESIZABLE>
+		<FOCUSABLE>false</FOCUSABLE>
+		<MOVABLE>false</MOVABLE>
+	</FRAME>
+
+
+	<BUTTON item="ControlsoundTabBtn1" parent="AudioOptionGroup">
+		<BOUNDS>
+			<X>0</X>
+			<Y>0</Y>
+			<W>65</W>
+			<H>25</H>
+		</BOUNDS>
+		<TEXT>Settings</TEXT>
+	</BUTTON>
+	<BUTTON item="ControlsoundTabBtn2" parent="AudioOptionGroup">
+		<BOUNDS>
+			<X>70</X>
+			<Y>0</Y>
+			<W>65</W>
+			<H>25</H>
+		</BOUNDS>
+		<TEXT>MP3</TEXT>
+	</BUTTON>
+
+	<TABCONTROL item="ControlTabControl">
+		<TAB button = "ControlsoundTabBtn1" widget = "AudioOptionGroup1"/>
+		<TAB button = "ControlsoundTabBtn2" widget = "AudioOptionGroup2"/>
+		<TABCONTROLLOOK>NullTabLook</TABCONTROLLOOK>
+	</TABCONTROL>
+
+	<LABEL item="LabelBGMMute" parent="AudioOptionGroup1">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>30</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_13</TEXT> <!-- ???? -->
+	</LABEL>
+	<BUTTON item="BGMMute" parent="AudioOptionGroup1">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>30</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+	<LABEL item="LabelBGMVolume" parent="AudioOptionGroup1">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>60</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_14</TEXT> <!-- ???? ?? -->
+	</LABEL>
+	<SLIDER item="BGMVolumeSlider" parent="AudioOptionGroup1">
+		<BOUNDS>
+			<X>105</X>
+			<Y>60</Y>
+			<W>140</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</SLIDER>
+
+	<LABEL item="LabelEffectMute" parent="AudioOptionGroup1">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>90</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_15</TEXT> <!-- ??? -->
+	</LABEL>
+	<BUTTON item="EffectMute" parent="AudioOptionGroup1">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>90</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+	<LABEL item="LabelEffectVolume" parent="AudioOptionGroup1">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>120</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_16</TEXT> <!-- ??? ?? -->
+	</LABEL>
+	<SLIDER item="EffectVolumeSlider" parent="AudioOptionGroup1">
+		<BOUNDS>
+			<X>105</X>
+			<Y>120</Y>
+			<W>140</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</SLIDER>
+
+<!--	<BUTTON item="8BitSound" parent="AudioOptionGroup1">
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>2</X>
+			<Y>130</Y>
+			<W>140</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>8?????</TEXT>
+	</BUTTON>
+
+	<BUTTON item="16BitSound" parent="AudioOptionGroup1">
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>190</X>
+			<Y>130</Y>
+			<W>140</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>16?????</TEXT>
+	</BUTTON>
+	-->
+
+ 	<LABEL item="Label" parent="AudioOptionGroup1">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>150</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>3D Sound Effect</TEXT>
+	</LABEL>
+	<BUTTON item="Effect3De" parent="AudioOptionGroup1">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>150</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+
+	<LABEL item="Label" parent="AudioOptionGroup1">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>180</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_18</TEXT> <!-- 하드웨어 믹싱지원 -->
+	</LABEL>
+	<BUTTON item="HWMixing" parent="AudioOptionGroup1">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>180</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+
+	<LABEL item="Label" parent="AudioOptionGroup1">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>210</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_19</TEXT> <!-- ? ??? ??? -->
+	</LABEL>
+	<BUTTON item="HitSound" parent="AudioOptionGroup1">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>210</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+
+	<LABEL item="Label" parent="AudioOptionGroup1">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>240</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_74</TEXT> <!-- ??? ?? ?? -->
+	</LABEL>
+	<BUTTON item="NarrationSound" parent="AudioOptionGroup1">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>240</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+
+	<LABEL item="Label" parent="AudioOptionGroup1">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>270</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Enable Killstreak system</TEXT> <!-- ??? ?? ?? -->
+	</LABEL>
+	<BUTTON item="KillStreak" parent="AudioOptionGroup1">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>270</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+
+<LABEL item="Label" parent="AudioOptionGroup2">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>30</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_78</TEXT> <!-- 해설자 음성 출력 -->
+	</LABEL>
+	<BUTTON item="CustomMusic" parent="AudioOptionGroup2">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>33</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+	<LABEL item="Label" parent="AudioOptionGroup2">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>45</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_79</TEXT> <!-- 해설자 음성 출력 -->
+	</LABEL>
+	<LABEL item="Label" parent="AudioOptionGroup2">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>62</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Random</TEXT> <!-- 해설자 음성 출력 -->
+	</LABEL>
+	<BUTTON item="RandomMusic" parent="AudioOptionGroup2">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>62</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+	<LABEL item="Label" parent="AudioOptionGroup2">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>86</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Notifications</TEXT> <!-- 해설자 음성 출력 -->
+	</LABEL>
+
+	<BUTTON item="ShowNotifications" parent="AudioOptionGroup2">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>2</X>
+			<Y>86</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+		<BUTTON item="RefreshCustomMusic" parent="AudioOptionGroup2">	
+		<BUTTONLOOK>DefaultButtonLook</BUTTONLOOK>
+		<ANCHORS>
+			<LEFT>true</LEFT>
+			<TOP>true</TOP>
+			<RIGHT>true</RIGHT>
+			<BOTTOM>true</BOTTOM>
+		</ANCHORS>
+		<BOUNDS>
+			<X>2</X>
+			<Y>107</Y>
+			<W>110</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Reload Music</TEXT>
+	</BUTTON>
+
+<!--
+	<LABEL item="LabelEffect3D" parent="AudioOptionGroup1">
+		<BOUNDS>
+			<X>3</X>
+			<Y>91</Y>
+			<W>100</W>
+			<H>16</H>
+		</BOUNDS>
+		<TEXT>3?? ??</TEXT>
+	</LABEL>
+	<BUTTON item="Effect3D" parent="AudioOptionGroup1">
+		<BUTTONLOOK>NormalButton2Look</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>91</Y>
+			<W>16</W>
+			<H>16</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+-->
+
+<!-- Mouse Option -->
+<!--
+	<FRAME item="MouseOptionGroup" parent="OptionGroup">
+		<FRAMELOOK>NullFrameLook</FRAMELOOK>
+		<BOUNDS>
+			<X>140</X>
+			<Y>70</Y>
+			<W>350</W>
+			<H>330</H>
+		</BOUNDS>
+		<VISIBLE>FALSE</VISIBLE>
+		<RESIZABLE>false</RESIZABLE>
+		<FOCUSABLE>false</FOCUSABLE>
+		<MOVABLE>false</MOVABLE>
+	</FRAME>
+-->
+	
+	<!-- Keyboard Option -->
+	<FRAME item="KeyboardOptionGroup" parent="OptionGroup">
+		<FRAMELOOK>NullFrameLook</FRAMELOOK>
+		<BOUNDS>
+			<X>140</X>
+			<Y>40</Y>
+			<W>430</W>
+			<H>430</H>
+		</BOUNDS>
+		<VISIBLE>FALSE</VISIBLE>
+		<RESIZABLE>false</RESIZABLE>
+		<FOCUSABLE>false</FOCUSABLE>
+		<MOVABLE>false</MOVABLE>
+	</FRAME>
+
+	<FRAME item="KeyboardOptionGroup1" parent="KeyboardOptionGroup">
+		<FRAMELOOK>NullFrameLook</FRAMELOOK>
+		<BOUNDS>
+			<X>20</X>
+			<Y>40</Y>
+			<W>350</W>
+			<H>400</H>
+		</BOUNDS>
+		<VISIBLE>TRUE</VISIBLE>
+		<RESIZABLE>false</RESIZABLE>
+		<FOCUSABLE>false</FOCUSABLE>
+		<MOVABLE>false</MOVABLE>
+	</FRAME>
+
+	<FRAME item="KeyboardOptionGroup2" parent="KeyboardOptionGroup">
+		<FRAMELOOK>NullFrameLook</FRAMELOOK>
+		<BOUNDS>
+			<X>20</X>
+			<Y>40</Y>
+			<W>350</W>
+			<H>400</H>
+		</BOUNDS>
+		<VISIBLE>FALSE</VISIBLE>
+		<RESIZABLE>false</RESIZABLE>
+		<FOCUSABLE>false</FOCUSABLE>
+		<MOVABLE>false</MOVABLE>
+	</FRAME>
+	
+	<FRAME item="KeyboardOptionGroup3" parent="KeyboardOptionGroup">
+		<FRAMELOOK>NullFrameLook</FRAMELOOK>
+		<BOUNDS>
+			<X>20</X>
+			<Y>40</Y>
+			<W>350</W>
+			<H>400</H>
+		</BOUNDS>
+		<VISIBLE>FALSE</VISIBLE>
+		<RESIZABLE>false</RESIZABLE>
+		<FOCUSABLE>false</FOCUSABLE>
+		<MOVABLE>false</MOVABLE>
+	</FRAME>
+
+	<FRAME item="KeyboardOptionGroup4" parent="KeyboardOptionGroup">
+		<FRAMELOOK>NullFrameLook</FRAMELOOK>
+		<BOUNDS>
+			<X>20</X>
+			<Y>40</Y>
+			<W>350</W>
+			<H>400</H>
+		</BOUNDS>
+		<VISIBLE>FALSE</VISIBLE>
+		<RESIZABLE>false</RESIZABLE>
+		<FOCUSABLE>false</FOCUSABLE>
+		<MOVABLE>false</MOVABLE>
+	</FRAME>
+	
+	<FRAME item="KeyboardOptionGroup5" parent="KeyboardOptionGroup">
+		<FRAMELOOK>NullFrameLook</FRAMELOOK>
+		<BOUNDS>
+			<X>20</X>
+			<Y>40</Y>
+			<W>350</W>
+			<H>400</H>
+		</BOUNDS>
+		<VISIBLE>FALSE</VISIBLE>
+		<RESIZABLE>false</RESIZABLE>
+		<FOCUSABLE>false</FOCUSABLE>
+		<MOVABLE>false</MOVABLE>
+	</FRAME>
+
+	<FRAME item="KeyboardOptionGroup6" parent="KeyboardOptionGroup">
+		<FRAMELOOK>NullFrameLook</FRAMELOOK>
+		<BOUNDS>
+			<X>20</X>
+			<Y>40</Y>
+			<W>350</W>
+			<H>400</H>
+		</BOUNDS>
+		<VISIBLE>FALSE</VISIBLE>
+		<RESIZABLE>false</RESIZABLE>
+		<FOCUSABLE>false</FOCUSABLE>
+		<MOVABLE>false</MOVABLE>
+	</FRAME>
+
+	<BUTTON item="ControlTabBtn1" parent="KeyboardOptionGroup">
+		<BOUNDS>
+			<X>0</X>
+			<Y>0</Y>
+			<W>65</W>
+			<H>30</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_68</TEXT>
+	</BUTTON>
+	<BUTTON item="ControlTabBtn2" parent="KeyboardOptionGroup">
+		<BOUNDS>
+			<X>70</X>
+			<Y>0</Y>
+			<W>65</W>
+			<H>30</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_69</TEXT>
+	</BUTTON>
+	<BUTTON item="ControlTabBtn3" parent="KeyboardOptionGroup">
+		<BOUNDS>
+			<X>140</X>
+			<Y>0</Y>
+			<W>65</W>
+			<H>30</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_80</TEXT>	<!-- ?? 3 -->
+	</BUTTON>
+	<BUTTON item="ControlTabBtn4" parent="KeyboardOptionGroup">
+		<BOUNDS>
+			<X>210</X>
+			<Y>0</Y>
+			<W>65</W>
+			<H>30</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_70</TEXT>
+	</BUTTON>
+	<BUTTON item="ControlTabBtn5" parent="KeyboardOptionGroup">
+		<BOUNDS>
+			<X>280</X>
+			<Y>0</Y>
+			<W>65</W>
+			<H>30</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_71</TEXT>
+	</BUTTON>
+	<BUTTON item="ControlTabBtn6" parent="KeyboardOptionGroup">
+		<BOUNDS>
+			<X>350</X>
+			<Y>0</Y>
+			<W>65</W>
+			<H>30</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_72</TEXT>
+	</BUTTON>
+
+	<TABCONTROL item="ControlTabControl">
+		<TAB button = "ControlTabBtn1" widget = "KeyboardOptionGroup1"/>
+		<TAB button = "ControlTabBtn2" widget = "KeyboardOptionGroup2"/>
+		<TAB button = "ControlTabBtn3" widget = "KeyboardOptionGroup3"/>
+		<TAB button = "ControlTabBtn4" widget = "KeyboardOptionGroup4"/>
+		<TAB button = "ControlTabBtn5" widget = "KeyboardOptionGroup5"/>
+		<TAB button = "ControlTabBtn6" widget = "KeyboardOptionGroup6"/>
+		<TABCONTROLLOOK>NullTabLook</TABCONTROLLOOK>
+	</TABCONTROL>
+	
+	<!-- action1 tab -->
+	<LABEL item="Label" parent="KeyboardOptionGroup1">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>0</Y>
+			<W>100</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_22</TEXT> <!-- ??? ?? -->
+	</LABEL>
+	<ACTIONKEY item="ForwardActionKey" parent="KeyboardOptionGroup1">
+		<BOUNDS>
+			<X>140</X>
+			<Y>0</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>
+
+	<LABEL item="Label" parent="KeyboardOptionGroup1">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>30</Y>
+			<W>100</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_23</TEXT> <!-- ?? ?? -->
+	</LABEL>
+	<ACTIONKEY item="BackActionKey" parent="KeyboardOptionGroup1">
+		<BOUNDS>
+			<X>140</X>
+			<Y>30</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>
+
+	<LABEL item="Label" parent="KeyboardOptionGroup1">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>60</Y>
+			<W>100</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_24</TEXT> <!-- ???? ?? -->
+	</LABEL>
+	<ACTIONKEY item="LeftActionKey" parent="KeyboardOptionGroup1">
+		<BOUNDS>
+			<X>140</X>
+			<Y>60</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>
+
+	<LABEL item="Label" parent="KeyboardOptionGroup1">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>90</Y>
+			<W>100</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_25</TEXT> <!-- ????? ?? -->
+	</LABEL>
+	<ACTIONKEY item="RightActionKey" parent="KeyboardOptionGroup1">
+		<BOUNDS>
+			<X>140</X>
+			<Y>90</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>
+
+	<LABEL item="Label" parent="KeyboardOptionGroup1">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>120</Y>
+			<W>100</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_59</TEXT> <!-- ?? ?? -->
+	</LABEL>
+	<ACTIONKEY item="UseWeaponActionKey" parent="KeyboardOptionGroup1">
+		<BOUNDS>
+			<X>140</X>
+			<Y>120</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>
+	
+	<LABEL item="Label" parent="KeyboardOptionGroup1">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>150</Y>
+			<W>100</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_73</TEXT> <!-- ?? ??2 -->
+	</LABEL>
+	<ACTIONKEY item="UseWeapon2ActionKey" parent="KeyboardOptionGroup1">
+		<BOUNDS>
+			<X>140</X>
+			<Y>150</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>
+	
+	<LABEL item="Label" parent="KeyboardOptionGroup1">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>180</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_34</TEXT> <!-- ??? -->
+	</LABEL>
+	<ACTIONKEY item="ReloadActionKey" parent="KeyboardOptionGroup1">
+		<BOUNDS>
+			<X>140</X>
+			<Y>180</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>
+
+	<LABEL item="Label" parent="KeyboardOptionGroup1">
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>210</Y>
+			<W>100</W>
+			<H>24</H>
+		</BOUNDS>
+	<TEXT>STR:UI_OPTION_35</TEXT> <!-- ?? -->
+	</LABEL>
+	<ACTIONKEY item="JumpActionKey" parent="KeyboardOptionGroup1">
+		<BOUNDS>
+			<X>140</X>
+			<Y>210</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>
+
+	<LABEL item="Label" parent="KeyboardOptionGroup1">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>240</Y>
+			<W>100</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_39</TEXT> <!-- ?? -->
+	</LABEL>
+	<ACTIONKEY item="DefenceActionKey" parent="KeyboardOptionGroup1">
+		<BOUNDS>
+			<X>140</X>
+			<Y>240</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>
+
+	<LABEL item="Label" parent="KeyboardOptionGroup1">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>270</Y>
+			<W>100</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_31</TEXT> <!-- ???? -->
+	</LABEL>
+	<ACTIONKEY item="PrevousWeaponActionKey" parent="KeyboardOptionGroup1">
+		<BOUNDS>
+			<X>140</X>
+			<Y>270</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>
+
+
+	<LABEL item="Label" parent="KeyboardOptionGroup1">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>300</Y>
+			<W>100</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_32</TEXT> <!-- ???? -->
+	</LABEL>
+	<ACTIONKEY item="NextWeaponActionKey" parent="KeyboardOptionGroup1">
+		<BOUNDS>
+			<X>140</X>
+			<Y>300</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>
+
+
+	<!-- action2 tab -->
+	<LABEL item="Label" parent="KeyboardOptionGroup2">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>0</Y>
+			<W>150</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_26</TEXT> <!-- ?? ?? ?? -->
+	</LABEL>
+	<ACTIONKEY item="MeleeWeaponActionKey" parent="KeyboardOptionGroup2">
+		<BOUNDS>
+			<X>140</X>
+			<Y>0</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>
+
+	<LABEL item="Label" parent="KeyboardOptionGroup2">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>30</Y>
+			<W>100</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_27</TEXT> <!-- ? ?? ?? -->
+	</LABEL>
+	<ACTIONKEY item="PrimaryWeaponActionKey" parent="KeyboardOptionGroup2">
+		<BOUNDS>
+			<X>140</X>
+			<Y>30</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>
+
+	<LABEL item="Label" parent="KeyboardOptionGroup2">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>60</Y>
+			<W>100</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_28</TEXT> <!-- ?? ?? ?? -->
+	</LABEL>
+	<ACTIONKEY item="SecondaryWeaponActionKey" parent="KeyboardOptionGroup2">
+		<BOUNDS>
+			<X>140</X>
+			<Y>60</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>
+
+
+	<LABEL item="Label" parent="KeyboardOptionGroup2">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>90</Y>
+			<W>100</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_81</TEXT> <!-- ???1 ?? -->
+	</LABEL>
+	<ACTIONKEY item="Item1ActionKey" parent="KeyboardOptionGroup2">
+		<BOUNDS>
+			<X>140</X>
+			<Y>90</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>
+
+	<LABEL item="Label" parent="KeyboardOptionGroup2">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>120</Y>
+			<W>120</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_82</TEXT> <!-- ???2 ?? -->
+	</LABEL>
+	<ACTIONKEY item="Item2ActionKey" parent="KeyboardOptionGroup2">
+		<BOUNDS>
+			<X>140</X>
+			<Y>120</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>	
+
+	<LABEL item="Label" parent="KeyboardOptionGroup2">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>150</Y>
+			<W>120</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_85</TEXT> <!-- ???2 ?? -->
+	</LABEL>
+	<ACTIONKEY item="Item3ActionKey" parent="KeyboardOptionGroup2">
+		<BOUNDS>
+			<X>140</X>
+			<Y>150</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>
+	
+	<LABEL item="Label" parent="KeyboardOptionGroup2">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>180</Y>
+			<W>120</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Display Hp/Ap</TEXT> <!-- 아이템2 선택 -->
+	</LABEL>
+	<ACTIONKEY item="HPAPActionKey" parent="KeyboardOptionGroup2">
+		<BOUNDS>
+			<X>140</X>
+			<Y>180</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>
+
+
+	<LABEL item="Label" parent="KeyboardOptionGroup2">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>210</Y>
+			<W>120</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>PMedia Next</TEXT> <!-- 아이템2 선택 -->
+	</LABEL>
+	<ACTIONKEY item="NextActionKey" parent="KeyboardOptionGroup2">
+		<BOUNDS>
+			<X>140</X>
+			<Y>210</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>
+	
+	<LABEL item="Label" parent="KeyboardOptionGroup2">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>240</Y>
+			<W>130</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>PMedia Previous</TEXT> <!-- 아이템2 선택 -->
+	</LABEL>
+	<ACTIONKEY item="PreviousActionKey" parent="KeyboardOptionGroup2">
+		<BOUNDS>
+			<X>140</X>
+			<Y>240</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>
+	
+	<LABEL item="Label" parent="KeyboardOptionGroup2">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>270</Y>
+			<W>120</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Ping System</TEXT> <!-- ???2 ?? -->
+	</LABEL>
+	<ACTIONKEY item="MarkPointActionKey" parent="KeyboardOptionGroup2">
+		<BOUNDS>
+			<X>140</X>
+			<Y>270</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>
+	
+	<!-- action3 tab -->
+	<LABEL item="Label" parent="KeyboardOptionGroup3">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>0</Y>
+			<W>100</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_40</TEXT> <!-- 채팅창보기 -->
+	</LABEL>
+	<ACTIONKEY item="ToggleChatActionKey" parent="KeyboardOptionGroup3">
+		<BOUNDS>
+			<X>140</X>
+			<Y>0</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>
+	
+	<LABEL item="Label" parent="KeyboardOptionGroup3">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>30</Y>
+			<W>100</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_36</TEXT> <!-- ?? ?? -->
+	</LABEL>
+	<ACTIONKEY item="ScoreActionKey" parent="KeyboardOptionGroup3">
+		<BOUNDS>
+			<X>140</X>
+			<Y>30</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>
+
+
+	<LABEL item="Label" parent="KeyboardOptionGroup3">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>60</Y>
+			<W>100</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_37</TEXT> <!-- ???? -->
+	</LABEL>
+	<ACTIONKEY item="ScreenShotActionKey" parent="KeyboardOptionGroup3">
+		<BOUNDS>
+			<X>140</X>
+			<Y>60</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>
+
+	<LABEL item="Label" parent="KeyboardOptionGroup3">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>90</Y>
+			<W>100</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_38</TEXT> <!-- ?? -->
+	</LABEL>
+	<ACTIONKEY item="RecordActionKey" parent="KeyboardOptionGroup3">
+		<BOUNDS>
+			<X>140</X>
+			<Y>90</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>
+		
+	<LABEL item="Label" parent="KeyboardOptionGroup3">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>120</Y>
+			<W>100</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_75</TEXT> <!-- ??? ?? -->
+	</LABEL>
+	<ACTIONKEY item="MovingPictureActionKey" parent="KeyboardOptionGroup3">
+		<BOUNDS>
+			<X>140</X>
+			<Y>120</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>
+	
+	<LABEL item="Label" parent="KeyboardOptionGroup3">
+		<FONT>FONTa9</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>210</Y>
+			<W>100</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Chat</TEXT>
+	</LABEL>
+	<ACTIONKEY item="ChatActionKey" parent="KeyboardOptionGroup3">
+		<BOUNDS>
+			<X>140</X>
+			<Y>210</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>
+	
+	<LABEL item="Label" parent="KeyboardOptionGroup3">
+		<FONT>FONTa9</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>240</Y>
+			<W>100</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Team chat</TEXT>
+	</LABEL>
+	<ACTIONKEY item="TeamChatActionKey" parent="KeyboardOptionGroup3">
+		<BOUNDS>
+			<X>140</X>
+			<Y>240</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>
+
+	<!-- emotion tab -->
+	<LABEL item="Label" parent="KeyboardOptionGroup4">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>0</Y>
+			<W>100</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_60</TEXT> <!-- ?? -->
+	</LABEL>
+	<ACTIONKEY item="TauntActionKey" parent="KeyboardOptionGroup4">
+		<BOUNDS>
+			<X>140</X>
+			<Y>0</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>
+
+	<LABEL item="Label" parent="KeyboardOptionGroup4">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>30</Y>
+			<W>100</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_61</TEXT> <!-- ?? -->
+	</LABEL>
+	<ACTIONKEY item="BowActionKey" parent="KeyboardOptionGroup4">
+		<BOUNDS>
+			<X>140</X>
+			<Y>30</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>
+
+	<LABEL item="Label" parent="KeyboardOptionGroup4">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>60</Y>
+			<W>100</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_62</TEXT> <!-- ? ??? -->
+	</LABEL>
+	<ACTIONKEY item="WaveActionKey" parent="KeyboardOptionGroup4">
+		<BOUNDS>
+			<X>140</X>
+			<Y>60</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>
+
+	<LABEL item="Label" parent="KeyboardOptionGroup4">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>90</Y>
+			<W>100</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_63</TEXT> <!-- ?? -->
+	</LABEL>
+	<ACTIONKEY item="LaughActionKey" parent="KeyboardOptionGroup4">
+		<BOUNDS>
+			<X>140</X>
+			<Y>90</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>
+
+	<LABEL item="Label" parent="KeyboardOptionGroup4">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>120</Y>
+			<W>150</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_64</TEXT> <!-- ?? -->
+	</LABEL>
+	<ACTIONKEY item="CryActionKey" parent="KeyboardOptionGroup4">
+		<BOUNDS>
+			<X>140</X>
+			<Y>120</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>
+
+	<LABEL item="Label" parent="KeyboardOptionGroup4">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>150</Y>
+			<W>100</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_65</TEXT> <!-- ? -->
+	</LABEL>
+	<ACTIONKEY item="DanceActionKey" parent="KeyboardOptionGroup4">
+		<BOUNDS>
+			<X>140</X>
+			<Y>150</Y>
+			<W>200</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>
+	
+	
+	<!-- mouse tab -->
+	<LABEL item="Label" parent="KeyboardOptionGroup5">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>3</Y>
+			<W>100</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_76</TEXT> <!-- ??? ?? ?? -->
+	</LABEL>
+	<ACTIONKEY item="MouseSensitivityDecActionKey" parent="KeyboardOptionGroup5">
+		<BOUNDS>
+			<X>190</X>
+			<Y>3</Y>
+			<W>160</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>
+	
+	<LABEL item="Label" parent="KeyboardOptionGroup5">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>32</Y>
+			<W>100</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_77</TEXT> <!-- ??? ?? ?? -->
+	</LABEL>
+	<ACTIONKEY item="MouseSensitivityIncActionKey" parent="KeyboardOptionGroup5">
+		<BOUNDS>
+			<X>190</X>
+			<Y>32</Y>
+			<W>160</W>
+			<H>24</H>
+		</BOUNDS>
+	</ACTIONKEY>
+	
+	<LABEL item="Label" parent="KeyboardOptionGroup5">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>61</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_20</TEXT> <!-- ??? ?? -->
+	</LABEL>
+	<SLIDER item="MouseSensitivitySlider" parent="KeyboardOptionGroup5">
+		<BOUNDS>
+			<X>105</X>
+			<Y>61</Y>
+			<W>140</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</SLIDER>
+	
+	<EDIT item="MouseSensitivityEdit" parent="KeyboardOptionGroup5">
+		<BOUNDS>
+			<X>210</X>
+			<Y>90</Y>
+			<W>140</W>
+			<H>24</H>
+		</BOUNDS>
+	</EDIT>
+	
+	<LABEL item="Label" parent="KeyboardOptionGroup5">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>119</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_21</TEXT> <!-- ??? ?? ?? -->
+	</LABEL>
+	<BUTTON item="InvertMouse" parent="KeyboardOptionGroup5">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>326</X>
+			<Y>119</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+	</BUTTON>
+		
+	<!-- joystick tab -->
+	<LABEL item="Label" parent="KeyboardOptionGroup6">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>3</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_66</TEXT> <!-- ???? ???? ?? -->
+	</LABEL>
+	<SLIDER item="JoystickSensitivitySlider" parent="KeyboardOptionGroup6">
+		<BOUNDS>
+			<X>125</X>
+			<Y>3</Y>
+			<W>140</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</SLIDER>
+	
+	<LABEL item="Label" parent="KeyboardOptionGroup6">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>20</X>
+			<Y>32</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_67</TEXT> <!-- ???? ?? ?? -->
+	</LABEL>
+	<BUTTON item="InvertJoystick" parent="KeyboardOptionGroup6">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>316</X>
+			<Y>32</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+	</BUTTON>
+	
+	<BUTTON item="DefaultSettingLoad" parent="KeyboardOptionGroup">
+		<ANCHORS>
+			<LEFT>true</LEFT>
+			<TOP>true</TOP>
+			<RIGHT>true</RIGHT>
+			<BOTTOM>true</BOTTOM>
+		</ANCHORS>
+		<BOUNDS>
+			<X>20</X>
+			<Y>389</Y>
+			<W>140</W>
+			<H>25</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_41</TEXT> <!-- ?????? -->
+		<WIRELOOK/>
+	</BUTTON>
+
+	<!-- Etc Option -->
+	<FRAME item="EtcOptionGroup" parent="OptionGroup">
+		<FRAMELOOK>NullFrameLook</FRAMELOOK>
+		<BOUNDS>
+			<X>180</X>
+			<Y>70</Y>
+			<W>350</W>
+			<H>350</H>
+		</BOUNDS>
+		<VISIBLE>FALSE</VISIBLE>
+		<RESIZABLE>false</RESIZABLE>
+		<FOCUSABLE>false</FOCUSABLE>
+		<MOVABLE>false</MOVABLE>
+	</FRAME>
+	<LABEL item="Label" parent="EtcOptionGroup">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>0</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_42</TEXT> <!-- ????? ???? -->
+	</LABEL>
+	<EDIT item="NetworkPort1" parent="EtcOptionGroup">
+        <EDITLOOK>NullEditLook</EDITLOOK>
+		<BOUNDS>
+			<X>210</X>
+			<Y>0</Y>
+			<W>60</W>
+			<H>24</H>
+		</BOUNDS>
+	</EDIT>
+	<LABEL item="Label" parent="EtcOptionGroup">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>275</X>
+			<Y>0</Y>
+			<W>20</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>~</TEXT>
+	</LABEL>
+	<EDIT item="NetworkPort2" parent="EtcOptionGroup">
+        <EDITLOOK>NullEditLook</EDITLOOK>
+		<BOUNDS>
+			<X>290</X>
+			<Y>0</Y>
+			<W>60</W>
+			<H>24</H>
+		</BOUNDS>
+	</EDIT>
+<!--	
+	<LABEL item="Label" parent="EtcOptionGroup">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>30</Y>
+			<W>320</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_43</TEXT> 
+	</LABEL>		
+	
+	<TEXTAREA item="Option_Textarea01" parent="EtcOptionGroup">
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>30</Y>
+			<W>310</W>
+			<H>55</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_43</TEXT>
+		<EDITABLE>false</EDITABLE>
+	</TEXTAREA>
+		
+
+	<BUTTON item="BoostOption" parent="EtcOptionGroup">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>30</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+-->	
+	<LABEL item="LanguageSelectLabel" parent="EtcOptionGroup">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>60</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_LANGUAGE_SELECT</TEXT> <!-- ?? ?? ? -->
+	</LABEL>
+	<COMBOBOX item="LanguageSelectComboBox" parent="EtcOptionGroup">
+		<LISTBOXLOOK>CustomListBoxLook</LISTBOXLOOK>
+		<BUTTONLOOK>ListBoxButtonLook</BUTTONLOOK>
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<TEXTALIGN>
+			<VALIGN>center</VALIGN>
+			<HALIGN>left</HALIGN>
+		</TEXTALIGN>
+		<BOUNDS>
+			<X>105</X>
+			<Y>60</Y>
+			<W>90</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+		<DROPSIZE>80</DROPSIZE>
+		<COMBOTYPE>1</COMBOTYPE>
+	</COMBOBOX>
+	
+	<LABEL item="Label" parent="EtcOptionGroup">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>80</Y>
+			<W>320</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_44</TEXT> <!-- ?? ?? ?? -->
+	</LABEL>
+	<LABEL item="Label" parent="EtcOptionGroup">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>40</X>
+			<Y>102</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_45</TEXT> <!-- ?? ?? ? ?? -->
+	</LABEL>
+	<BUTTON item="NormalChatOption" parent="EtcOptionGroup">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>10</X>
+			<Y>102</Y>
+			<W>130</W>
+			<H>24</H>
+		</BOUNDS>
+	</BUTTON>
+	<LABEL item="Label" parent="EtcOptionGroup">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>200</X>
+			<Y>102</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_46</TEXT> <!-- ? ?? ? ?? -->
+	</LABEL>
+	<BUTTON item="TeamChatOption" parent="EtcOptionGroup">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>170</X>
+			<Y>102</Y>
+			<W>130</W>
+			<H>24</H>
+		</BOUNDS>
+	</BUTTON>
+	<LABEL item="Label" parent="EtcOptionGroup">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>40</X>
+			<Y>122</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_47</TEXT> <!-- ?? ?? ? ?? -->
+	</LABEL>
+	<BUTTON item="ClanChatOption" parent="EtcOptionGroup">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>10</X>
+			<Y>122</Y>
+			<W>130</W>
+			<H>24</H>
+		</BOUNDS>
+	</BUTTON>
+	<LABEL item="Label" parent="EtcOptionGroup">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>200</X>
+			<Y>122</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_48</TEXT> <!-- ?? ?? -->
+	</LABEL>
+	<BUTTON item="WhisperOption" parent="EtcOptionGroup">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>170</X>
+			<Y>122</Y>
+			<W>130</W>
+			<H>24</H>
+		</BOUNDS>
+	</BUTTON>
+	
+	<LABEL item="Label" parent="EtcOptionGroup">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>150</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_MOVINGPICTURE_01</TEXT> <!-- ???(???) -->
+	</LABEL>
+	<COMBOBOX item="MovingPictureResolution" parent="EtcOptionGroup">
+		<LISTBOXLOOK>CustomListBoxLook</LISTBOXLOOK>
+		<BUTTONLOOK>ListBoxButtonLook</BUTTONLOOK>
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<TEXTALIGN>
+			<VALIGN>center</VALIGN>
+			<HALIGN>left</HALIGN>
+		</TEXTALIGN>
+		<BOUNDS>
+			<X>105</X>
+			<Y>150</Y>
+			<W>90</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+		<LISTITEM selected="true">STR:UI_OPTION_MOVINGPICTURE_02</LISTITEM> <!-- 320 X 240 -->
+		<LISTITEM>STR:UI_OPTION_MOVINGPICTURE_03</LISTITEM> <!-- 640 X 480 -->
+		<LISTITEM>STR:UI_OPTION_MOVINGPICTURE_04</LISTITEM> <!-- 1 : 1 -->
+		<DROPSIZE>80</DROPSIZE>
+		<COMBOTYPE>1</COMBOTYPE>
+	</COMBOBOX>
+
+	<LABEL item="Label" parent="EtcOptionGroup">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>180</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_MOVINGPICTURE_11</TEXT> <!-- ????(????)(???) -->
+	</LABEL>
+	<COMBOBOX item="MovingPictureFileSize" parent="EtcOptionGroup">
+		<LISTBOXLOOK>CustomListBoxLook</LISTBOXLOOK>
+		<BUTTONLOOK>ListBoxButtonLook</BUTTONLOOK>
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<TEXTALIGN>
+			<VALIGN>center</VALIGN>
+			<HALIGN>left</HALIGN>
+		</TEXTALIGN>
+		<BOUNDS>
+			<X>105</X>
+			<Y>180</Y>
+			<W>90</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+		<LISTITEM selected="true">STR:UI_OPTION_MOVINGPICTURE_12</LISTITEM> <!-- 100MB -->
+		<LISTITEM>STR:UI_OPTION_MOVINGPICTURE_13</LISTITEM> <!-- 300MB -->
+		<LISTITEM>STR:UI_OPTION_MOVINGPICTURE_14</LISTITEM> <!-- 500MB -->
+		<LISTITEM>STR:UI_OPTION_MOVINGPICTURE_15</LISTITEM> <!-- ??? -->
+		<DROPSIZE>80</DROPSIZE>
+		<COMBOTYPE>1</COMBOTYPE>
+	</COMBOBOX>
+	
+	<LABEL item="Label" parent="EtcOptionGroup">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>210</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_50</TEXT> <!-- ??? -->
+	</LABEL>
+	<COMBOBOX item="CrossHairComboBox" parent="EtcOptionGroup">
+		<LISTBOXLOOK>CustomListBoxLook</LISTBOXLOOK>
+		<BUTTONLOOK>ListBoxButtonLook</BUTTONLOOK>
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<TEXTALIGN>
+			<VALIGN>center</VALIGN>
+			<HALIGN>left</HALIGN>
+		</TEXTALIGN>
+		<BOUNDS>
+			<X>105</X>
+			<Y>210</Y>
+			<W>90</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+		<DROPSIZE>120</DROPSIZE>
+	</COMBOBOX>
+	<CANVAS item="CrossHairPreviewCanvas" parent="EtcOptionGroup">
+		<FRAMELOOK>NullFrameLook</FRAMELOOK>
+		<BOUNDS>
+			<X>180</X>
+			<Y>210</Y>
+			<W>64</W>
+			<H>64</H>
+		</BOUNDS>
+		<VISIBLE>TRUE</VISIBLE>
+		<RESIZABLE>FALSE</RESIZABLE>
+		<MOVABLE>FALSE</MOVABLE>
+		<!-- <ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN> -->
+	</CANVAS>
+	
+	<LABEL item="Label" parent="EtcOptionGroup">
+		<FONT>FONTa10_O2Wht</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>240</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+	    <TEXT>Crosshair Color</TEXT>
+	</LABEL>
+	
+	<COMBOBOX item="CrossColor" parent="EtcOptionGroup">
+		<LISTBOXLOOK>CustomListBoxLook</LISTBOXLOOK>
+		<BUTTONLOOK>ListBoxButtonLook</BUTTONLOOK>
+		<FONT>FONTa10_O2Wht</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<TEXTALIGN>
+			<VALIGN>center</VALIGN>
+			<HALIGN>left</HALIGN>
+		</TEXTALIGN>
+		<BOUNDS>
+			<X>290</X>
+			<Y>240</Y>
+			<W>90</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+		    <HALIGN>right</HALIGN>
+		</ALIGN>
+		<LISTITEM selected="true">White</LISTITEM>
+		<LISTITEM>Red</LISTITEM>
+		<LISTITEM>Green</LISTITEM>
+		<LISTITEM>Blue</LISTITEM>
+		<LISTITEM>Yellow</LISTITEM>
+		<LISTITEM>Purple</LISTITEM>
+		<LISTITEM>Black</LISTITEM>
+		<LISTITEM>Pink</LISTITEM>
+		<LISTITEM>Cyan</LISTITEM>
+		<DROPSIZE>80</DROPSIZE>
+		<COMBOTYPE>1</COMBOTYPE>
+	</COMBOBOX>
+	
+    <LABEL item="Label" parent="EtcOptionGroup">
+        <FONT>FONTa8</FONT>
+        <TEXTCOLOR>
+            <R>205</R>
+            <G>205</G>
+            <B>205</B>
+        </TEXTCOLOR>
+        <BOUNDS>
+			<X>2</X>
+			<Y>270</Y>
+            <W>300</W>
+            <H>24</H>
+        </BOUNDS>
+        <TEXT>Crosshair Size</TEXT>
+    </LABEL>
+    <EDIT item="CrossSize" parent="EtcOptionGroup">
+        <BOUNDS>
+			<X>290</X>
+			<Y>270</Y>
+            <W>60</W>
+            <H>24</H>
+        </BOUNDS>
+    </EDIT> 
+		
+	<LABEL item="Label" parent="EtcOptionGroup">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>300</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_49</TEXT> <!-- ???? -->
+	</LABEL>
+	<BUTTON item="InviteOption" parent="EtcOptionGroup">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>300</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+	
+	<!-- Macro Option -->
+	<FRAME item="MacroOptionGroup" parent="OptionGroup">
+		<FRAMELOOK>NullFrameLook</FRAMELOOK>
+		<BOUNDS>
+			<X>140</X>
+			<Y>70</Y>
+			<W>350</W>
+			<H>300</H>
+		</BOUNDS>
+		<VISIBLE>FALSE</VISIBLE>
+		<RESIZABLE>false</RESIZABLE>
+		<FOCUSABLE>false</FOCUSABLE>
+		<MOVABLE>false</MOVABLE>
+	</FRAME>
+
+	<LABEL item="Label" parent="MacroOptionGroup">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>0</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_51</TEXT> <!-- F1 Key -->
+	</LABEL>
+	<EDIT item="MacroF1" parent="MacroOptionGroup">
+        <EDITLOOK>NullEditLook</EDITLOOK>
+		<BOUNDS>
+			<X>30</X>
+			<Y>0</Y>
+			<W>270</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</EDIT>
+
+	<LABEL item="Label" parent="MacroOptionGroup">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>30</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_52</TEXT> <!-- F2 Key -->
+	</LABEL>
+	<EDIT item="MacroF2" parent="MacroOptionGroup">
+        <EDITLOOK>NullEditLook</EDITLOOK>
+		<BOUNDS>
+			<X>30</X>
+			<Y>30</Y>
+			<W>270</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</EDIT>
+
+	<LABEL item="Label" parent="MacroOptionGroup">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>60</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_53</TEXT> <!-- F3 Key -->
+	</LABEL>
+	<EDIT item="MacroF3" parent="MacroOptionGroup">
+        <EDITLOOK>NullEditLook</EDITLOOK>
+		<BOUNDS>
+			<X>30</X>
+			<Y>60</Y>
+			<W>270</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</EDIT>
+
+	<LABEL item="Label" parent="MacroOptionGroup">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>90</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_54</TEXT> <!-- F4 Key -->
+	</LABEL>
+	<EDIT item="MacroF4" parent="MacroOptionGroup">
+        <EDITLOOK>NullEditLook</EDITLOOK>
+		<BOUNDS>
+			<X>30</X>
+			<Y>90</Y>
+			<W>270</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</EDIT>
+
+	<LABEL item="Label" parent="MacroOptionGroup">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>120</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_55</TEXT> <!-- F5 Key -->
+	</LABEL>
+	<EDIT item="MacroF5" parent="MacroOptionGroup">
+        <EDITLOOK>NullEditLook</EDITLOOK>
+		<BOUNDS>
+			<X>30</X>
+			<Y>120</Y>
+			<W>270</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</EDIT>
+
+	<LABEL item="Label" parent="MacroOptionGroup">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>150</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_56</TEXT> <!-- F6 Key -->
+	</LABEL>
+	<EDIT item="MacroF6" parent="MacroOptionGroup">
+        <EDITLOOK>NullEditLook</EDITLOOK>
+		<BOUNDS>
+			<X>30</X>
+			<Y>150</Y>
+			<W>270</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>	<HALIGN>right</HALIGN></ALIGN>
+	</EDIT>
+
+	<LABEL item="Label" parent="MacroOptionGroup">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>180</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_57</TEXT> <!-- F7 Key -->
+	</LABEL>
+	<EDIT item="MacroF7" parent="MacroOptionGroup">
+        <EDITLOOK>NullEditLook</EDITLOOK>
+		<BOUNDS>
+			<X>30</X>
+			<Y>180</Y>
+			<W>270</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>	<HALIGN>right</HALIGN></ALIGN>
+	</EDIT>
+
+	<LABEL item="Label" parent="MacroOptionGroup">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>210</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_OPTION_58</TEXT> <!-- F8 Key -->
+	</LABEL>
+	<EDIT item="MacroF8" parent="MacroOptionGroup">
+        <EDITLOOK>NullEditLook</EDITLOOK>
+		<BOUNDS>
+			<X>30</X>
+			<Y>210</Y>
+			<W>270</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>	<HALIGN>right</HALIGN></ALIGN>
+	</EDIT>
+
+<!-- OTHERS OPTIONS -->
+<FRAME item="OthersOptionGroup" parent="OptionGroup">
+		<FRAMELOOK>NullFrameLook</FRAMELOOK>
+		<BOUNDS>
+			<X>180</X>
+			<Y>70</Y>
+			<W>350</W>
+			<H>480</H>
+		</BOUNDS>
+		<VISIBLE>FALSE</VISIBLE>
+		<RESIZABLE>false</RESIZABLE>
+		<FOCUSABLE>false</FOCUSABLE>
+		<MOVABLE>false</MOVABLE>
+	</FRAME>
+
+	<FRAME item="OthersOptionGroup1" parent="OthersOptionGroup">
+		<FRAMELOOK>NullFrameLook</FRAMELOOK>
+		<BOUNDS>
+			<X>0</X>
+			<Y>0</Y>
+			<W>350</W>
+			<H>480</H>
+		</BOUNDS>
+		<VISIBLE>TRUE</VISIBLE>
+		<RESIZABLE>false</RESIZABLE>
+		<FOCUSABLE>false</FOCUSABLE>
+		<MOVABLE>false</MOVABLE>
+	</FRAME>
+
+	<FRAME item="OthersOptionGroup2" parent="OthersOptionGroup">
+		<FRAMELOOK>NullFrameLook</FRAMELOOK>
+		<BOUNDS>
+			<X>0</X>
+			<Y>0</Y>
+			<W>350</W>
+			<H>480</H>
+		</BOUNDS>
+		<VISIBLE>FALSE</VISIBLE>
+		<RESIZABLE>false</RESIZABLE>
+		<FOCUSABLE>false</FOCUSABLE>
+		<MOVABLE>false</MOVABLE>
+	</FRAME>
+	
+	<FRAME item="OthersOptionGroup3" parent="OthersOptionGroup">
+		<FRAMELOOK>NullFrameLook</FRAMELOOK>
+		<BOUNDS>
+			<X>0</X>
+			<Y>0</Y>
+			<W>350</W>
+			<H>480</H>
+		</BOUNDS>
+		<VISIBLE>FALSE</VISIBLE>
+		<RESIZABLE>false</RESIZABLE>
+		<FOCUSABLE>false</FOCUSABLE>
+		<MOVABLE>false</MOVABLE>
+	</FRAME>
+	
+	<FRAME item="OthersOptionGroup4" parent="OthersOptionGroup">
+		<FRAMELOOK>NullFrameLook</FRAMELOOK>
+		<BOUNDS>
+			<X>0</X>
+			<Y>0</Y>
+			<W>350</W>
+			<H>480</H>
+		</BOUNDS>
+		<VISIBLE>FALSE</VISIBLE>
+		<RESIZABLE>false</RESIZABLE>
+		<FOCUSABLE>false</FOCUSABLE>
+		<MOVABLE>false</MOVABLE>
+	</FRAME>
+
+	<BUTTON item="ControlotherTabBtn1" parent="OthersOptionGroup">
+		<BOUNDS>
+			<X>0</X>
+			<Y>0</Y>
+			<W>65</W>
+			<H>25</H>
+		</BOUNDS>
+		<TEXT>Part 1</TEXT>
+	</BUTTON>
+	<BUTTON item="ControlotherTabBtn2" parent="OthersOptionGroup">
+		<BOUNDS>
+			<X>70</X>
+			<Y>0</Y>
+			<W>65</W>
+			<H>25</H>
+		</BOUNDS>
+		<TEXT>Part 2</TEXT>
+	</BUTTON>
+	<BUTTON item="ControlotherTabBtn3" parent="OthersOptionGroup">
+		<BOUNDS>
+			<X>140</X>
+			<Y>0</Y>
+			<W>65</W>
+			<H>25</H>
+		</BOUNDS>
+		<TEXT>Part 3</TEXT>
+	</BUTTON>
+	<BUTTON item="ControlotherTabBtn4" parent="OthersOptionGroup">
+		<BOUNDS>
+			<X>210</X>
+			<Y>0</Y>
+			<W>65</W>
+			<H>25</H>
+		</BOUNDS>
+		<TEXT>Part 4</TEXT>
+	</BUTTON>
+
+	<TABCONTROL item="ControlTabControl">
+		<TAB button = "ControlotherTabBtn1" widget = "OthersOptionGroup1"/>
+		<TAB button = "ControlotherTabBtn2" widget = "OthersOptionGroup2"/>
+		<TAB button = "ControlotherTabBtn3" widget = "OthersOptionGroup3"/>
+		<TAB button = "ControlotherTabBtn4" widget = "OthersOptionGroup4"/>
+		<TABCONTROLLOOK>NullTabLook</TABCONTROLLOOK>
+	</TABCONTROL>
+	
+	<LABEL item="SHOWDASH Label" parent="OthersOptionGroup1">
+		<FONT>FONTa9</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>30</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Dash Trail</TEXT>
+	</LABEL>
+	<COMBOBOX item="SHOWDASH" parent="OthersOptionGroup1">
+		<LISTBOXLOOK>CustomListBoxLook</LISTBOXLOOK>
+		<BUTTONLOOK>ListBoxButtonLook</BUTTONLOOK>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<TEXTALIGN>
+			<VALIGN>center</VALIGN>
+			<HALIGN>left</HALIGN>
+		</TEXTALIGN>
+		<BOUNDS>
+			<X>229</X>
+			<Y>30</Y>
+			<W>80</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+		<LISTITEM selected="true">All</LISTITEM>
+		<LISTITEM>Only Me</LISTITEM>
+		<LISTITEM>Default Dash</LISTITEM>
+		<LISTITEM>Disable</LISTITEM>
+		<DROPSIZE>80</DROPSIZE>
+		<COMBOTYPE>1</COMBOTYPE>
+	</COMBOBOX>	
+	
+	<LABEL item="Archetype Label" parent="OthersOptionGroup1">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>60</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Archetype Config</TEXT>
+	</LABEL>
+
+	<BUTTON item="Archetype" parent="OthersOptionGroup1">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>60</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+
+
+	<LABEL item="Label" parent="OthersOptionGroup1">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>90</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Maximin Frames Limit (FPS)</TEXT> 
+	</LABEL>
+	<EDIT item="FrameLimit_PerSecond" parent="OthersOptionGroup1">
+        <EDITLOOK>NullEditLook</EDITLOOK>
+		<BOUNDS>
+			<X>229</X>
+			<Y>90</Y>
+			<W>60</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+		<TOOLTIP>Acceptable values: 0 or 60~1000. Recommended: 250</TOOLTIP>
+	</EDIT>
+
+	<LABEL item="Label" parent="OthersOptionGroup1">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>120</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Camera Distace</TEXT> 
+	</LABEL>
+
+	<EDIT item="CameraDistEdit" parent="OthersOptionGroup1">
+        <EDITLOOK>NullEditLook</EDITLOOK>
+		<BOUNDS>
+			<X>229</X>
+			<Y>120</Y>
+			<W>60</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+		<HALIGN>right</HALIGN>
+		</ALIGN>
+	</EDIT>
+
+	<LABEL item="Label" parent="OthersOptionGroup1">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>150</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Sword Trail Effect</TEXT> <!-- 텍스쳐 품질 -->
+	</LABEL>
+	<COMBOBOX item="TrailLevel" parent="OthersOptionGroup1">
+		<LISTBOXLOOK>CustomListBoxLook</LISTBOXLOOK>
+		<BUTTONLOOK>ListBoxButtonLook</BUTTONLOOK>
+		<BOUNDS>
+			<X>229</X>
+			<Y>150</Y>
+			<W>80</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+		<LISTITEM selected="true">0</LISTITEM> 
+		<LISTITEM>1</LISTITEM>
+		<LISTITEM>2</LISTITEM>
+		<LISTITEM>3</LISTITEM>
+		<LISTITEM>4</LISTITEM>	
+		<LISTITEM>5</LISTITEM>	
+		<DROPSIZE>200</DROPSIZE>
+		<COMBOTYPE>1</COMBOTYPE>
+		<ALIGN>
+		<HALIGN>right</HALIGN>
+		</ALIGN>
+	</COMBOBOX>
+
+	<LABEL item="TrailColorLabel" parent="OthersOptionGroup1">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>180</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Sword Trail Color</TEXT> <!-- 텍스쳐 품질 -->
+	</LABEL>
+	<COMBOBOX item="TrailColor" parent="OthersOptionGroup1">
+		<LISTBOXLOOK>CustomListBoxLook</LISTBOXLOOK>
+		<BUTTONLOOK>ListBoxButtonLook</BUTTONLOOK>
+		<BOUNDS>
+			<X>229</X>
+			<Y>180</Y>
+			<W>80</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+		<LISTITEM>Red/Pink</LISTITEM> 
+		<LISTITEM>Blue/Cyan</LISTITEM>
+		<LISTITEM>Yellow/Green</LISTITEM>
+		<LISTITEM>Orange/Mint</LISTITEM>
+		<LISTITEM>Purple/Mint</LISTITEM>	
+		<LISTITEM>Green/Light</LISTITEM>	
+		<LISTITEM>Blue/Mint</LISTITEM>	
+		<LISTITEM>Brown</LISTITEM>	
+		<LISTITEM>MultiColor</LISTITEM>	
+		<LISTITEM selected="true">White</LISTITEM> 
+		<DROPSIZE>200</DROPSIZE>
+		<COMBOTYPE>1</COMBOTYPE>
+		<ALIGN>
+		<HALIGN>right</HALIGN>
+		</ALIGN>
+	</COMBOBOX>
+
+    <LABEL item="Label" parent="OthersOptionGroup1">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>210</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Low Poly Model</TEXT> 
+	</LABEL>	
+	<COMBOBOX item="lowpoly" parent="OthersOptionGroup1">
+		<LISTBOXLOOK>CustomListBoxLook</LISTBOXLOOK>
+		<BUTTONLOOK>ListBoxButtonLook</BUTTONLOOK>
+		<FONT>FONTa9</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<TEXTALIGN>
+			<VALIGN>center</VALIGN>
+			<HALIGN>left</HALIGN>
+		</TEXTALIGN>
+		<BOUNDS>
+			<X>229</X>
+			<Y>210</Y>
+			<W>150</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+		<LISTITEM selected="true">OFF</LISTITEM>
+		<LISTITEM>ON</LISTITEM>
+		<LISTITEM>ON - Except yourself</LISTITEM>
+		<DROPSIZE>80</DROPSIZE>
+		<COMBOTYPE>1</COMBOTYPE>
+	</COMBOBOX>	
+
+	<LABEL item="Label" parent="OthersOptionGroup1">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>240</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Scoreboard HP/AP</TEXT> <!-- ??? ?? -->
+	</LABEL>
+	<BUTTON item="HPAPScoreboard" parent="OthersOptionGroup1">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>240</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+
+	<LABEL item="Label" parent="OthersOptionGroup1">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>270</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>FPS Counter</TEXT> <!-- ??? ?? ?? -->
+	</LABEL>
+	<BUTTON item="FPSOption" parent="OthersOptionGroup1">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>270</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+
+    <LABEL item="Label" parent="OthersOptionGroup1">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>300</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Shotgun effect</TEXT> <!-- 해설자 음성 출력 -->
+	</LABEL>
+	<BUTTON item="ShotgunSparksOption" parent="OthersOptionGroup1">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>300</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+	
+	<BUTTON item="nomassive" parent="OthersOptionGroup2">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>30</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+
+	<LABEL item="Label" parent="OthersOptionGroup2">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>30</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>No Massive</TEXT> <!-- 텍스쳐 품질 -->
+	</LABEL>
+
+	<BUTTON item="wheellock" parent="OthersOptionGroup2">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>60</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+
+	<LABEL item="Label" parent="OthersOptionGroup2">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>60</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Disable Mouse Scroll</TEXT> <!-- 텍스쳐 품질 -->
+	</LABEL>
+	
+	<BUTTON item="scops" parent="OthersOptionGroup2">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>90</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+
+	<LABEL item="Label" parent="OthersOptionGroup2">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>90</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Disable Sniper Crosshair</TEXT> <!-- 텍스쳐 품질 -->
+	</LABEL>
+
+	<BUTTON item="nosmoke" parent="OthersOptionGroup2">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>120</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+
+	<LABEL item="Label" parent="OthersOptionGroup2">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>120</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Disable Bazuca Smoke</TEXT> <!-- 텍스쳐 품질 -->
+	</LABEL>
+
+	<BUTTON item="DAMAGEOption" parent="OthersOptionGroup2">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>150</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+
+	<LABEL item="Label" parent="OthersOptionGroup2">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>150</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Damage Bar Counter</TEXT> <!-- 텍스쳐 품질 -->
+	</LABEL>
+
+	<BUTTON item="HITSOption" parent="OthersOptionGroup2">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>180</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+
+	<LABEL item="Label" parent="OthersOptionGroup2">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>180</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Hits Bar Counter</TEXT> <!-- 텍스쳐 품질 -->
+	</LABEL>
+	
+	<LABEL item="ChatBackGroundNormal Label" parent="OthersOptionGroup2">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>210</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Chat Background</TEXT>
+	</LABEL>
+
+	<BUTTON item="ChatBackGroundNormal" parent="OthersOptionGroup2">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>210</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>	
+	
+	<LABEL item="ChatBackGroundOpacity Label" parent="OthersOptionGroup2">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>240</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Chat Background Trasparent</TEXT>
+	</LABEL>
+	
+	<EDIT item="ChatBackGroundOpacity" parent="OthersOptionGroup2">
+		<BOUNDS>
+			<X>229</X>
+			<Y>240</Y>
+			<W>60</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+		<TOOLTIP>Accepted values: 0 or 50~100. Recommended: 50 or 80</TOOLTIP>
+	</EDIT>
+	
+	<LABEL item="KillFeedLabel" parent="OthersOptionGroup2">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>270</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Kill Feed</TEXT>
+	</LABEL>
+	<BUTTON item="KillFeed" parent="OthersOptionGroup2">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>270</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+
+<!-- 3D ShotGuns Effect -->
+	<LABEL item="3DShotGunLabel" parent="OthersOptionGroup2">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>300</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>3D Sound Shotgun</TEXT>
+	</LABEL>
+	<BUTTON item="3DShotGun" parent="OthersOptionGroup2">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>300</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+
+	<LABEL item="PostureLabel" parent="OthersOptionGroup2">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>320</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Posture Model Character Vanilla</TEXT>
+		<TOOLTIP>Change the character's posture to a classic (Vanilla)</TOOLTIP>		
+	</LABEL>		
+	<BUTTON item="PostureChar" parent="OthersOptionGroup2">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>320</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+
+	<LABEL item="SparkShotOptionLabel" parent="OthersOptionGroup3">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>30</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Effect Spark Shot</TEXT>
+	</LABEL>
+	<BUTTON item="SparkShot" parent="OthersOptionGroup3">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>30</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+	
+	<LABEL item="VisibleLabel" parent="OthersOptionGroup3">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>60</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Character Visible (Pick)</TEXT>		
+	</LABEL>		
+	<BUTTON item="Visible" parent="OthersOptionGroup3">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>60</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>	
+
+	<!-- Respawn Effect -->
+	<LABEL item="RespawnEffectLabel" parent="OthersOptionGroup3">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>90</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Effect Respawn Trasparent</TEXT>
+	</LABEL>
+	<BUTTON item="RespawnEffect" parent="OthersOptionGroup3">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>90</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+	
+<!-- KillCam -->
+	<LABEL item="KillCamLabel" parent="OthersOptionGroup3">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>120</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Kill Cam</TEXT>
+	</LABEL>
+	<BUTTON item="KillCam" parent="OthersOptionGroup3">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>120</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+	
+<!-- RADAR -->
+	<LABEL item="RadarGameLabel" parent="OthersOptionGroup3">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>150</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Radar Team</TEXT>
+	</LABEL>
+
+	<COMBOBOX item="RadarGame" parent="OthersOptionGroup3">
+		<LISTBOXLOOK>CustomListBoxLook</LISTBOXLOOK>
+		<BUTTONLOOK>ListBoxButtonLook</BUTTONLOOK>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<TEXTALIGN>
+			<VALIGN>center</VALIGN>
+			<HALIGN>left</HALIGN>
+		</TEXTALIGN>
+		<BOUNDS>
+			<X>229</X>
+			<Y>150</Y>
+			<W>180</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+		<LISTITEM selected="true">ON - Show teammates</LISTITEM>
+		<LISTITEM>ON - Hide teammates</LISTITEM>
+		<LISTITEM>OFF</LISTITEM>
+		<DROPSIZE>80</DROPSIZE>
+		<COMBOTYPE>1</COMBOTYPE>
+	</COMBOBOX>
+	
+	<LABEL item="NOSPECIALMLabel" parent="OthersOptionGroup3">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>180</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Remove custom items from weapon rotation</TEXT>
+	</LABEL>
+	<BUTTON item="NOSPECIALM" parent="OthersOptionGroup3">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>180</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+	
+	<LABEL item="NewChatEnable Label" parent="OthersOptionGroup3">
+		<FONT>FONTa9</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>210</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>New Chat Toggle</TEXT> 
+	</LABEL>
+	<BUTTON item="NewChatEnable" parent="OthersOptionGroup3">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>210</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+	
+	<LABEL item="NNPCHPAPLabel" parent="OthersOptionGroup3">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>240</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Bar HPAP NPC</TEXT>
+	</LABEL>
+	<BUTTON item="NNPCHPAP" parent="OthersOptionGroup3">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>240</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+		
+	<LABEL item="UNLOCKEDDIR Label" parent="OthersOptionGroup3">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>270</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Unlocked Camara</TEXT> 
+	</LABEL>
+	<BUTTON item="UNLOCKEDDIR" parent="OthersOptionGroup3">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>270</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>	
+	
+	<LABEL item="Label" parent="OthersOptionGroup3">
+		<FONT>FONTa9</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>300</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Field Of View (FOV)</TEXT>
+	</LABEL>
+	<EDIT item="FOVEdit" parent="OthersOptionGroup3">
+		<BOUNDS>
+			<X>105</X>
+			<Y>300</Y>
+			<W>60</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+		<TOOLTIP>FOV: 70 ~ 120 (Default: 70)</TOOLTIP>
+	</EDIT>
+	
+	<LABEL item="Label" parent="OthersOptionGroup4">
+		<FONT>FONTa9</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>30</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>D3D9EX</TEXT>
+		<TOOLTIP>Better performance, lower RAM usage, less crashes.</TOOLTIP>
+	</LABEL>
+	<BUTTON item="D3D9EX" parent="OthersOptionGroup4">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>30</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+	
+	<LABEL item="AntiAlias Label" parent="OthersOptionGroup4">
+		<FONT>FONTa9</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>60</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Anti-Aliasing</TEXT>
+	</LABEL>
+	<COMBOBOX item="AntiAlias" parent="OthersOptionGroup4">
+		<LISTBOXLOOK>CustomListBoxLook</LISTBOXLOOK>
+		<BUTTONLOOK>ListBoxButtonLook</BUTTONLOOK>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<TEXTALIGN>
+			<VALIGN>center</VALIGN>
+			<HALIGN>left</HALIGN>
+		</TEXTALIGN>
+		<BOUNDS>
+			<X>229</X>
+			<Y>60</Y>
+			<W>80</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>		
+		<LISTITEM>8x</LISTITEM>
+		<LISTITEM>4x</LISTITEM>
+		<LISTITEM>2x</LISTITEM>
+		<LISTITEM selected="true">None</LISTITEM>
+		<DROPSIZE>80</DROPSIZE>
+		<COMBOTYPE>1</COMBOTYPE>
+	</COMBOBOX>	
+	
+	<LABEL item="Label" parent="OthersOptionGroup4">
+		<FONT>FONTa9</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>90</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Show Time</TEXT>
+	</LABEL>
+	<COMBOBOX item="TIMESTAMP" parent="OthersOptionGroup4">
+		<LISTBOXLOOK>CustomListBoxLook</LISTBOXLOOK>
+		<BUTTONLOOK>ListBoxButtonLook</BUTTONLOOK>
+		<FONT>FONTa9</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<TEXTALIGN>
+			<VALIGN>center</VALIGN>
+			<HALIGN>left</HALIGN>
+		</TEXTALIGN>
+		<BOUNDS>
+			<X>105</X>
+			<Y>90</Y>
+			<W>185</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+		<LISTITEM selected="true">Don't show time</LISTITEM>
+		<LISTITEM>Show time at top right corner</LISTITEM>
+		<LISTITEM>Show time in chat only</LISTITEM>
+		<LISTITEM>Show time in both</LISTITEM>
+		<DROPSIZE>80</DROPSIZE>
+		<COMBOTYPE>1</COMBOTYPE>
+	</COMBOBOX>	
+
+	<LABEL item="FLOTDMGLabel" parent="OthersOptionGroup4">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>120</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Damage Floading</TEXT>
+	</LABEL>
+	<BUTTON item="FLOTDMG" parent="OthersOptionGroup4">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>120</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+	
+	<LABEL item="FLOTDMG_FontSize Label" parent="OthersOptionGroup4">
+		<FONT>FONTa8</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>150</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Damage Floading Font Size</TEXT> 
+	</LABEL>
+	<EDIT item="FLOTDMG_FontSize" parent="OthersOptionGroup4">
+        <EDITLOOK>NullEditLook</EDITLOOK>
+		<BOUNDS>
+			<X>229</X>
+			<Y>150</Y>
+			<W>60</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+		<TOOLTIP>Size: 8 - 20 (Default: 16)</TOOLTIP>
+	</EDIT>
+	
+	<LABEL item="WhiteMaps Label" parent="OthersOptionGroup4">
+		<FONT>FONTa9</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>180</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>White Map</TEXT> 
+	</LABEL>
+	<BUTTON item="WhiteMap" parent="OthersOptionGroup4">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>180</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+	
+	<!-- White Map Themes -->
+	<LABEL item="WhiteMapTheme Label" parent="OthersOptionGroup4">
+		<FONT>FONTa9</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>210</Y>
+			<W>65</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>White Map Theme</TEXT>
+		<TOOLTIP>Use this option if you have white map themes</TOOLTIP>
+	</LABEL>
+	<COMBOBOX item="WhiteMapTheme" parent="OthersOptionGroup4">
+		<LISTBOXLOOK>CustomListBoxLook</LISTBOXLOOK>
+		<BUTTONLOOK>ListBoxButtonLook</BUTTONLOOK>
+		<FONT>FONTa9</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<TEXTALIGN>
+			<VALIGN>center</VALIGN>
+			<HALIGN>left</HALIGN>
+		</TEXTALIGN>
+		<BOUNDS>
+			<X>229</X>
+			<Y>210</Y>
+			<W>150</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+		<LISTITEM selected="true">DEFAULT</LISTITEM>
+		<LISTITEM>Nord</LISTITEM>
+		<LISTITEM>Tokyo Night</LISTITEM>
+		<LISTITEM>Catppuccin Frappe</LISTITEM>
+		<LISTITEM>Gruvbox</LISTITEM>
+		<LISTITEM>Night Owl</LISTITEM>
+		<LISTITEM>Ayu Mirage</LISTITEM>
+		<LISTITEM>Solarized Dark</LISTITEM>
+		<LISTITEM>One Dark</LISTITEM>
+		<LISTITEM>Dark Blue</LISTITEM>
+		<LISTITEM>Blue</LISTITEM>
+		<LISTITEM>Purple</LISTITEM>
+		<LISTITEM>Green</LISTITEM>
+		<LISTITEM>Red</LISTITEM>
+		<LISTITEM>Orange</LISTITEM>
+		<LISTITEM>Tan</LISTITEM>
+		<DROPSIZE>120</DROPSIZE>
+		<COMBOTYPE>1</COMBOTYPE>
+	</COMBOBOX>
+	
+	<LABEL item="VSYNC Label" parent="OthersOptionGroup4">
+		<FONT>FONTa9</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>240</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Vsync</TEXT> 
+	</LABEL>
+	<BUTTON item="VSYNC" parent="OthersOptionGroup4">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>240</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+	
+	<LABEL item="TRIPLEBUFFER Label" parent="OthersOptionGroup4">
+		<FONT>FONTa9</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>270</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Triple Buffer</TEXT> 
+	</LABEL>
+	<BUTTON item="TRIPLEBUFFER" parent="OthersOptionGroup4">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>229</X>
+			<Y>270</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+	</BUTTON>
+
+	<!-- Character Silhouette -->
+	<LABEL item="CharSilhouette Label" parent="OthersOptionGroup4">
+		<FONT>FONTa9</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>300</Y>
+			<W>300</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>Character Silhouette</TEXT>
+	</LABEL>
+	<COMBOBOX item="CharSilhouette" parent="OthersOptionGroup4">
+		<LISTBOXLOOK>CustomListBoxLook</LISTBOXLOOK>
+		<BUTTONLOOK>ListBoxButtonLook</BUTTONLOOK>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<TEXTALIGN>
+			<VALIGN>center</VALIGN>
+			<HALIGN>left</HALIGN>
+		</TEXTALIGN>
+		<BOUNDS>
+			<X>229</X>
+			<Y>300</Y>
+			<W>100</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>right</HALIGN>
+		</ALIGN>
+		<LISTITEM selected="true">Disabled</LISTITEM>
+		<LISTITEM>Only Me</LISTITEM>
+		<LISTITEM>Only Others</LISTITEM>
+		<LISTITEM>All</LISTITEM>
+		<DROPSIZE>80</DROPSIZE>
+		<COMBOTYPE>1</COMBOTYPE>
+		<DROPUNDER>false</DROPUNDER>
+	</COMBOBOX>
+
+	<!-- Character Silhouette Color RGB -->
+	<LABEL item="SilhouetteColorR Label" parent="OthersOptionGroup4">
+		<FONT>FONTa9</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>2</X>
+			<Y>330</Y>
+			<W>50</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>R:</TEXT>
+	</LABEL>
+	<EDIT item="SilhouetteColorR" parent="OthersOptionGroup4">
+		<EDITLOOK>NullEditLook</EDITLOOK>
+		<BOUNDS>
+			<X>25</X>
+			<Y>330</Y>
+			<W>45</W>
+			<H>24</H>
+		</BOUNDS>
+		<MAXLENGTH>3</MAXLENGTH>
+		<TOOLTIP>Red: 0 - 255 (Default: 255)</TOOLTIP>
+	</EDIT>
+
+	<LABEL item="SilhouetteColorG Label" parent="OthersOptionGroup4">
+		<FONT>FONTa9</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>75</X>
+			<Y>330</Y>
+			<W>20</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>G:</TEXT>
+	</LABEL>
+	<EDIT item="SilhouetteColorG" parent="OthersOptionGroup4">
+		<EDITLOOK>NullEditLook</EDITLOOK>
+		<BOUNDS>
+			<X>95</X>
+			<Y>330</Y>
+			<W>45</W>
+			<H>24</H>
+		</BOUNDS>
+		<MAXLENGTH>3</MAXLENGTH>
+		<TOOLTIP>Green: 0 - 255 (Default: 0)</TOOLTIP>
+	</EDIT>
+
+	<LABEL item="SilhouetteColorB Label" parent="OthersOptionGroup4">
+		<FONT>FONTa9</FONT>
+		<TEXTCOLOR>
+			<R>205</R>
+			<G>205</G>
+			<B>205</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>145</X>
+			<Y>330</Y>
+			<W>20</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>B:</TEXT>
+	</LABEL>
+	<EDIT item="SilhouetteColorB" parent="OthersOptionGroup4">
+		<EDITLOOK>NullEditLook</EDITLOOK>
+		<BOUNDS>
+			<X>165</X>
+			<Y>330</Y>
+			<W>45</W>
+			<H>24</H>
+		</BOUNDS>
+		<MAXLENGTH>3</MAXLENGTH>
+		<TOOLTIP>Blue: 0 - 255 (Default: 0)</TOOLTIP>
+	</EDIT>
+
+	<BMBUTTON item = "ShowVideoOptionGroup" parent = "OptionGroup">
+		<BOUNDS>
+			<X>19</X>
+			<Y>52</Y>
+			<W>70</W>
+			<H>70</H>
+		</BOUNDS>
+		<TEXT></TEXT>
+		<STRETCH/>
+		<BITMAP type="up">video_blue.png</BITMAP>
+		<BITMAP type="over">video_blue.png</BITMAP>
+		<BITMAP type="down">video_green.png</BITMAP>
+		<PUSHBUTTON/>
+		<SETCHECK/>
+	</BMBUTTON>
+
+	<BMBUTTON item = "ShowAudioOptionGroup" parent = "OptionGroup">
+		<BOUNDS>
+			<X>19</X>
+			<Y>118</Y>
+			<W>70</W>
+			<H>70</H>
+		</BOUNDS>
+		<TEXT></TEXT>
+		<STRETCH/>
+		<BITMAP type="up">speaker_blue.png</BITMAP>
+		<BITMAP type="over">speaker_blue.png</BITMAP>
+		<BITMAP type="down">speaker_green.png</BITMAP>
+		<PUSHBUTTON/>
+	</BMBUTTON>
+
+	<!--
+	<BMBUTTON item = "ShowMouseOptionGroup" parent = "OptionGroup">
+		<BOUNDS>
+			<X>19</X>
+			<Y>192</Y>
+			<W>70</W>
+			<H>70</H>
+		</BOUNDS>
+		<TEXT></TEXT>
+		<STRETCH/>
+		<BITMAP type="up">mouse_blue.png</BITMAP>
+		<BITMAP type="over">mouse_blue.png</BITMAP>
+		<BITMAP type="down">mouse_green.png</BITMAP>
+		<PUSHBUTTON/>
+	</BMBUTTON>
+	-->
+
+
+	<BMBUTTON item = "ShowKeyboardOptionGroup" parent = "OptionGroup">
+		<BOUNDS>
+			<X>19</X>
+			<Y>186</Y>
+			<W>70</W>
+			<H>70</H>
+		</BOUNDS>
+		<TEXT></TEXT>
+		<STRETCH/>
+		<BITMAP type="up">keyboard_blue.png</BITMAP>
+		<BITMAP type="over">keyboard_blue.png</BITMAP>
+		<BITMAP type="down">keyboard_green.png</BITMAP>
+		<PUSHBUTTON/>
+	</BMBUTTON>
+
+	<BMBUTTON item = "ShowMacroOptionGroup" parent = "OptionGroup">
+		<BOUNDS>
+			<X>19</X>
+			<Y>252</Y>
+			<W>70</W>
+			<H>70</H>
+		</BOUNDS>
+		<TEXT></TEXT>
+		<STRETCH/>
+		<BITMAP type="up">macro_off.png</BITMAP>
+		<BITMAP type="over">macro_off.png</BITMAP>
+		<BITMAP type="down">macro_on.png</BITMAP>
+		<PUSHBUTTON/>
+	</BMBUTTON>
+
+	<BMBUTTON item = "ShowEtcOptionGroup" parent = "OptionGroup">
+		<BOUNDS>
+			<X>19</X>
+			<Y>320</Y>
+			<W>70</W>
+			<H>70</H>
+		</BOUNDS>
+		<TEXT></TEXT>
+		<STRETCH/>
+		<BITMAP type="up">misc_blue.png</BITMAP>
+		<BITMAP type="over">misc_blue.png</BITMAP>
+		<BITMAP type="down">misc_green.png</BITMAP>
+		<PUSHBUTTON/>
+	</BMBUTTON>
+
+	<BMBUTTON item = "ShowOthersOptionGroup" parent = "OptionGroup">
+		<BOUNDS>
+			<X>19</X>
+			<Y>388</Y>
+			<W>70</W>
+			<H>70</H>
+		</BOUNDS>
+		<TEXT></TEXT>
+		<STRETCH/>
+		<BITMAP type="up">misc2_blue.png</BITMAP>
+		<BITMAP type="over">misc2_blue.png</BITMAP>
+		<BITMAP type="down">misc2_green.png</BITMAP>
+		<PUSHBUTTON/>
+	</BMBUTTON>
+
+
+
+	<TABCONTROL item="OptionTabControl">
+		<TAB button = "ShowVideoOptionGroup" widget = "VideoOptionGroup"/>
+		<TAB button = "ShowAudioOptionGroup" widget = "AudioOptionGroup"/>
+<!--		<TAB button = "ShowMouseOptionGroup" widget = "MouseOptionGroup"/>	-->
+		<TAB button = "ShowKeyboardOptionGroup" widget = "KeyboardOptionGroup"/>
+		<TAB button = "ShowEtcOptionGroup" widget = "EtcOptionGroup"/>
+		<TAB button = "ShowMacroOptionGroup" widget = "MacroOptionGroup"/>
+		<TAB button = "ShowOthersOptionGroup" widget = "OthersOptionGroup"/>
+		<TABCONTROLLOOK>NullTabLook</TABCONTROLLOOK>
+	</TABCONTROL>
+	
+	<!-- ??? -->
+	<BUTTON item="SaveOptionButton" parent="OptionGroup">
+		<BUTTONLOOK>DefaultButtonLook</BUTTONLOOK>
+		<ANCHORS>
+			<LEFT>true</LEFT>
+			<TOP>true</TOP>
+			<RIGHT>true</RIGHT>
+			<BOTTOM>true</BOTTOM>
+		</ANCHORS>
+		<BOUNDS>
+			<X>304</X>
+			<Y>429</Y>
+			<W>100</W>
+			<H>25</H>
+		</BOUNDS>
+		<DEFAULTKEY>ENTER</DEFAULTKEY>
+		<TEXT>STR:UI_COMMON_OK</TEXT> <!-- ??(&amp;O) -->
+	</BUTTON>
+	<BUTTON item="CancelOptionButton" parent="OptionGroup">
+		<BUTTONLOOK>DefaultButtonLook</BUTTONLOOK>
+		<ANCHORS>
+			<LEFT>true</LEFT>
+			<TOP>true</TOP>
+			<RIGHT>true</RIGHT>
+			<BOTTOM>true</BOTTOM>
+		</ANCHORS>
+		<BOUNDS>
+			<X>409</X>
+			<Y>429</Y>
+			<W>100</W>
+			<H>25</H>
+		</BOUNDS>
+		<DEFAULTKEY>ESC</DEFAULTKEY>
+		<TEXT>STR:UI_COMMON_CANCEL</TEXT> <!-- ??(&amp;C) -->
+	</BUTTON>
+
+</XML>

@@ -1,0 +1,2345 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<XML id="npccatalogue">
+
+	<AI_VALUE>
+	  <SHAKING pathfinding_update="0.1" attack_update="0.1" speed="0.2" />
+	  <INTELLIGENCE>
+		<TIME step="1">0.4</TIME>
+		<TIME step="2">0.6</TIME>
+		<TIME step="3">1</TIME>
+		<TIME step="4">2</TIME>
+		<TIME step="5">3</TIME>
+	  </INTELLIGENCE>
+	  <AGILITY>
+		<TIME step="1">0.2</TIME>
+		<TIME step="2">0.5</TIME>
+		<TIME step="3">1</TIME>
+		<TIME step="4">2</TIME>
+		<TIME step="5">3</TIME>
+	  </AGILITY>
+	</AI_VALUE>
+
+	<NPC id="11"
+		 name="Soldier Goblin"
+		 desc=""
+		 meshname="goblin"
+		 scale="1.0 1.0 1.0"
+		 grade="regular"
+		 max_hp="40"
+		 max_ap="60"
+		 int="4"
+		 agility="4"
+		 view_angle="15"
+		 dc="5"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="30" height="110" />
+		 <ATTACK type="melee" range="150" weaponitem_id="300011" />
+		 <SPEED default="300" />
+		 <DROP table="G11" />
+	</NPC>
+
+	<NPC id="12"
+		 name="Goblin Gunners"
+		 desc=""
+		 meshname="goblinG"
+		 scale="1.0 1.0 1.0"
+		 grade="regular"
+		 max_hp="50"
+		 max_ap="50"
+		 int="4"
+		 agility="4"
+		 view_angle="25"
+		 dc="5"
+		 offensetype="2"
+		 dyingtime="5">
+		 <COLLISION radius="30" height="110" />
+		 <ATTACK type="melee" range="110" weaponitem_id="300012" />
+		 <SPEED default="230" />
+		 <SKILL id="121" />
+		 <DROP table="G12" />
+	</NPC>
+
+	<NPC id="13"
+		 name="Goblin Wizard"
+		 desc=""
+		 meshname="goblinW"
+		 scale="1.0 1.0 1.0"
+		 grade="veteran"
+		 max_hp="50"
+		 max_ap="50"
+		 int="4"
+		 agility="4"
+		 view_angle="25"
+		 dc="6"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="30" height="120" />
+		 <ATTACK type="melee" range="130" weaponitem_id="300013" />
+		 <SPEED default="400" />
+		 <SKILL id="131" />
+		 <SKILL id="132" />
+		 <DROP table="G13" />
+	</NPC>
+
+	<NPC id="14"
+		 name="General Goblin"
+		 desc=""
+		 meshname="goblinH"
+		 scale="1.0 1.0 1.0"
+		 grade="veteran"
+		 max_hp="80"
+		 max_ap="150"
+		 int="4"
+		 agility="2"
+		 view_angle="40"
+		 dc="7"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="35" height="140" />
+		 <FLAG never_pushed="true" />
+		 <ATTACK type="melee" range="170" weaponitem_id="300014" />
+		 <SPEED default="360" />
+		 <DROP table="G14" />
+	</NPC>
+
+	<NPC id="15"
+		 name="Elder Goblin"
+		 desc=""
+		 meshname="goblinC"
+		 scale="1.2 1.2 1.2"
+		 grade="elite"
+		 max_hp="300"
+		 max_ap="200"
+		 int="4"
+		 agility="4"
+		 view_angle="15"
+		 dc="8"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="35" height="160" />
+		 <ATTACK type="melee" range="270" weaponitem_id="300015" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="320" />
+		 <SKILL id="151" />
+		 <SKILL id="152" />
+		 <DROP table="G15" />
+	</NPC>
+
+	<NPC id="16"
+		 name="Goblin King"
+		 desc=""
+		 meshname="goblinK"
+		 scale="2.5 2.5 2.5"
+		 grade="boss"
+		 max_hp="6000"
+		 max_ap="6000"
+		 int="3"
+		 agility="5"
+		 view_angle="20"
+		 dc="50"
+		 offensetype="1"
+		 dyingtime="8">
+		 <COLLISION radius="50" height="200" tremble="5" />
+		 <ATTACK type="melee" range="450" weaponitem_id="300016" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="400" rotate="4.712" />
+		 <SKILL id="161" />
+		 <SKILL id="162" />
+		 <DROP table="G16" />
+	</NPC>
+
+	<NPC id="17"
+		 name="Event Goblin"
+		 desc=""
+		 meshname="goblinK"
+		 scale="2.1 2.1 2.1"
+		 grade="boss"
+		 max_hp="6000"
+		 max_ap="6000"
+		 int="4"
+		 agility="5"
+		 view_angle="20"
+		 dc="50"
+		 offensetype="1"
+		 dyingtime="8">
+		 <COLLISION radius="50" height="200" tremble="5" />
+		 <ATTACK type="melee" range="450" weaponitem_id="300016" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="400" rotate="4.712" />
+		 <SKILL id="161" />
+		 <SKILL id="162" />
+		 <DROP table="G17" />
+	</NPC>
+
+	<NPC id="18"
+		 name="Thunder Goblin King"
+		 desc=""
+		 meshname="goblinKB"
+		 scale="2.8 2.8 2.8"
+		 grade="boss"
+		 max_hp="6000"
+		 max_ap="6000"
+		 int="3"
+		 agility="5"
+		 view_angle="20"
+		 dc="50"
+		 offensetype="1"
+		 dyingtime="8">
+		 <COLLISION radius="50" height="200" tremble="5" />
+		 <ATTACK type="melee" range="450" weaponitem_id="300017" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="400" rotate="4.712" />
+		 <SKILL id="163" />
+		 <SKILL id="164" />
+		 <SKILL id="166" />
+		 <DROP table="G18" />
+	</NPC>
+
+	<NPC id="181"
+		 name="Thunder Goblin King Jr."
+		 desc=""
+		 meshname="goblinKB"
+		 scale="1.2 1.2 1.2"
+		 grade="elite"
+		 max_hp="200"
+		 max_ap="200"
+		 int="3"
+		 agility="2"
+		 view_angle="20"
+		 dc="30"
+		 offensetype="1"
+		 dyingtime="8">
+		 <COLLISION radius="50" height="200" tremble="5" />
+		 <ATTACK type="melee" range="450" weaponitem_id="300018" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="450" rotate="4.712" />
+		 <SKILL id="171" />
+		 <SKILL id="172" />
+		 <DROP table="G181" />
+	</NPC>
+
+	<NPC id="19"
+		 name="Dwarf Goblin King"
+		 desc=""
+		 meshname="goblinK"
+		 scale="1.2 1.2 1.2"
+		 grade="boss"
+		 max_hp="6000"
+		 max_ap="6000"
+		 int="3"
+		 agility="5"
+		 view_angle="20"
+		 dc="50"
+		 offensetype="1"
+		 dyingtime="8">
+		 <COLLISION radius="50" height="200" tremble="5" />
+		 <ATTACK type="melee" range="450" weaponitem_id="300017" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="450" rotate="4.712" />
+		 <SKILL id="167" />
+		 <SKILL id="168" />
+		 <SKILL id="169" />
+		 <SKILL id="174" />
+		 <DROP table="G19" />
+	</NPC>
+
+	<NPC id="191"
+		 name="Dwarf Goblin King Jr."
+		 desc=""
+		 meshname="goblinK"
+		 scale="1.2 1.2 1.2"
+		 grade="elite"
+		 max_hp="200"
+		 max_ap="200"
+		 int="3"
+		 agility="2"
+		 view_angle="20"
+		 dc="30"
+		 offensetype="1"
+		 dyingtime="8">
+		 <COLLISION radius="50" height="200" tremble="5" />
+		 <ATTACK type="melee" range="450" weaponitem_id="300018" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="450" rotate="4.712" />
+		 <SKILL id="173" />
+		 <DROP table="G191" />
+	</NPC>
+
+	<NPC id="21"
+		 name="Pamlpoa"
+		 desc=""
+		 meshname="kobolt"
+		 scale="1.0 1.0 1.0"
+		 grade="regular"
+		 max_hp="60"
+		 max_ap="60"
+		 int="2"
+		 agility="2"
+		 view_angle="25"
+		 dc="5"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="35" height="150" />
+		 <ATTACK type="melee" range="165" weaponitem_id="300021" />
+		 <FLAG never_attack_cancel="true" />
+		 <SPEED default="300" />
+		 <DROP table="K21" />
+	</NPC>
+
+	<NPC id="22"
+		 name="General Pampoa"
+		 desc=""
+		 meshname="kobold_shaman"
+		 scale="1.0 1.0 1.0"
+		 grade="regular"
+		 max_hp="50"
+		 max_ap="50"
+		 int="2"
+		 agility="4"
+		 view_angle="25"
+		 dc="5"
+		 offensetype="2"
+		 dyingtime="5">
+		 <COLLISION radius="33" height="130" />
+		 <ATTACK type="melee" range="135" weaponitem_id="300022" />
+		 <FLAG never_attack_cancel="true" />
+		 <SPEED default="250" />
+		 <SKILL id="221" />
+		 <SKILL id="222" />
+		 <DROP table="K22" />
+	</NPC>
+
+	<NPC id="23"
+		 name="Pamlpow"
+		 desc=""
+		 meshname="koboltC"
+		 scale="1.3 1.3 1.3"
+		 grade="veteran"
+		 max_hp="140"
+		 max_ap="140"
+		 int="2"
+		 agility="1"
+		 view_angle="15"
+		 dc="6"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="38" height="150" />
+		 <ATTACK type="melee" range="230" weaponitem_id="300023" />
+		 <FLAG never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="400" />
+		 <DROP table="K23" />
+	</NPC>
+
+	<NPC id="24"
+		 name="Cursed Pamlpow"
+		 desc=""
+		 meshname="koboltK"
+		 scale="1.0 1.0 1.0"
+		 grade="elite"
+		 max_hp="180"
+		 max_ap="180"
+		 int="2"
+		 agility="2"
+		 view_angle="15"
+		 dc="7"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="60" height="250" />
+		 <ATTACK type="melee" range="370" weaponitem_id="300024" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="300" rotate="4.0" />
+		 <SKILL id="241" />
+		 <DROP table="K24" />
+	</NPC>
+
+	<NPC id="25"
+		 name="Pamlpow Baby"
+		 desc=""
+		 meshname="koboltK"
+		 scale="1.8 1.8 1.8"
+		 grade="boss"
+		 max_hp="6000"
+		 max_ap="6000"
+		 int="2"
+		 agility="3"
+		 view_angle="15"
+		 dc="50"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="60" height="250" pick="true" tremble="10" />
+		 <ATTACK type="melee" range="550" weaponitem_id="300025" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="300" rotate="3.0" />
+		 <SKILL id="251" />
+		 <SKILL id="252" />
+		 <DROP table="K25" />
+	</NPC>
+
+	<NPC id="26"
+		 name="Failed Golem"
+		 desc=""
+		 meshname="golem"
+		 scale="1.7 1.7 1.7"
+		 grade="boss"
+		 max_hp="6000"
+		 max_ap="6000"
+		 int="1"
+		 agility="2"
+		 view_angle="25"
+		 dc="60"
+		 offensetype="2"
+		 dyingtime="5">
+		 <COLLISION radius="50" height="305" pick="true" tremble="10" />
+		 <ATTACK type="melee" range="400" weaponitem_id="300026" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="350" rotate="4.712" />
+		 <SKILL id="261" />
+		 <SKILL id="262" />
+		 <SKILL id="263" />
+		 <DROP table="K26" />
+	</NPC>
+
+
+	<NPC id="31"
+		 name="Skeleton"
+		 desc=""
+		 meshname="skeleton"
+		 scale="1.1 1.1 1.1"
+		 grade="regular"
+		 max_hp="60"
+		 max_ap="60"
+		 int="3"
+		 agility="5"
+		 view_angle="40"
+		 dc="5"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="30" height="135" />
+		 <ATTACK type="melee" range="180" weaponitem_id="300031" />
+		 <SPEED default="160" rotate="2.356" />
+		 <FLAG never_pushed="true" never_attack_cancel="true" />
+		 <DROP table="S31" />
+	</NPC>
+
+	<NPC id="32"
+		 name="Skeleton Mage"
+		 desc=""
+		 meshname="skeletonM"
+		 scale="0.8 0.8 0.8"
+		 grade="regular"
+		 max_hp="50"
+		 max_ap="50"
+		 int="3"
+		 agility="5"
+		 view_angle="25"
+		 dc="5"
+		 offensetype="2"
+		 dyingtime="5">
+		 <COLLISION radius="30" height="195" />
+		 <ATTACK type="melee" range="120" weaponitem_id="300032" />
+		 <SPEED default="160" rotate="2.356" />
+		 <SKILL id="321" />
+		 <SKILL id="322" />	
+		 <DROP table="S32" />
+	</NPC>
+
+	<NPC id="33"
+		 name="General Skeleton"
+		 desc=""
+		 meshname="skeletonC"
+		 scale="1.1 1.1 1.1"
+		 grade="veteran"
+		 max_hp="100"
+		 max_ap="150"
+		 int="3"
+		 agility="3"
+		 view_angle="25"
+		 dc="6"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="30" height="155" />
+		 <ATTACK type="melee" range="280" weaponitem_id="300033" />
+		 <FLAG never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="400" />
+		 <DROP table="S33" />
+	</NPC>
+
+	<NPC id="34"
+		 name="Giant Skeleton"
+		 desc=""
+		 meshname="skeletonB"
+		 scale="1.3 1.3 1.3"
+		 grade="elite"
+		 max_hp="300"
+		 max_ap="200"
+		 int="3"
+		 agility="3"
+		 view_angle="25"
+		 dc="7"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="40" height="250" tremble="10" />
+		 <ATTACK type="melee" range="350" weaponitem_id="300034" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="500" />
+		 <SKILL id="341" />
+		 <DROP table="S34" />
+	</NPC>
+
+	<NPC id="35"
+		 name="Cursed Corpse"
+		 desc=""
+		 meshname="theUnholy"
+		 scale="1.6 1.6 1.6"
+		 grade="elite"
+		 max_hp="300"
+		 max_ap="200"
+		 int="3"
+		 agility="5"
+		 view_angle="25"
+		 dc="8"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="30" height="150" />
+		 <ATTACK type="melee" range="180" weaponitem_id="300035" />
+		 <FLAG never_blasted="true" never_attack_cancel="true" />
+		 <SPEED default="150" rotate="2.356" />
+		 <SKILL id="351" />
+		 <SKILL id="352" />
+		 <SKILL id="353" />
+		 <DROP table="S35" />
+	</NPC>
+
+	<NPC id="36"
+		 name="Richie"
+		 desc=""
+		 meshname="Lich"
+		 scale="0.17 0.17 0.17"
+		 grade="regular"
+		 max_hp="50"
+		 max_ap="0"
+		 int="3"
+		 agility="3"
+		 view_angle="25"
+		 dc="5"
+		 offensetype="2"
+		 dyingtime="5">
+		 <COLLISION radius="120" height="700" tremble="5" />
+		 <ATTACK type="melee" range="120" weaponitem_id="300036" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="200" rotate="2.452" />
+		 <SKILL id="361" />
+		 <DROP table="S36" />
+	</NPC>
+
+	<NPC id="37"
+		 name="Shoe Hyperion Boss"
+		 desc=""
+		 meshname="skeletonB"
+		 scale="2.1 2.1 2.1"
+		 grade="boss"
+		 max_hp="6000"
+		 max_ap="6000"
+		 int="3"
+		 agility="2"
+		 view_angle="15"
+		 dc="50"
+		 offensetype="1"
+		 dyingtime="8">
+		 <COLLISION radius="40" height="250" tremble="10" />
+		 <ATTACK type="melee" range="550" weaponitem_id="300037" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="700" />
+		 <SKILL id="371" />
+		 <SKILL id="372" />
+		 <SKILL id="373" />
+		 <DROP table="S37" />
+	</NPC>
+
+	<NPC id="38"
+		 name="Annette Ramon Boss"
+		 desc=""
+		 meshname="theUnholy"
+		 scale="4.0 4.0 4.0"
+		 grade="boss"
+		 max_hp="6000"
+		 max_ap="6000"
+		 int="3"
+		 agility="5"
+		 view_angle="25"
+		 dc="50"
+		 offensetype="2"
+		 dyingtime="8">
+		 <COLLISION radius="15" height="150" tremble="5" />
+		 <ATTACK type="melee" range="1" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="200" />
+		 <SKILL id="381" />
+		 <SKILL id="382" />
+		 <SKILL id="383" />
+		 <DROP table="S38" />
+	</NPC>
+
+	<NPC id="39"
+		 name="Rich Boss"
+		 desc=""
+		 meshname="Lich"
+		 scale="1.0 1.0 1.0"
+		 grade="boss"
+		 max_hp="6000"
+		 max_ap="6000"
+		 int="1"
+		 agility="1"
+		 view_angle="20"
+		 dc="60"
+		 offensetype="1"
+		 dyingtime="8">
+		 <COLLISION radius="80" height="750" tremble="5" />
+		 <ATTACK type="melee" range="300" weaponitem_id="300039" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="1000" rotate="5.0" />
+		 <SKILL id="391" />
+		 <SKILL id="392" />	
+		 <SKILL id="393" />
+		 <DROP table="S39" />
+	</NPC>
+
+	<NPC id="41"
+		 name="Lizard"
+		 desc=""
+		 meshname="palmpou_baby"
+		 scale="1.0 1.0 1.0"
+		 grade="regular"
+		 max_hp="700"
+		 max_ap="0"
+		 int="2"
+		 agility="2"
+		 view_angle="25"
+		 dc="5"
+		 offensetype="1"
+		 friendly="true">
+		 <COLLISION radius="15" height="30" />
+		 <ATTACK type="melee" range="80" hitrate="10" />
+		 <SPEED default="150" rotate="2.356" />
+		 <SKILL id="411" />
+		 <DROP table="P41" />
+	</NPC>
+
+	<NPC id="48"
+		 name="Palm Poe Baby"
+		 desc=""
+		 meshname="palmpou_baby"
+		 scale="1.0 1.0 1.0"
+		 grade="regular"
+		 max_hp="70"
+		 max_ap="0"
+		 int="2"
+		 agility="2"
+		 view_angle="25"
+		 dc="5"
+		 offensetype="1">
+		 <COLLISION radius="25" height="120" />
+		 <ATTACK type="melee" range="40"  />
+		 <SPEED default="150" rotate="2.356" />
+		 <SKILL id="411" />
+		 <DROP table="P48" />
+	</NPC>
+
+	<NPC id="42"
+		 name="Lizard Shaman"
+		 desc=""
+		 meshname="palmpoa"
+		 scale="1.2 1.2 1.2"
+		 grade="regular"
+		 max_hp="60"
+		 max_ap="60"
+		 int="2"
+		 agility="4"
+		 view_angle="25"
+		 dc="6"
+		 offensetype="1">
+		 <COLLISION radius="25" height="120" />
+		 <ATTACK type="melee" range="40"  />
+		 <SPEED default="150" rotate="2.356" />
+		 <SKILL id="421" />
+		 <DROP table="P42" />
+	</NPC>
+
+	<NPC id="43"
+		 name="General Lizard"
+		 desc=""
+		 meshname="palmpoaH"
+		 scale="2.0 2.0 2.0"
+		 grade="veteran"
+		 max_hp="150"
+		 max_ap="150"
+		 int="2"
+		 agility="4"
+		 view_angle="25"
+		 dc="7"
+		 offensetype="1">
+		 <COLLISION radius="25" height="120" />
+		 <ATTACK type="melee" range="80"  />
+		 <SPEED default="150" rotate="2.356" />
+		 <SKILL id="432" />
+		 <DROP table="P43" />
+	</NPC>
+
+	<NPC id="46"
+		 name="Scrider"
+		 desc=""
+		 meshname="palmpoaH"
+		 scale="2.0 2.0 2.0"
+		 grade="boss"
+		 max_hp="6000"
+		 max_ap="6000"
+		 int="2"
+		 agility="4"
+		 view_angle="25"
+		 dc="7"
+		 offensetype="1">
+		 <COLLISION radius="25" height="120" />
+		 <ATTACK type="melee" range="80"  />
+		 <SPEED default="150" rotate="2.356" />
+		 <SKILL id="431" />
+		 <DROP table="P46" />
+	</NPC>
+
+	<NPC id="44"
+		 name="Lizard King"
+		 desc=""
+		 meshname="palmpou"
+		 scale="3.0 3.0 3.0"
+		 grade="elite"
+		 max_hp="300"
+		 max_ap="300"
+		 int="2"
+		 agility="4"
+		 view_angle="25"
+		 dc="8"
+		 offensetype="1">
+		 <COLLISION radius="25" height="120" />
+		 <ATTACK type="melee" range="80"  />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="150" rotate="2.356" />
+		 <SKILL id="441" />
+		 <DROP table="P44" />
+	</NPC>
+
+	<NPC id="47"
+		 name="Palm Poe Boss"
+		 desc=""
+		 meshname="palmpou"
+		 scale="3.0 3.0 3.0"
+		 grade="boss"
+		 max_hp="6000"
+		 max_ap="6000"
+		 int="2"
+		 agility="4"
+		 view_angle="25"
+		 dc="8"
+		 offensetype="1">
+		 <COLLISION radius="25" height="120" />
+		 <ATTACK type="melee" range="80"  />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="150" rotate="2.356" />
+		 <SKILL id="442" />
+		 <DROP table="P47" />
+	</NPC>
+
+	<NPC id="45"
+		 name="Broken Golem"
+		 desc=""
+		 meshname="cpalmpoa"
+		 scale="2.0 2.0 2.0"
+		 grade="boss"
+		 max_hp="8000"
+		 max_ap="8000"
+		 int="1"
+		 agility="4"
+		 view_angle="60"
+		 dc="50"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="25" height="120" />
+		 <ATTACK type="melee" range="80"  />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="150" rotate="2.356" />
+		 <SKILL id="451" />
+		 <DROP table="P45" />
+	</NPC>
+
+	<NPC id="151"
+		 name="Soldier Goblin"
+		 desc=""
+		 meshname="goblin"
+		 scale="1.0 1.0 1.0"
+		 grade="regular"
+		 max_hp="40"
+		 max_ap="60"
+		 int="4"
+		 agility="4"
+		 view_angle="15"
+		 dc="5"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="30" height="110" />
+		 <ATTACK type="melee" range="150" weaponitem_id="300011" />
+		 <SPEED default="300" />
+		 <DROP table="G11" />
+	</NPC>
+
+	<NPC id="152"
+		 name="Goblin Gunners"
+		 desc=""
+		 meshname="goblinG"
+		 scale="1.0 1.0 1.0"
+		 grade="regular"
+		 max_hp="40"
+		 max_ap="40"
+		 int="4"
+		 agility="4"
+		 view_angle="25"
+		 dc="5"
+		 offensetype="2"
+		 dyingtime="5">
+		 <COLLISION radius="30" height="110" />
+		 <ATTACK type="melee" range="110" weaponitem_id="300012" />
+		 <SPEED default="230" />
+		 <SKILL id="121" />
+		 <DROP table="G12" />
+	</NPC>
+
+	<NPC id="153"
+		 name="Goblin Wizard"
+		 desc=""
+		 meshname="goblinW"
+		 scale="1.0 1.0 1.0"
+		 grade="veteran"
+		 max_hp="60"
+		 max_ap="60"
+		 int="4"
+		 agility="4"
+		 view_angle="25"
+		 dc="6"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="30" height="120" />
+		 <ATTACK type="melee" range="130" weaponitem_id="300013" />
+		 <SPEED default="400" />
+		 <SKILL id="131" />
+		 <SKILL id="132" />
+		 <DROP table="G13" />
+	</NPC>
+
+	<NPC id="154"
+		 name="General Goblin"
+		 desc=""
+		 meshname="goblinH"
+		 scale="1.0 1.0 1.0"
+		 grade="veteran"
+		 max_hp="50"
+		 max_ap="60"
+		 int="4"
+		 agility="2"
+		 view_angle="40"
+		 dc="7"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="35" height="140" />
+		 <FLAG never_pushed="true" />
+		 <ATTACK type="melee" range="170" weaponitem_id="300014" />
+		 <SPEED default="360" />
+		 <DROP table="G14" />
+	</NPC>
+
+	<NPC id="155"
+		 name="Elder Goblin"
+		 desc=""
+		 meshname="goblinC"
+		 scale="1.2 1.2 1.2"
+		 grade="elite"
+		 max_hp="70"
+		 max_ap="70"
+		 int="4"
+		 agility="4"
+		 view_angle="15"
+		 dc="8"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="35" height="160" />
+		 <ATTACK type="melee" range="270" weaponitem_id="300015" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="320" />
+		 <SKILL id="151" />
+		 <SKILL id="152" />
+		 <DROP table="G15" />
+	</NPC>
+
+	<NPC id="156"
+		 name="Goblin King"
+		 desc=""
+		 meshname="goblinK"
+		 scale="2.5 2.5 2.5"
+		 grade="boss"
+		 max_hp="1500"
+		 max_ap="1500"
+		 int="3"
+		 agility="5"
+		 view_angle="20"
+		 dc="50"
+		 offensetype="1"
+		 dyingtime="8">
+		 <COLLISION radius="50" height="200" tremble="5" />
+		 <ATTACK type="melee" range="450" weaponitem_id="300016" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="400" rotate="4.712" />
+		 <SKILL id="161" />
+		 <SKILL id="162" />
+		 <DROP table="G16" />
+	</NPC>
+
+	<NPC id="157"
+		 name="Dwarf Goblin King Jr."
+		 desc=""
+		 meshname="goblinK"
+		 scale="1.2 1.2 1.2"
+		 grade="elite"
+		 max_hp="70"
+		 max_ap="70"
+		 int="3"
+		 agility="2"
+		 view_angle="20"
+		 dc="30"
+		 offensetype="1"
+		 dyingtime="8">
+		 <COLLISION radius="50" height="200" tremble="5" />
+		 <ATTACK type="melee" range="450" weaponitem_id="300018" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="450" rotate="4.712" />
+		 <SKILL id="173" />
+		 <DROP table="G191" />
+	</NPC>
+
+	<NPC id="158"
+		 name="Thunder Goblin King Jr."
+		 desc=""
+		 meshname="goblinKB"
+		 scale="1.2 1.2 1.2"
+		 grade="elite"
+		 max_hp="70"
+		 max_ap="70"
+		 int="3"
+		 agility="2"
+		 view_angle="20"
+		 dc="30"
+		 offensetype="1"
+		 dyingtime="8">
+		 <COLLISION radius="50" height="200" tremble="5" />
+		 <ATTACK type="melee" range="450" weaponitem_id="300018" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="450" rotate="4.712" />
+		 <SKILL id="171" />
+		 <SKILL id="172" />
+		 <DROP table="G181" />
+	</NPC>
+
+	<NPC id="159"
+		 name="Thunder Goblin King"
+		 desc=""
+		 meshname="goblinKB"
+		 scale="2.8 2.8 2.8"
+		 grade="boss"
+		 max_hp="3000"
+		 max_ap="3000"
+		 int="3"
+		 agility="5"
+		 view_angle="20"
+		 dc="50"
+		 offensetype="1"
+		 dyingtime="8">
+		 <COLLISION radius="50" height="200" tremble="5" />
+		 <ATTACK type="melee" range="450" weaponitem_id="300017" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="400" rotate="4.712" />
+		 <SKILL id="163" />
+		 <SKILL id="164" />
+		 <SKILL id="166" />
+		 <DROP table="G18" />
+	</NPC>
+
+	<NPC id="141"
+		 name="Dwarf Goblin King Jr."
+		 desc=""
+		 meshname="goblinK"
+		 scale="1.2 1.2 1.2"
+		 grade="boss"
+		 max_hp="700"
+		 max_ap="700"
+		 int="3"
+		 agility="2"
+		 view_angle="20"
+		 dc="30"
+		 offensetype="1"
+		 dyingtime="8">
+		 <COLLISION radius="50" height="200" tremble="5" />
+		 <ATTACK type="melee" range="450" weaponitem_id="300018" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="450" rotate="4.712" />
+		 <SKILL id="173" />
+		 <DROP table="G191" />
+	</NPC>
+
+	<NPC id="142"
+		 name="Thunder Goblin King Jr."
+		 desc=""
+		 meshname="goblinKB"
+		 scale="1.2 1.2 1.2"
+		 grade="boss"
+		 max_hp="700"
+		 max_ap="700"
+		 int="3"
+		 agility="2"
+		 view_angle="20"
+		 dc="30"
+		 offensetype="1"
+		 dyingtime="8">
+		 <COLLISION radius="50" height="200" tremble="5" />
+		 <ATTACK type="melee" range="450" weaponitem_id="300018" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="450" rotate="4.712" />
+		 <SKILL id="171" />
+		 <SKILL id="172" />
+		 <DROP table="G181" />
+	</NPC>
+
+	<NPC id="161"
+		 name="Pamlpoa"
+		 desc=""
+		 meshname="kobolt"
+		 scale="1.0 1.0 1.0"
+		 grade="regular"
+		 max_hp="50"
+		 max_ap="50"
+		 int="2"
+		 agility="2"
+		 view_angle="25"
+		 dc="5"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="35" height="150" />
+		 <ATTACK type="melee" range="165" weaponitem_id="300021" />
+		 <FLAG never_attack_cancel="true" />
+		 <SPEED default="300" />
+		 <DROP table="K21" />
+	</NPC>
+
+	<NPC id="162"
+		 name="General Pampoa"
+		 desc=""
+		 meshname="kobold_shaman"
+		 scale="1.0 1.0 1.0"
+		 grade="regular"
+		 max_hp="50"
+		 max_ap="50"
+		 int="2"
+		 agility="4"
+		 view_angle="25"
+		 dc="5"
+		 offensetype="2"
+		 dyingtime="5">
+		 <COLLISION radius="33" height="130" />
+		 <ATTACK type="melee" range="135" weaponitem_id="300022" />
+		 <FLAG never_attack_cancel="true" />
+		 <SPEED default="250" />
+		 <SKILL id="221" />
+		 <SKILL id="222" />
+		 <DROP table="K22" />
+	</NPC>
+
+	<NPC id="163"
+		 name="Pamlpow"
+		 desc=""
+		 meshname="koboltC"
+		 scale="1.3 1.3 1.3"
+		 grade="veteran"
+		 max_hp="80"
+		 max_ap="80"
+		 int="2"
+		 agility="1"
+		 view_angle="15"
+		 dc="6"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="38" height="150" />
+		 <ATTACK type="melee" range="230" weaponitem_id="300023" />
+		 <FLAG never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="400" />
+		 <DROP table="K23" />
+	</NPC>
+
+	<NPC id="164"
+		 name="Cursed Pamlpow"
+		 desc=""
+		 meshname="koboltK"
+		 scale="1.0 1.0 1.0"
+		 grade="elite"
+		 max_hp="90"
+		 max_ap="90"
+		 int="2"
+		 agility="2"
+		 view_angle="15"
+		 dc="7"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="60" height="250" />
+		 <ATTACK type="melee" range="370" weaponitem_id="300024" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="300" rotate="4.0" />
+		 <SKILL id="241" />
+		 <DROP table="K24" />
+	</NPC>
+
+	<NPC id="165"
+		 name="Pamlpow Baby"
+		 desc=""
+		 meshname="koboltK"
+		 scale="1.8 1.8 1.8"
+		 grade="boss"
+		 max_hp="2000"
+		 max_ap="2000"
+		 int="2"
+		 agility="3"
+		 view_angle="15"
+		 dc="50"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="60" height="250" pick="true" tremble="10" />
+		 <ATTACK type="melee" range="550" weaponitem_id="300025" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="300" rotate="3.0" />
+		 <SKILL id="251" />
+		 <SKILL id="252" />
+		 <DROP table="K25" />
+	</NPC>
+
+	<NPC id="166"
+		 name="Failed Golem"
+		 desc=""
+		 meshname="golem"
+		 scale="1.7 1.7 1.7"
+		 grade="boss"
+		 max_hp="2000"
+		 max_ap="2000"
+		 int="1"
+		 agility="2"
+		 view_angle="25"
+		 dc="60"
+		 offensetype="2"
+		 dyingtime="5">
+		 <COLLISION radius="50" height="305" pick="true" tremble="10" />
+		 <ATTACK type="melee" range="400" weaponitem_id="300026" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="350" rotate="4.712" />
+		 <SKILL id="261" />
+		 <SKILL id="262" />
+		 <SKILL id="263" />
+		 <DROP table="K26" />
+	</NPC>
+
+	<NPC id="167"
+		 name="Failed Golem"
+		 desc=""
+		 meshname="golem"
+		 scale="1.2 1.2 1.2"
+		 grade="boss"
+		 max_hp="2000"
+		 max_ap="2000"
+		 int="1"
+		 agility="2"
+		 view_angle="25"
+		 dc="60"
+		 offensetype="2"
+		 dyingtime="5">
+		 <COLLISION radius="50" height="305" pick="true" tremble="10" />
+		 <ATTACK type="melee" range="350" weaponitem_id="300026" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="350" rotate="4.712" />
+		 <SKILL id="261" />
+		 <SKILL id="262" />
+		 <SKILL id="263" />
+		 <DROP table="K26" />
+	</NPC>
+
+	<NPC id="143"
+		 name="Cursed Pamlpow"
+		 desc=""
+		 meshname="koboltK"
+		 scale="1.0 1.0 1.0"
+		 grade="boss"
+		 max_hp="700"
+		 max_ap="700"
+		 int="2"
+		 agility="2"
+		 view_angle="15"
+		 dc="7"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="60" height="250" />
+		 <ATTACK type="melee" range="370" weaponitem_id="300024" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="300" rotate="4.0" />
+		 <SKILL id="241" />
+		 <DROP table="K24" />
+	</NPC>
+
+	<NPC id="144"
+		 name="Cursed Pamlpow"
+		 desc=""
+		 meshname="koboltK"
+		 scale="1.0 1.0 1.0"
+		 grade="boss"
+		 max_hp="1000"
+		 max_ap="1000"
+		 int="2"
+		 agility="2"
+		 view_angle="15"
+		 dc="7"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="60" height="250" />
+		 <ATTACK type="melee" range="370" weaponitem_id="300024" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="300" rotate="4.0" />
+		 <SKILL id="241" />
+		 <DROP table="K24" />
+	</NPC>
+
+	<NPC id="171"
+		 name="Skeleton"
+		 desc=""
+		 meshname="skeleton"
+		 scale="1.1 1.1 1.1"
+		 grade="regular"
+		 max_hp="60"
+		 max_ap="60"
+		 int="3"
+		 agility="5"
+		 view_angle="40"
+		 dc="5"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="30" height="135" />
+		 <ATTACK type="melee" range="180" weaponitem_id="300031" />
+		 <SPEED default="160" rotate="2.356" />
+		 <FLAG never_pushed="true" never_attack_cancel="true" />
+		 <DROP table="S31" />
+	</NPC>
+
+	<NPC id="172"
+		 name="Skeleton Mage"
+		 desc=""
+		 meshname="skeletonM"
+		 scale="0.8 0.8 0.8"
+		 grade="regular"
+		 max_hp="50"
+		 max_ap="50"
+		 int="3"
+		 agility="5"
+		 view_angle="25"
+		 dc="5"
+		 offensetype="2"
+		 dyingtime="5">
+		 <COLLISION radius="30" height="195" />
+		 <ATTACK type="melee" range="120" weaponitem_id="300032" />
+		 <SPEED default="160" rotate="2.356" />
+		 <SKILL id="321" />
+		 <SKILL id="322" />
+		 <DROP table="S32" />
+	</NPC>
+
+	<NPC id="173"
+		 name="General Skeleton"
+		 desc=""
+		 meshname="skeletonC"
+		 scale="1.1 1.1 1.1"
+		 grade="veteran"
+		 max_hp="75"
+		 max_ap="100"
+		 int="3"
+		 agility="3"
+		 view_angle="25"
+		 dc="6"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="30" height="155" />
+		 <ATTACK type="melee" range="280" weaponitem_id="300033" />
+		 <FLAG never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="400" />
+		 <DROP table="S33" />
+	</NPC>
+
+	<NPC id="174"
+		 name="Giant Skeleton"
+		 desc=""
+		 meshname="skeletonB"
+		 scale="1.3 1.3 1.3"
+		 grade="elite"
+		 max_hp="90"
+		 max_ap="80"
+		 int="3"
+		 agility="3"
+		 view_angle="25"
+		 dc="7"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="40" height="250" tremble="10" />
+		 <ATTACK type="melee" range="350" weaponitem_id="300034" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="500" />
+		 <SKILL id="341" />
+		 <DROP table="S34" />
+	</NPC>
+
+	<NPC id="175"
+		 name="Cursed Corpse"
+		 desc=""
+		 meshname="theUnholy"
+		 scale="1.6 1.6 1.6"
+		 grade="elite"
+		 max_hp="90"
+		 max_ap="80"
+		 int="3"
+		 agility="5"
+		 view_angle="25"
+		 dc="8"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="30" height="150" />
+		 <ATTACK type="melee" range="180" weaponitem_id="300035" />
+		 <FLAG never_blasted="true" never_attack_cancel="true" />
+		 <SPEED default="150" rotate="2.356" />
+		 <SKILL id="351" />
+		 <SKILL id="352" />
+		 <SKILL id="353" />
+		 <DROP table="S35" />
+	</NPC>
+
+	<NPC id="176"
+		 name="Richie"
+		 desc=""
+		 meshname="Lich"
+		 scale="0.17 0.17 0.17"
+		 grade="regular"
+		 max_hp="150"
+		 max_ap="0"
+		 int="3"
+		 agility="3"
+		 view_angle="25"
+		 dc="5"
+		 offensetype="2"
+		 dyingtime="5">
+		 <COLLISION radius="120" height="700" tremble="5" />
+		 <ATTACK type="melee" range="120" weaponitem_id="300036" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="200" rotate="2.452" />
+		 <SKILL id="361" />
+		 <DROP table="S36" />
+	</NPC>
+
+	<NPC id="177"
+		 name="Shoe Hyperion Boss"
+		 desc=""
+		 meshname="skeletonB"
+		 scale="2.1 2.1 2.1"
+		 grade="boss"
+		 max_hp="2000"
+		 max_ap="2000"
+		 int="3"
+		 agility="2"
+		 view_angle="15"
+		 dc="50"
+		 offensetype="1"
+		 dyingtime="8">
+		 <COLLISION radius="40" height="250" tremble="10" />
+		 <ATTACK type="melee" range="550" weaponitem_id="300037" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="700" />
+		 <SKILL id="371" />
+		 <SKILL id="372" />
+		 <SKILL id="373" />
+		 <DROP table="S37" />
+	</NPC>
+
+	<NPC id="178"
+		 name="Annette Ramon Boss"
+		 desc=""
+		 meshname="theUnholy"
+		 scale="4.0 4.0 4.0"
+		 grade="boss"
+		 max_hp="2000"
+		 max_ap="2000"
+		 int="3"
+		 agility="5"
+		 view_angle="25"
+		 dc="50"
+		 offensetype="2"
+		 dyingtime="8">
+		 <COLLISION radius="15" height="150" tremble="5" />
+		 <ATTACK type="melee" range="1" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="200" />
+		 <SKILL id="381" />	
+		 <SKILL id="382" />
+		 <SKILL id="383" />
+		 <DROP table="S38" />
+	</NPC>
+
+	<NPC id="179"
+		 name="Rich Boss"
+		 desc=""
+		 meshname="Lich"
+		 scale="1.0 1.0 1.0"
+		 grade="boss"
+		 max_hp="8000"
+		 max_ap="8000"
+		 int="1"
+		 agility="1"
+		 view_angle="20"
+		 dc="60"
+		 offensetype="1"
+		 dyingtime="8">
+		 <COLLISION radius="80" height="750" tremble="5" />
+		 <ATTACK type="melee" range="300" weaponitem_id="300039" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="1000" rotate="5.0" />
+		 <SKILL id="391" />
+		 <SKILL id="392" />
+		 <SKILL id="393" />
+		 <DROP table="S39" />
+	</NPC>
+
+	<NPC id="180"
+		 name="Rich Boss"
+		 desc=""
+		 meshname="Lich"
+		 scale="1.0 1.0 1.0"
+		 grade="boss"
+		 max_hp="6000"
+		 max_ap="7000"
+		 int="1"
+		 agility="1"
+		 view_angle="20"
+		 dc="60"
+		 offensetype="1"
+		 dyingtime="8">
+		 <COLLISION radius="80" height="750" tremble="5" />
+		 <ATTACK type="melee" range="300" weaponitem_id="300039" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="416" rotate="5.0" />
+		 <SKILL id="391" />
+		 <SKILL id="392" />
+		 <SKILL id="393" />	
+		 <DROP table="S39" />
+	</NPC>
+
+	<NPC id="145"
+		 name="Cursed Corpse"
+		 desc=""
+		 meshname="theUnholy"
+		 scale="1.6 1.6 1.6"
+		 grade="boss"
+		 max_hp="1000"
+		 max_ap="1000"
+		 int="3"
+		 agility="5"
+		 view_angle="25"
+		 dc="8"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="30" height="150" />
+		 <ATTACK type="melee" range="180" weaponitem_id="300035" />
+		 <FLAG never_blasted="true" never_attack_cancel="true" />
+		 <SPEED default="150" rotate="2.356" />
+		 <SKILL id="351" />
+		 <SKILL id="352" />
+		 <SKILL id="353" />
+		 <DROP table="S35" />
+	</NPC>
+
+	<NPC id="111"
+		 name="Soldier Goblin"
+		 desc=""
+		 meshname="goblinE"
+		 scale="1.0 1.0 1.0"
+		 grade="regular"
+		 max_hp="80"
+		 max_ap="90"
+		 int="4"
+		 agility="4"
+		 view_angle="15"
+		 dc="5"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="30" height="110" />
+		 <ATTACK type="melee" range="150" weaponitem_id="300011" />
+		 <SPEED default="300" />
+		 <DROP table="E01" />
+	</NPC>
+
+	<NPC id="131"
+		 name="Skeleton"
+		 desc=""
+		 meshname="skeleton"
+		 scale="1.1 1.1 1.1"
+		 grade="regular"
+		 max_hp="90"
+		 max_ap="90"
+		 int="3"
+		 agility="5"
+		 view_angle="40"
+		 dc="5"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="30" height="135" />
+		 <ATTACK type="melee" range="180" weaponitem_id="300031" />
+		 <SPEED default="160" rotate="2.356" />
+		 <FLAG never_pushed="true" never_attack_cancel="true" />
+		 <DROP table="E01" />
+	</NPC>
+
+<!-- NEW QUEST HERE -->
+
+	<NPC id="193"
+		 name="Zolem"
+		 desc=""
+		 meshname="zolem"
+		 scale="4.0 4.0 4.0"
+		 grade="boss"
+		 max_hp="7000"
+		 max_ap="7000"
+		 int="1"
+		 agility="2"
+		 view_angle="25"
+		 dc="60"
+		 offensetype="2"
+		 dyingtime="5">
+		 <COLLISION radius="50" height="305" pick="true" tremble="10" />
+		 <ATTACK type="melee" range="400" weaponitem_id="300026" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="350" rotate="4.712" />
+		 <SKILL id="261" />
+		 <SKILL id="262" />
+		 <SKILL id="263" />
+		 <DROP table="S39" />
+	</NPC>
+
+	<NPC id="194"
+		 name="Palmpou Bman"
+		 desc=""
+		 meshname="palmpou_bman"
+		 scale="1.0 1.0 1.0"
+		 grade="regular"
+		 max_hp="70"
+		 max_ap="0"
+		 int="2"
+		 agility="2"
+		 view_angle="25"
+		 dc="5"
+		 offensetype="1"
+		 friendly="true">
+		 <COLLISION radius="15" height="30" />
+		 <ATTACK type="melee" range="80" weaponitem_id="300000" hitrate="10" />
+		 <SPEED default="150" rotate="2.356" />
+		 <SKILL id="411" />
+		 <DROP table="G181" />
+	</NPC>
+
+	<NPC id="195"
+		 name="Bich"
+		 desc=""
+		 meshname="Bich"
+		 scale="1.17 1.17 1.17"
+		 grade="regular"
+		 max_hp="50"
+		 max_ap="0"
+		 int="3"
+		 agility="3"
+		 view_angle="25"
+		 dc="5"
+		 offensetype="2"
+		 dyingtime="5">
+		 <COLLISION radius="120" height="700" tremble="5" />
+		 <ATTACK type="melee" range="120" weaponitem_id="300036" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="200" rotate="2.452" />
+		 <SKILL id="361" />
+		 <DROP table="S36" />
+	</NPC>
+
+	<NPC id="196"
+		 name="Robot Baby"
+		 desc=""
+		 meshname="robotw"
+		 scale="1.0 1.0 1.0"
+		 grade="veteran"
+		 max_hp="40"
+		 max_ap="40"
+		 int="4"
+		 agility="4"
+		 view_angle="25"
+		 dc="6"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="30" height="120" />
+		 <ATTACK type="melee" range="130" weaponitem_id="300013" />
+		 <SPEED default="400" />
+		 <SKILL id="131" />
+		 <SKILL id="132" />
+		 <DROP table="G13" />
+	</NPC>
+
+	<NPC id="197"
+		 name="Robot"
+		 desc=""
+		 meshname="koboltr"
+		 scale="1.3 1.3 1.3"
+		 grade="veteran"
+		 max_hp="90"
+		 max_ap="90"
+		 int="2"
+		 agility="1"
+		 view_angle="15"
+		 dc="6"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="38" height="150" />
+		 <ATTACK type="melee" range="230" weaponitem_id="300023" />
+		 <FLAG never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="400" />
+		 <DROP table="K23" />
+	</NPC>
+
+	<NPC id="198"
+		 name="Slave Robot"
+		 desc=""
+		 meshname="goblinr"
+		 scale="1.0 1.0 1.0"
+		 grade="veteran"
+		 max_hp="50"
+		 max_ap="100"
+		 int="4"
+		 agility="2"
+		 view_angle="40"
+		 dc="7"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="35" height="140" />
+		 <FLAG never_pushed="true" />
+		 <ATTACK type="melee" range="170" weaponitem_id="300014" />
+		 <SPEED default="360" />
+		 <DROP table="G14" />
+	</NPC>
+
+	<NPC id="199"
+		 name="Robot Boss"
+		 desc=""
+		 meshname="rich"
+		 scale="4.0 4.0 4.0"
+		 grade="boss"
+		 max_hp="7000"
+		 max_ap="7000"
+		 int="1"
+		 agility="1"
+		 view_angle="20"
+		 dc="60"
+		 offensetype="1"
+		 dyingtime="8">
+		 <COLLISION radius="80" height="750" tremble="5" />
+		 <ATTACK type="melee" range="300" weaponitem_id="300039" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="1000" rotate="5.0" />
+		 <SKILL id="391" />
+		 <SKILL id="392" />
+		 <SKILL id="393" /> 
+		 <DROP table="K51" />
+	</NPC>
+	<NPC id="201"
+		 name="Ghost"
+		 desc=""
+		 meshname="gheletonM"
+		 scale="0.8 0.8 0.8"
+		 grade="regular"
+		 max_hp="40"
+		 max_ap="40"
+		 int="3"
+		 agility="5"
+		 view_angle="25"
+		 dc="5"
+		 offensetype="2"
+		 dyingtime="5">
+		 <COLLISION radius="30" height="195" />
+		 <ATTACK type="melee" range="120" weaponitem_id="300032" />
+		 <SPEED default="160" rotate="2.356" />
+		 <SKILL id="321" />
+		 <SKILL id="322" />
+		 <DROP table="S32" />
+	</NPC>
+
+	
+	<NPC id="200"
+		 name="Bullet"
+		 desc=""
+		 meshname="bullet"
+		 scale="1.5 1.5 1.5"
+		 grade="elite"
+		 max_hp="200"
+		 max_ap="100"
+		 int="3"
+		 agility="3"
+		 view_angle="25"
+		 dc="7"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="40" height="250" tremble="10" />
+		 <ATTACK type="melee" range="350" weaponitem_id="300034" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="700" />
+		 <DROP table="S34" />
+	</NPC>
+	<NPC id="202"
+		 name="Blue Mushroom Shell"
+		 desc=""
+		 meshname="blblinG"
+		 scale="1.0 1.0 1.0"
+		 grade="regular"
+		 max_hp="30"
+		 max_ap="30"
+		 int="4"
+		 agility="4"
+		 view_angle="25"
+		 dc="5"
+		 offensetype="2"
+		 dyingtime="5">
+		 <COLLISION radius="30" height="110" />
+		 <ATTACK type="melee" range="110" weaponitem_id="300012" />
+		 <SPEED default="230" />
+		 <SKILL id="121" />
+		 <DROP table="G12" />
+	</NPC>
+
+	<NPC id="203"
+		 name="Star"
+		 desc=""
+		 meshname="stblinC"
+		 scale="1.2 1.2 1.2"
+		 grade="elite"
+		 max_hp="200"
+		 max_ap="100"
+		 int="4"
+		 agility="4"
+		 view_angle="15"
+		 dc="8"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="35" height="160" />
+		 <ATTACK type="melee" range="270" weaponitem_id="300015" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="320" />
+		 <SKILL id="151" />
+		 <SKILL id="152" />
+		 <DROP table="G15" />
+	</NPC>
+
+	<NPC id="204"
+		 name="MuboltC"
+		 desc=""
+		 meshname="muboltC"
+		 scale="1.3 1.3 1.3"
+		 grade="veteran"
+		 max_hp="90"
+		 max_ap="90"
+		 int="2"
+		 agility="1"
+		 view_angle="15"
+		 dc="6"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="38" height="150" />
+		 <ATTACK type="melee" range="230" weaponitem_id="300023" />
+		 <FLAG never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="400" />
+		 <DROP table="K23" />
+	</NPC>
+
+	<NPC id="205"
+		 name="Cloud"
+		 desc=""
+		 meshname="clblinC"
+		 scale="1.2 1.2 1.2"
+		 grade="elite"
+		 max_hp="200"
+		 max_ap="100"
+		 int="4"
+		 agility="4"
+		 view_angle="15"
+		 dc="8"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="35" height="160" />
+		 <ATTACK type="melee" range="270" weaponitem_id="300015" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="320" />
+		 <SKILL id="151" />
+		 <SKILL id="152" />
+		 <DROP table="G15" />
+	</NPC>
+
+	<NPC id="206"
+		 name="Mushroom Boss"
+		 desc=""
+		 meshname="mushboss"
+		 scale="1.7 1.7 1.7"
+		 grade="boss"
+		 max_hp="8000"
+		 max_ap="8000"
+		 int="1"
+		 agility="2"
+		 view_angle="25"
+		 dc="60"
+		 offensetype="2"
+		 dyingtime="5">
+		 <COLLISION radius="50" height="305" pick="true" tremble="10" />
+		 <ATTACK type="melee" range="400" weaponitem_id="300026" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="350" rotate="4.712" />
+		 <SKILL id="261" />
+		 <SKILL id="262" />
+		 <SKILL id="263" />
+		 <DROP table="K50" />
+	</NPC>
+
+	<NPC id="207"
+		 name="Ghost_King"
+		 desc=""
+		 meshname="Ghost_King"
+		 scale="4.0 4.0 4.0"
+		 grade="boss"
+		 max_hp="6000"
+		 max_ap="6000"
+		 int="1"
+		 agility="1"
+		 view_angle="20"
+		 dc="50"
+		 offensetype="1"
+		 dyingtime="8">
+		 <COLLISION radius="50" height="200" tremble="5" />
+		 <ATTACK type="melee" range="450" weaponitem_id="300034" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="1000" rotate="4.712" />
+		 <SKILL id="381" />
+		 <SKILL id="393" />			
+		 <SKILL id="451" />			
+		 <DROP table="G15" />
+	</NPC>
+
+	<NPC id="208"
+		 name="Ghost_Mage_Lightning"
+		 desc=""
+		 meshname="Ghost_Mage"
+		 scale="1.5 1.5 1.5"
+		 grade="elite"
+		 max_hp="100"
+		 max_ap="100"
+		 int="3"
+		 agility="5"
+		 view_angle="25"
+		 dc="8"
+		 offensetype="1"
+		 dyingtime="8">
+		 <COLLISION radius="30" height="150" />
+		 <ATTACK type="melee" range="180" weaponitem_id="300034" />
+		 <FLAG never_blasted="true" never_attack_cancel="true" />
+		 <SPEED default="150" rotate="2.356" />
+		 <SKILL id="382" />
+		 <SKILL id="252" />
+		 <DROP table="K26" />
+	</NPC>
+
+	<NPC id="209"
+		 name="Ghost_Elite"
+		 desc=""
+		 meshname="Ghost_Elite"
+		 scale="1.5 1.5 1.5"
+		 grade="elite"
+		 max_hp="200"
+		 max_ap="100"
+		 int="4"
+		 agility="4"
+		 view_angle="15"
+		 dc="8"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="35" height="160" />
+		 <ATTACK type="melee" range="270" weaponitem_id="300034" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="520" />
+		 <SKILL id="351" />
+		 <SKILL id="341" /> 
+		 <DROP table="K23" />
+	</NPC>
+
+	<NPC id="210"
+		 name="Ghost_Mage_Fire"
+		 desc=""
+		 meshname="Ghost_Mage2"
+		 scale="1.5 1.5 1.5"
+		 grade="elite"
+		 max_hp="100"
+		 max_ap="100"
+		 int="4"
+		 agility="4"
+		 view_angle="15"
+		 dc="8"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="35" height="160" />
+		 <ATTACK type="melee" range="270" weaponitem_id="300034" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="120" />
+		 <SKILL id="252" />
+		 <SKILL id="392" />
+		 <DROP table="K26" />
+	</NPC>
+
+	<NPC id="123"
+		 name="Woodlander"
+		 desc=""
+		 meshname="Woodlander"
+		 scale="1.2 1.2 1.2"
+		 grade="elite"
+		 max_hp="150"
+		 max_ap="100"
+		 int="4"
+		 agility="4"
+		 view_angle="15"
+		 dc="8"
+		 offensetype="1"
+		 dyingtime="3">
+		 <COLLISION radius="35" height="160" />
+		 <ATTACK type="melee" range="270" weaponitem_id="300015" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="230" />
+		 <DROP table="W01" />
+	</NPC>
+
+	<NPC id="124"
+		 name="Elf"
+		 desc=""
+		 meshname="elf"
+		 scale="0.8 0.8 0.8"
+		 grade="elite"
+		 max_hp="100"
+		 max_ap="50"
+		 int="4"
+		 agility="4"
+		 view_angle="15"
+		 dc="8"
+		 offensetype="1"
+		 dyingtime="3">
+		 <COLLISION radius="35" height="130" />
+		 <ATTACK type="melee" range="270" weaponitem_id="300015" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="220" />
+		 <SKILL id="421" />
+		 <SKILL id="411" />
+		 <DROP table="W02" />
+	</NPC>
+
+	<NPC id="98"
+		 name="Boo"
+		 desc=""
+		 meshname="boo"
+		 scale="1.0 1.0 1.0"
+		 grade="veteran"
+		 max_hp="50"
+		 max_ap="100"
+		 int="4"
+		 agility="2"
+		 view_angle="40"
+		 dc="7"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="35" height="140" />
+		 <FLAG never_pushed="true" />
+		 <ATTACK type="melee" range="170" weaponitem_id="300014" />
+		 <SPEED default="360" />
+		 <DROP table="K26" />
+	</NPC>
+
+	<NPC id="99"
+		 name="King Boo"
+		 desc=""
+		 meshname="boo"
+		 scale="2.0 2.0 2.0"
+		 grade="boss"
+		 max_hp="8000"
+		 max_ap="8000"
+		 int="1"
+		 agility="4"
+		 view_angle="60"
+		 dc="50"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="25" height="120" />
+		 <ATTACK type="melee" range="80"  />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="150" rotate="2.356" />
+		 <SKILL id="162" />
+		 <SKILL id="241" />
+		 <DROP table="G16" />
+	</NPC>
+	<NPC id="223"
+		 name="Mummy"
+		 desc="Mummy"
+		 meshname="mummy"
+		 scale="1.2 1.2 1.2"
+		 grade="elite"
+		 max_hp="150"
+		 max_ap="100"
+		 int="4"
+		 agility="4"
+		 view_angle="15"
+		 dc="8"
+		 offensetype="1"
+		 dyingtime="3">
+		 <COLLISION radius="35" height="160" />
+		 <ATTACK type="melee" range="270" weaponitem_id="300015" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="230" />
+		 <DROP table="W01" />
+	</NPC>
+	<NPC id="224"
+		 name="Manmy"
+		 desc="Manmy"
+		 meshname="manmy"
+		 scale="1.4 1.4 1.4"
+		 grade="elite"
+		 max_hp="190"
+		 max_ap="190"
+		 int="4"
+		 agility="4"
+		 view_angle="15"
+		 dc="8"
+		 offensetype="1"
+		 dyingtime="3">
+		 <COLLISION radius="35" height="130" />
+		 <ATTACK type="melee" range="270" weaponitem_id="300015" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="220" />
+		 <SKILL id="131" />
+		 <SKILL id="152" />
+		 <DROP table="W02" />
+	</NPC>
+	
+	<NPC id="146"
+		 name="ghast"
+		 desc="ghast"
+		 meshname="ghast"
+		 scale="2.1 2.1 2.1"
+		 grade="boss"
+		 max_hp="6000"
+		 max_ap="6000"
+		 int="4"
+		 agility="1"
+		 view_angle="20"
+		 dc="50"
+		 offensetype="1"
+		 dyingtime="8">
+		 <COLLISION radius="80" height="300" tremble="5" />
+		 <ATTACK type="melee" range="450" weaponitem_id="300011" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="800" rotate="5.712" />
+		 <SKILL id="381" />
+		 <SKILL id="393" />			
+		 <SKILL id="451" />	
+		 <SKILL id="241" />					
+		 <DROP table="MCD2" />
+	</NPC>
+	<NPC id="147"
+		 name="creeper"
+		 desc="creeper"
+		 meshname="creeper"
+		 scale="1.1 1.1 1.1"
+		 grade="elite"
+		 max_hp="190"
+		 max_ap="100"
+		 int="6"
+		 agility="5"
+		 view_angle="25"
+		 dc="8"
+		 offensetype="1"
+		 dyingtime="8">
+		 <COLLISION radius="30" height="150" />
+		 <ATTACK type="melee" range="180" weaponitem_id="300011" />
+		 <FLAG never_blasted="true" never_attack_cancel="true" />
+		 <SPEED default="350" rotate="3.356" />
+		 <SKILL id="382" /> 
+		 <SKILL id="252" />
+		 <DROP table="MCD1" />
+	</NPC>
+	<NPC id="148"
+		 name="zombie"
+		 desc="zombie"
+		 meshname="zombie"
+		 scale="1.5 1.5 1.5"
+		 grade="elite"
+		 max_hp="250"
+		 max_ap="100"
+		 int="5"
+		 agility="4"
+		 view_angle="15"
+		 dc="8"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="35" height="160" />
+		 <ATTACK type="melee" range="270" weaponitem_id="300011" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="220" />
+		 <SKILL id="351" />
+		 <SKILL id="341" />
+		 <DROP table="MCD1" />
+	</NPC>
+	<NPC id="149"
+		 name="chest"
+		 desc="chest"
+		 meshname="chest"
+		 scale="1.6 1.6 1.6"
+		 grade="elite"
+		 max_hp="180"
+		 max_ap="150"
+		 int="8"
+		 agility="4"
+		 view_angle="15"
+		 dc="8"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="35" height="160" />
+		 <ATTACK type="melee" range="270" weaponitem_id="300011" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="420" />
+		 <SKILL id="252" />
+		 <SKILL id="321" />
+		 <SKILL id="121" />
+		 <DROP table="MCD1" />
+	</NPC>
+	<NPC id="150"
+		 name="chiken"
+		 desc="chiken"
+		 meshname="chiken"
+		 scale="1.1 1.1 1.1"
+		 grade="elite"
+		 max_hp="120"
+		 max_ap="100"
+		 int="8"
+		 agility="4"
+		 view_angle="15"
+		 dc="8"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="35" height="160" />
+		 <ATTACK type="melee" range="270" weaponitem_id="689" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="320" />
+		 <SKILL id="252" />
+		 <SKILL id="322" />
+		 <DROP table="MCD1" />
+	</NPC>
+	<NPC id="81"
+		 name="spider"
+		 desc="spider"
+		 meshname="spider"
+		 scale="1.1 1.1 1.1"
+		 grade="elite"
+		 max_hp="100"
+		 max_ap="50"
+		 int="8"
+		 agility="4"
+		 view_angle="15"
+		 dc="8"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="35" height="160" />
+		 <ATTACK type="melee" range="270" weaponitem_id="300015" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="620" />
+		 <SKILL id="252" />	
+		 <SKILL id="322" />
+		 <DROP table="MCD1" />
+	</NPC>
+	<NPC id="82"
+		 name="mcskeleton"
+		 desc="mcskeleton"
+		 meshname="mcskeleton"
+		 scale="0.80 0.80 0.80"
+		 grade="elite"
+		 max_hp="140"
+		 max_ap="120"
+		 int="8"
+		 agility="4"
+		 view_angle="15"
+		 dc="8"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="35" height="160" />
+		 <ATTACK type="melee" range="270" weaponitem_id="300015" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="320" />
+		 <SKILL id="121" />
+		 <DROP table="MCD1" />
+	</NPC>
+	<NPC id="83"
+		 name="pigzombie"
+		 desc="pigzombie"
+		 meshname="pigzombie"
+		 scale="1.1 1.1 1.1"
+		 grade="elite"
+		 max_hp="320"
+		 max_ap="320"
+		 int="8"
+		 agility="4"
+		 view_angle="15"
+		 dc="8"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="35" height="160" />
+		 <ATTACK type="melee" range="270" weaponitem_id="300015" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="320" />
+		 <DROP table="MCD1" />
+	</NPC>
+	<NPC id="72"
+		 name="Principal"
+		 desc="school Principal"
+		 meshname="teacher"
+		 scale="2.0 2.0 2.0"
+		 grade="boss"
+		 max_hp="6000"
+		 max_ap="0"
+		 int="1"
+		 agility="1"
+		 view_angle="25"
+		 dc="6"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="30" height="120" />
+		 <ATTACK type="melee" range="130" weaponitem_id="300012" />
+		 <SPEED default="300" />
+		 <SKILL id="392" />
+		 <SKILL id="391" />
+		 <DROP table="Z02" />
+	</NPC>
+	<NPC id="71"
+		 name="Student2"
+		 desc="Student"
+		 meshname="student2"
+		 scale="1.1 1.0 1.0"
+		 grade="regular"
+		 max_hp="100"
+		 max_ap="80"
+		 int="1"
+		 agility="1"
+		 view_angle="25"
+		 dc="6"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="30" height="120" />
+		 <ATTACK type="melee" range="130" weaponitem_id="300011" />
+		 <SPEED default="300" />
+		 <SKILL id="351" />
+		 <DROP table="SC2" />
+	</NPC>
+	<NPC id="70"
+		 name="Student1"
+		 desc="Student"
+		 meshname="student1"
+		 scale="1.0 1.0 1.0"
+		 grade="regular"
+		 max_hp="100"
+		 max_ap="80"
+		 int="1"
+		 agility="1"
+		 view_angle="25"
+		 dc="6"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="30" height="120" />
+		 <ATTACK type="melee" range="130" weaponitem_id="300011" />
+		 <SPEED default="300" />
+		 <DROP table="SC1" />
+	</NPC>
+	
+	<NPC id="126"
+		 name="Zombie "
+		 desc="Zombie"
+		 meshname="eq_feets_ZB"
+		 scale="1.0 1.0 1.0"
+		 grade="regular"
+		 max_hp="90"
+		 max_ap="90"
+		 int="4"
+		 agility="4"
+		 view_angle="25"
+		 dc="6"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="30" height="120" />
+		 <ATTACK type="melee" range="130" weaponitem_id="300018" />
+		 <SPEED default="400" />
+		 <DROP table="G191" />
+	</NPC>
+
+	<NPC id="127"
+		 name="Zombie Eval"
+		 desc="Zombie Eval"
+		 meshname="FZombie"
+		 scale="1.0 1.0 1.0"
+		 grade="elite"
+		 max_hp="170"
+		 max_ap="130"
+		 int="4"
+		 agility="4"
+		 view_angle="25"
+		 dc="6"
+		 offensetype="1"
+		 dyingtime="5">
+		 <COLLISION radius="30" height="120" />
+		 <ATTACK type="melee" range="130" weaponitem_id="300018" />
+		 <SPEED default="400" />
+		 <DROP table="G191" />
+	</NPC>
+
+	<NPC id="128"
+		 name="Zombie Boss"
+		 desc="Zombie Boss"
+		 meshname="MZombie"
+		 scale="3.5 3.5 3.5"
+		 grade="boss"
+		 max_hp="6000"
+		 max_ap="6000"
+		 int="4"
+		 agility="4"
+		 view_angle="25"
+		 dc="6"
+		 offensetype="1"
+		 dyingtime="8">
+		 <COLLISION radius="30" height="200" tremble="5" />
+		 <ATTACK type="melee" range="130" weaponitem_id="300018" />
+		 <FLAG never_blasted="true" never_pushed="true" never_attack_cancel="true" />
+		 <SPEED default="340" />
+		 <SKILL id="381" />
+		 <SKILL id="382" />
+		 <DROP table="G191" />
+	</NPC>
+</XML>

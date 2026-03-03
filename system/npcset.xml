@@ -1,0 +1,627 @@
+﻿<?xml version="1.0" ?>
+<XML id="NPCSET">
+	<!-- Quest Mansion QL0 -->
+	<NPCSET id="1" name="G01" basenpc="11">
+	</NPCSET>
+	<NPCSET id="2" name="G02" basenpc="11">
+		<ADDNPC npc_id="12" min_rate="15" max_rate="15" />
+	</NPCSET>
+	<NPCSET id="3" name="G03" basenpc="11">
+		<ADDNPC npc_id="12" min_rate="30" max_rate="30" />
+	</NPCSET>
+
+	<!-- Quest Mansion QL1 -->
+	<NPCSET id="4" name="G11" basenpc="11">
+	</NPCSET>
+	<NPCSET id="5" name="G12" basenpc="11">
+		<ADDNPC npc_id="12" min_rate="15" max_rate="15" />
+	</NPCSET>
+	<NPCSET id="6" name="G13" basenpc="11">
+		<ADDNPC npc_id="12" min_rate="30" max_rate="30" />
+	</NPCSET>
+	<NPCSET id="7" name="G14" basenpc="11">
+		<ADDNPC npc_id="12" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="13" min_rate="5" max_rate="5" />
+		<ADDNPC npc_id="41" min_rate="0.01" max_rate="0.01" />
+	</NPCSET>
+
+	<!-- Quest Mansion QL2 -->
+	<NPCSET id="10121" name="G21" basenpc="11">
+		<ADDNPC npc_id="12" min_rate="15" max_rate="15" />
+	</NPCSET>
+	<NPCSET id="10122" name="G22" basenpc="11">
+		<ADDNPC npc_id="12" min_rate="30" max_rate="30" />
+	</NPCSET>
+	<NPCSET id="10123" name="G23" basenpc="11">
+		<ADDNPC npc_id="12" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="13" min_rate="5" max_rate="5" />
+	</NPCSET>
+	<NPCSET id="10124" name="G24" basenpc="11">
+		<ADDNPC npc_id="12" min_rate="30" max_rate="30" />
+		<ADDNPC npc_id="13" min_rate="10" max_rate="10" />
+		<ADDNPC npc_id="14" min_rate="5" max_rate="5" />
+	</NPCSET>
+	<NPCSET id="10125" name="G25" basenpc="11">
+		<ADDNPC npc_id="12" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="13" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="14" min_rate="30" max_rate="30" />
+		<ADDNPC npc_id="41" min_rate="0.01" max_rate="0.01" />
+	</NPCSET>
+
+	<!-- Quest Mansion QL3 -->
+	<NPCSET id="10131" name="G31" basenpc="11">
+		<ADDNPC npc_id="12" min_rate="30" max_rate="30" />
+	</NPCSET>
+	<NPCSET id="10132" name="G32" basenpc="11">
+		<ADDNPC npc_id="12" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="13" min_rate="5" max_rate="5" />
+	</NPCSET>
+	<NPCSET id="10133" name="G33" basenpc="11">
+		<ADDNPC npc_id="12" min_rate="30" max_rate="30" />
+		<ADDNPC npc_id="13" min_rate="10" max_rate="10" />
+		<ADDNPC npc_id="14" min_rate="5" max_rate="5" />
+	</NPCSET>
+	<NPCSET id="10134" name="G34" basenpc="11">
+		<ADDNPC npc_id="12" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="13" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="14" min_rate="30" max_rate="30" />
+	</NPCSET>
+	<NPCSET id="10135" name="G35" basenpc="11">
+		<ADDNPC npc_id="12" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="13" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="14" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="15" min_rate="5" max_rate="5" />
+		<ADDNPC npc_id="41" min_rate="0.01" max_rate="0.01" />
+	</NPCSET>
+
+	<!-- Quest Mansion QL4 -->
+	<NPCSET id="10141" name="G41" basenpc="11">
+		<ADDNPC npc_id="12" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="13" min_rate="5" max_rate="5" />
+	</NPCSET>
+	<NPCSET id="10142" name="G42" basenpc="11">
+		<ADDNPC npc_id="12" min_rate="30" max_rate="30" />
+		<ADDNPC npc_id="13" min_rate="10" max_rate="10" />
+		<ADDNPC npc_id="14" min_rate="5" max_rate="5" />
+	</NPCSET>
+	<NPCSET id="10143" name="G43" basenpc="11">
+		<ADDNPC npc_id="12" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="13" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="14" min_rate="30" max_rate="30" />
+	</NPCSET>
+	<NPCSET id="10144" name="G44" basenpc="11">
+		<ADDNPC npc_id="12" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="13" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="14" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="15" min_rate="5" max_rate="5" />
+	</NPCSET>
+	<NPCSET id="10145" name="G45" basenpc="11">
+		<ADDNPC npc_id="12" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="13" min_rate="10" max_rate="10" />
+		<ADDNPC npc_id="14" min_rate="40" max_rate="40" />
+		<ADDNPC npc_id="15" min_rate="10" max_rate="10" />
+		<ADDNPC npc_id="41" min_rate="0.01" max_rate="0.01" />
+	</NPCSET>
+
+	<!-- Quest Mansion QL5 -->
+	<NPCSET id="10151" name="G51" basenpc="11">
+		<ADDNPC npc_id="12" min_rate="30" max_rate="30" />
+		<ADDNPC npc_id="13" min_rate="10" max_rate="10" />
+		<ADDNPC npc_id="14" min_rate="5" max_rate="5" />
+	</NPCSET>
+	<NPCSET id="10152" name="G52" basenpc="11">
+		<ADDNPC npc_id="12" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="13" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="14" min_rate="30" max_rate="30" />
+	</NPCSET>
+	<NPCSET id="10153" name="G53" basenpc="11">
+		<ADDNPC npc_id="12" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="13" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="14" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="15" min_rate="5" max_rate="5" />
+	</NPCSET>
+	<NPCSET id="10154" name="G54" basenpc="11">
+		<ADDNPC npc_id="12" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="13" min_rate="10" max_rate="10" />
+		<ADDNPC npc_id="14" min_rate="40" max_rate="40" />
+		<ADDNPC npc_id="15" min_rate="10" max_rate="10" />
+	</NPCSET>
+	<NPCSET id="10155" name="G55" basenpc="11">
+		<ADDNPC npc_id="12" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="13" min_rate="10" max_rate="10" />
+		<ADDNPC npc_id="14" min_rate="30" max_rate="30" />
+		<ADDNPC npc_id="15" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="41" min_rate="0.01" max_rate="0.01" />
+	</NPCSET>
+
+	<!-- Goblin King -->
+	<NPCSET id="10161" name="G61" basenpc="11">	
+		<ADDNPC npc_id="12" min_rate="30" max_rate="20" />
+		<ADDNPC npc_id="13" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="14" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="15" min_rate="10" max_rate="10" />
+		<ADDNPC npc_id="41" min_rate="0.01" max_rate="0.01" />
+	</NPCSET>
+
+	<!-- Fake Goblin King -->
+	<NPCSET id="10162" name="G62" basenpc="11">
+		<ADDNPC npc_id="12" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="13" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="14" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="15" min_rate="10" max_rate="10" />
+		<ADDNPC npc_id="41" min_rate="0.01" max_rate="0.01" />
+	</NPCSET>
+
+	<!-- Thunder Goblin King -->
+	<NPCSET id="10163" name="G63" basenpc="181">
+		<ADDNPC npc_id="41" min_rate="0.01" max_rate="0.01" />
+	</NPCSET>
+
+	<!-- Dwarf Goblin King -->
+	<NPCSET id="10164" name="G64" basenpc="191">
+		<ADDNPC npc_id="41" min_rate="0.01" max_rate="0.01" />
+	</NPCSET>
+
+	<!-- Quest Prison QL0 -->
+	<NPCSET id="10201" name="K01" basenpc="21">
+	</NPCSET>
+	<NPCSET id="10202" name="K02" basenpc="21">	
+		<ADDNPC npc_id="22" min_rate="20" max_rate="10" />
+	</NPCSET>
+	<NPCSET id="10203" name="K03" basenpc="21">	
+		<ADDNPC npc_id="22" min_rate="20" max_rate="20" />
+	</NPCSET>
+	<NPCSET id="10204" name="K04" basenpc="21">
+		<ADDNPC npc_id="22" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="23" min_rate="5" max_rate="5" />
+		<ADDNPC npc_id="41" min_rate="0.01" max_rate="0.01" />
+	</NPCSET>
+
+	<!-- Quest Prison QL1 -->
+	<NPCSET id="10211" name="K11" basenpc="21">
+	</NPCSET>
+	<NPCSET id="10212" name="K12" basenpc="21">
+		<ADDNPC npc_id="22" min_rate="20" max_rate="10" />
+	</NPCSET>
+	<NPCSET id="10213" name="K13" basenpc="21">
+		<ADDNPC npc_id="22" min_rate="40" max_rate="20" />
+	</NPCSET>
+	<NPCSET id="10214" name="K14" basenpc="21">
+		<ADDNPC npc_id="22" min_rate="30" max_rate="20" />
+		<ADDNPC npc_id="23" min_rate="20" max_rate="5" />
+	</NPCSET>
+	<NPCSET id="10215" name="K15" basenpc="21">
+		<ADDNPC npc_id="22" min_rate="40" max_rate="30" />
+		<ADDNPC npc_id="23" min_rate="20" max_rate="10" />
+		<ADDNPC npc_id="41" min_rate="0.01" max_rate="0.01" />
+	</NPCSET>
+
+	<!-- Quest Prison QL2 -->
+	<NPCSET id="10221" name="K21" basenpc="21">	
+	</NPCSET>
+	<NPCSET id="10222" name="K22" basenpc="21">
+		<ADDNPC npc_id="22" min_rate="20" max_rate="20" />
+	</NPCSET>
+	<NPCSET id="10223" name="K23" basenpc="21">
+		<ADDNPC npc_id="22" min_rate="40" max_rate="40" />
+	</NPCSET>
+	<NPCSET id="10224" name="K24" basenpc="21">
+		<ADDNPC npc_id="22" min_rate="30" max_rate="30" />
+		<ADDNPC npc_id="23" min_rate="20" max_rate="20" />
+	</NPCSET>
+	<NPCSET id="10225" name="K25" basenpc="21">
+		<ADDNPC npc_id="22" min_rate="40" max_rate="40" />
+		<ADDNPC npc_id="23" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="41" min_rate="0.01" max_rate="0.01" />
+	</NPCSET>
+
+	<!-- Quest Prison QL3 -->
+	<NPCSET id="10231" name="K31" basenpc="21">
+	</NPCSET>
+	<NPCSET id="10232" name="K32" basenpc="21">
+		<ADDNPC npc_id="22" min_rate="50" max_rate="50" />
+	</NPCSET>
+	<NPCSET id="10233" name="K33" basenpc="21">
+		<ADDNPC npc_id="22" min_rate="50" max_rate="50" />
+	</NPCSET>
+	<NPCSET id="10234" name="K34" basenpc="22">
+		<ADDNPC npc_id="23" min_rate="30" max_rate="30" />
+	</NPCSET>
+	<NPCSET id="10235" name="K35" basenpc="21">	
+		<ADDNPC npc_id="22" min_rate="50" max_rate="50" />
+		<ADDNPC npc_id="23" min_rate="30" max_rate="30" />
+		<ADDNPC npc_id="41" min_rate="0.01" max_rate="0.01" />
+	</NPCSET>
+
+	<!-- Quest Prison QL4 -->
+	<NPCSET id="10241" name="K41" basenpc="21">
+		<ADDNPC npc_id="22" min_rate="35" max_rate="35" />
+		<ADDNPC npc_id="23" min_rate="50" max_rate="50" />
+	</NPCSET>
+	<NPCSET id="10242" name="K42" basenpc="21">	
+		<ADDNPC npc_id="22" min_rate="40" max_rate="40" />
+		<ADDNPC npc_id="23" min_rate="50" max_rate="50" />
+	</NPCSET>
+	<NPCSET id="10243" name="K43" basenpc="21">	
+		<ADDNPC npc_id="22" min_rate="30" max_rate="30" />
+		<ADDNPC npc_id="23" min_rate="50" max_rate="50" />
+		<ADDNPC npc_id="24" min_rate="15" max_rate="15" />
+	</NPCSET>
+	<NPCSET id="10244" name="K44" basenpc="23">
+		<ADDNPC npc_id="22" min_rate="45" max_rate="45" />
+		<ADDNPC npc_id="24" min_rate="20" max_rate="20" />
+	</NPCSET>
+	<NPCSET id="10245" name="K45" basenpc="22">
+		<ADDNPC npc_id="41" min_rate="0.01" max_rate="0.01" />
+	</NPCSET>
+
+	<!-- Quest Prison QL5 -->
+	<NPCSET id="10251" name="K51" basenpc="23">
+		<ADDNPC npc_id="22" min_rate="40" max_rate="40" />
+		<ADDNPC npc_id="23" min_rate="30" max_rate="30" />
+		<ADDNPC npc_id="24" min_rate="10" max_rate="10" />
+	</NPCSET>
+	<NPCSET id="10252" name="K52" basenpc="23">
+		<ADDNPC npc_id="22" min_rate="40" max_rate="40" />
+		<ADDNPC npc_id="24" min_rate="20" max_rate="20" />
+	</NPCSET>
+	<NPCSET id="10253" name="K53" basenpc="24">
+		<ADDNPC npc_id="22" min_rate="40" max_rate="40" />
+	</NPCSET>
+	<NPCSET id="10254" name="K54" basenpc="24">
+		<ADDNPC npc_id="22" min_rate="40" max_rate="40" />
+		<ADDNPC npc_id="41" min_rate="0.01" max_rate="0.01" />
+	</NPCSET>
+
+	<!-- Giant Lizard man -->
+	<NPCSET id="10261" name="K61" basenpc="23">
+		<ADDNPC npc_id="21" min_rate="30" max_rate="30" />
+		<ADDNPC npc_id="22" min_rate="40" max_rate="30" />
+		<ADDNPC npc_id="24" min_rate="10" max_rate="10" />
+	</NPCSET>
+	<NPCSET id="10262" name="K62" basenpc="23">
+		<ADDNPC npc_id="21" min_rate="30" max_rate="30" />
+		<ADDNPC npc_id="22" min_rate="40" max_rate="30" />
+		<ADDNPC npc_id="24" min_rate="20" max_rate="15" />
+	</NPCSET>
+	<NPCSET id="10263" name="K63" basenpc="21">
+		<ADDNPC npc_id="41" min_rate="0.01" max_rate="0.01" />
+	</NPCSET>
+
+	<!-- Broken Golem -->
+	<NPCSET id="10271" name="K71" basenpc="23">
+		<ADDNPC npc_id="21" min_rate="30" max_rate="25" />
+		<ADDNPC npc_id="22" min_rate="40" max_rate="25" />
+		<ADDNPC npc_id="24" min_rate="20" max_rate="10" />
+	</NPCSET>
+	<NPCSET id="10272" name="K72" basenpc="23">
+		<ADDNPC npc_id="21" min_rate="30" max_rate="25" />
+		<ADDNPC npc_id="22" min_rate="40" max_rate="25" />
+		<ADDNPC npc_id="24" min_rate="20" max_rate="15" />
+	</NPCSET>
+	<NPCSET id="10273" name="K73" basenpc="21">
+		<ADDNPC npc_id="22" min_rate="10" max_rate="15" />
+		<ADDNPC npc_id="23" min_rate="10" max_rate="13" />
+		<ADDNPC npc_id="24" min_rate="5" max_rate="7" />
+		<ADDNPC npc_id="41" min_rate="0.01" max_rate="0.01" />
+	</NPCSET>
+
+	<!-- Quest Dungeon QL0 -->
+	<NPCSET id="10301" name="S01" basenpc="31">
+	</NPCSET>
+	<NPCSET id="10302" name="S02" basenpc="31">
+		<ADDNPC npc_id="32" min_rate="30" max_rate="30" />
+	</NPCSET>
+	<NPCSET id="10303" name="S03" basenpc="31">
+		<ADDNPC npc_id="32" min_rate="50" max_rate="50" />
+	</NPCSET>
+
+	<!-- Quest Dungeon QL1 -->
+	<NPCSET id="10311" name="S11" basenpc="31">
+	</NPCSET>
+	<NPCSET id="10312" name="S12" basenpc="31">
+		<ADDNPC npc_id="32" min_rate="30" max_rate="30" />
+	</NPCSET>
+	<NPCSET id="10313" name="S13" basenpc="31">
+		<ADDNPC npc_id="32" min_rate="50" max_rate="50" />
+	</NPCSET>
+	<NPCSET id="10314" name="S14" basenpc="32">
+		<ADDNPC npc_id="33" min_rate="30" max_rate="30" />
+		<ADDNPC npc_id="41" min_rate="0.01" max_rate="0.01" />
+	</NPCSET>
+
+	<!-- Quest Dungeon QL2 -->
+	<NPCSET id="10321" name="S21" basenpc="31">
+		<ADDNPC npc_id="32" min_rate="30" max_rate="30" />
+	</NPCSET>
+	<NPCSET id="10322" name="S22" basenpc="31">
+		<ADDNPC npc_id="32" min_rate="50" max_rate="50" />
+	</NPCSET>
+	<NPCSET id="10323" name="S23" basenpc="32">
+		<ADDNPC npc_id="33" min_rate="30" max_rate="30" />
+	</NPCSET>
+	<NPCSET id="10324" name="S24" basenpc="31">
+		<ADDNPC npc_id="32" min_rate="50" max_rate="50" />
+		<ADDNPC npc_id="33" min_rate="30" max_rate="30" />
+	</NPCSET>
+	<NPCSET id="10325" name="S25" basenpc="31">
+		<ADDNPC npc_id="32" min_rate="40" max_rate="40" />
+		<ADDNPC npc_id="33" min_rate="40" max_rate="40" />
+		<ADDNPC npc_id="34" min_rate="10" max_rate="10" />
+		<ADDNPC npc_id="41" min_rate="0.01" max_rate="0.01" />
+	</NPCSET>
+
+	<!-- Quest Dungeon QL3 -->
+	<NPCSET id="10331" name="S31" basenpc="31">
+		<ADDNPC npc_id="32" min_rate="50" max_rate="50" />
+	</NPCSET>
+	<NPCSET id="10332" name="S32" basenpc="32">
+		<ADDNPC npc_id="33" min_rate="30" max_rate="30" />
+	</NPCSET>
+	<NPCSET id="10333" name="S33" basenpc="31">
+		<ADDNPC npc_id="32" min_rate="50" max_rate="50" />
+		<ADDNPC npc_id="33" min_rate="30" max_rate="30" />
+	</NPCSET>
+	<NPCSET id="10334" name="S34" basenpc="31">
+		<ADDNPC npc_id="32" min_rate="40" max_rate="40" />
+		<ADDNPC npc_id="33" min_rate="40" max_rate="40" />
+		<ADDNPC npc_id="34" min_rate="10" max_rate="10" />
+	</NPCSET>
+	<NPCSET id="10335" name="S35" basenpc="33">
+		<ADDNPC npc_id="32" min_rate="40" max_rate="40" />
+		<ADDNPC npc_id="34" min_rate="10" max_rate="10" />
+		<ADDNPC npc_id="35" min_rate="8" max_rate="8" />
+		<ADDNPC npc_id="41" min_rate="0.01" max_rate="0.01" />
+	</NPCSET>
+
+	<!-- Quest Dungeon QL4 -->
+	<NPCSET id="10341" name="S41" basenpc="32">	
+		<ADDNPC npc_id="33" min_rate="30" max_rate="30" />
+	</NPCSET>
+	<NPCSET id="10342" name="S42" basenpc="31">
+		<ADDNPC npc_id="32" min_rate="50" max_rate="50" />
+		<ADDNPC npc_id="33" min_rate="30" max_rate="30" />
+	</NPCSET>
+	<NPCSET id="10343" name="S43" basenpc="31">
+		<ADDNPC npc_id="32" min_rate="40" max_rate="40" />
+		<ADDNPC npc_id="33" min_rate="40" max_rate="40" />
+		<ADDNPC npc_id="34" min_rate="10" max_rate="10" />
+	</NPCSET>
+	<NPCSET id="10344" name="S44" basenpc="33">	
+		<ADDNPC npc_id="32" min_rate="40" max_rate="40" />
+		<ADDNPC npc_id="34" min_rate="10" max_rate="10" />
+		<ADDNPC npc_id="35" min_rate="8" max_rate="8" />
+	</NPCSET>
+	<NPCSET id="10345" name="S45" basenpc="32">	
+		<ADDNPC npc_id="33" min_rate="40" max_rate="40" />
+		<ADDNPC npc_id="35" min_rate="8" max_rate="8" />
+		<ADDNPC npc_id="41" min_rate="0.01" max_rate="0.01" />
+	</NPCSET>
+
+	<!-- Quest Dungeon QL5 -->
+	<NPCSET id="10351" name="S51" basenpc="31">
+		<ADDNPC npc_id="32" min_rate="50" max_rate="50" />
+		<ADDNPC npc_id="33" min_rate="30" max_rate="30" />
+	</NPCSET>
+	<NPCSET id="10352" name="S52" basenpc="31">
+		<ADDNPC npc_id="32" min_rate="40" max_rate="40" />
+		<ADDNPC npc_id="33" min_rate="40" max_rate="40" />
+		<ADDNPC npc_id="34" min_rate="10" max_rate="10" />
+	</NPCSET>
+	<NPCSET id="10353" name="S53" basenpc="33">	
+		<ADDNPC npc_id="32" min_rate="40" max_rate="40" />
+		<ADDNPC npc_id="34" min_rate="10" max_rate="10" />
+		<ADDNPC npc_id="35" min_rate="8" max_rate="8" />
+	</NPCSET>
+	<NPCSET id="10354" name="S54" basenpc="32">
+		<ADDNPC npc_id="33" min_rate="40" max_rate="40" />
+		<ADDNPC npc_id="35" min_rate="8" max_rate="8" />
+	</NPCSET>
+	<NPCSET id="10355" name="S55" basenpc="32">	
+		<ADDNPC npc_id="33" min_rate="30" max_rate="30" />
+		<ADDNPC npc_id="34" min_rate="15" max_rate="15" />
+		<ADDNPC npc_id="35" min_rate="8" max_rate="8" />
+		<ADDNPC npc_id="36" min_rate="10" max_rate="10" />
+		<ADDNPC npc_id="41" min_rate="0.01" max_rate="0.01" />
+	</NPCSET>
+
+	<!-- Superion The Tainted -->
+	<NPCSET id="10361" name="S61" basenpc="31">	
+		<ADDNPC npc_id="32" min_rate="30" max_rate="30" />
+		<ADDNPC npc_id="33" min_rate="20" max_rate="20" />
+	</NPCSET>
+	<NPCSET id="10362" name="S62" basenpc="32">	
+		<ADDNPC npc_id="33" min_rate="30" max_rate="30" />
+	</NPCSET>
+	<NPCSET id="10363" name="S63" basenpc="31">	
+		<ADDNPC npc_id="32" min_rate="40" max_rate="40" />
+		<ADDNPC npc_id="33" min_rate="40" max_rate="40" />
+	</NPCSET>
+	<NPCSET id="10364" name="S64" basenpc="31">	
+		<ADDNPC npc_id="32" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="33" min_rate="30" max_rate="30" />
+		<ADDNPC npc_id="41" min_rate="0.01" max_rate="0.01" />
+	</NPCSET>
+
+	<!-- Aneramon The Wicked -->
+	<NPCSET id="10371" name="S71" basenpc="31">	
+		<ADDNPC npc_id="32" min_rate="30" max_rate="30" />
+		<ADDNPC npc_id="33" min_rate="20" max_rate="20" />
+	</NPCSET>
+	<NPCSET id="10372" name="S72" basenpc="32">
+		<ADDNPC npc_id="33" min_rate="30" max_rate="30" />
+	</NPCSET>
+	<NPCSET id="10373" name="S73" basenpc="31">
+		<ADDNPC npc_id="32" min_rate="40" max_rate="40" />
+		<ADDNPC npc_id="33" min_rate="40" max_rate="40" />
+	</NPCSET>
+	<NPCSET id="10374" name="S74" basenpc="31">
+		<ADDNPC npc_id="32" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="33" min_rate="30" max_rate="30" />
+		<ADDNPC npc_id="35" min_rate="30" max_rate="30" />
+		<ADDNPC npc_id="41" min_rate="0.01" max_rate="0.01" />
+	</NPCSET>
+
+	<!-- Lich -->
+	<NPCSET id="10381" name="S81" basenpc="36">
+		<ADDNPC npc_id="31" min_rate="10" max_rate="10" />
+		<ADDNPC npc_id="32" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="33" min_rate="40" max_rate="40" />
+	</NPCSET>
+	<NPCSET id="10382" name="S82" basenpc="36">
+		<ADDNPC npc_id="32" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="33" min_rate="40" max_rate="40" />
+		<ADDNPC npc_id="34" min_rate="10" max_rate="10" />	
+	</NPCSET>
+	<NPCSET id="10383" name="S83" basenpc="36">
+		<ADDNPC npc_id="32" min_rate="20" max_rate="20" />
+		<ADDNPC npc_id="33" min_rate="40" max_rate="40" />
+		<ADDNPC npc_id="35" min_rate="10" max_rate="10" />
+	</NPCSET>
+	<NPCSET id="10384" name="S84" basenpc="31">
+		<ADDNPC npc_id="32" min_rate="30" max_rate="30" />
+		<ADDNPC npc_id="33" min_rate="30" max_rate="30" />
+		<ADDNPC npc_id="34" min_rate="8" max_rate="8" />
+		<ADDNPC npc_id="35" min_rate="8" max_rate="8" />
+		<ADDNPC npc_id="36" min_rate="10" max_rate="10" />
+		<ADDNPC npc_id="41" min_rate="0.01" max_rate="0.01" />
+	</NPCSET>
+
+	<!-- Palmpoa Commander -->
+	<NPCSET id="10401" name="P01" basenpc="48">
+		<ADDNPC npc_id="42" min_rate="20" max_rate="20" />
+	</NPCSET>
+	<NPCSET id="10402" name="P02" basenpc="48">
+		<ADDNPC npc_id="42" min_rate="40" max_rate="40" />
+	</NPCSET>
+	<NPCSET id="10403" name="P03" basenpc="48">
+		<ADDNPC npc_id="42" min_rate="50" max_rate="50" />
+	</NPCSET>
+
+	<!-- Palmpow -->
+	<NPCSET id="10411" name="P11" basenpc="48">
+		<ADDNPC npc_id="42" min_rate="40" max_rate="40" />
+	</NPCSET>
+	<NPCSET id="10412" name="P12" basenpc="48">
+		<ADDNPC npc_id="42" min_rate="40" max_rate="40" />
+		<ADDNPC npc_id="43" min_rate="20" max_rate="20" />
+	</NPCSET>
+	<NPCSET id="10413" name="P13" basenpc="48">
+		<ADDNPC npc_id="42" min_rate="30" max_rate="30" />
+		<ADDNPC npc_id="43" min_rate="30" max_rate="30" />
+	</NPCSET>
+	<NPCSET id="10414" name="P14" basenpc="48">
+		<ADDNPC npc_id="42" min_rate="30" max_rate="30" />
+		<ADDNPC npc_id="43" min_rate="30" max_rate="30" />
+	</NPCSET>
+
+	<!-- Cursed Palmpow -->
+	<NPCSET id="10421" name="P21" basenpc="48">
+		<ADDNPC npc_id="42" min_rate="40" max_rate="40" />
+		<ADDNPC npc_id="43" min_rate="20" max_rate="20" />
+	</NPCSET>
+	<NPCSET id="10422" name="P22" basenpc="48">
+		<ADDNPC npc_id="42" min_rate="30" max_rate="30" />
+		<ADDNPC npc_id="43" min_rate="30" max_rate="30" />
+	</NPCSET>
+	<NPCSET id="10423" name="P23" basenpc="48">
+		<ADDNPC npc_id="42" min_rate="30" max_rate="30" />
+		<ADDNPC npc_id="43" min_rate="30" max_rate="30" />
+		<ADDNPC npc_id="44" min_rate="10" max_rate="10" />
+	</NPCSET>
+	<NPCSET id="10424" name="P24" basenpc="48">
+		<ADDNPC npc_id="42" min_rate="30" max_rate="30" />
+		<ADDNPC npc_id="43" min_rate="30" max_rate="30" />
+		<ADDNPC npc_id="44" min_rate="10" max_rate="10" />
+	</NPCSET>
+
+	<!-- Woodlander Pack -->
+	<NPCSET id="121" name="W01" basenpc="123">
+		<ADDNPC npc_id="124" min_rate="15" max_rate="15" />
+	</NPCSET>
+
+	<!-- King Boo -->
+	<NPCSET id="10997" name="B01" basenpc="98">
+		<ADDNPC npc_id="98" min_rate="100" max_rate="100" />
+	</NPCSET>
+	<NPCSET id="10998" name="B02" basenpc="98">
+		<ADDNPC npc_id="98" min_rate="100" max_rate="100" />
+	</NPCSET>
+	<NPCSET id="10999" name="B03" basenpc="98">
+		<ADDNPC npc_id="98" min_rate="100" max_rate="100" />
+	</NPCSET>
+	
+	<!-- Mummy Quest -->
+	<NPCSET id="221" name="W11" basenpc="223">
+		<ADDNPC npc_id="224" min_rate="15" max_rate="15" /> 
+	</NPCSET>
+	
+	<!-- Mario Quest -->
+	<NPCSET id="500" name="P30" basenpc="205">
+		<ADDNPC npc_id="205" min_rate="15" max_rate="15" /> 
+		<ADDNPC npc_id="203" min_rate="15" max_rate="15" />
+		<ADDNPC npc_id="204" min_rate="15" max_rate="15" />
+		<ADDNPC npc_id="204" min_rate="15" max_rate="15" />
+	</NPCSET>
+	<NPCSET id="501" name="P31" basenpc="200">
+		<ADDNPC npc_id="202" min_rate="15" max_rate="15" /> 
+		<ADDNPC npc_id="204" min_rate="15" max_rate="15" />
+		<ADDNPC npc_id="204" min_rate="15" max_rate="15" />	
+		<ADDNPC npc_id="205" min_rate="15" max_rate="15" />	
+	</NPCSET>
+	<NPCSET id="502" name="P32" basenpc="200">
+		<ADDNPC npc_id="205" min_rate="15" max_rate="15" />	 
+		<ADDNPC npc_id="203" min_rate="15" max_rate="15" />	
+		<ADDNPC npc_id="203" min_rate="15" max_rate="15" />	
+		<ADDNPC npc_id="205" min_rate="15" max_rate="15" />	
+	</NPCSET>
+	<NPCSET id="503" name="P33" basenpc="200">
+		<ADDNPC npc_id="205" min_rate="15" max_rate="15" />	 
+		<ADDNPC npc_id="204" min_rate="15" max_rate="15" />	
+		<ADDNPC npc_id="202" min_rate="15" max_rate="15" />	
+		<ADDNPC npc_id="205" min_rate="15" max_rate="15" />	
+	</NPCSET>
+	
+	<!-- MineCraft Quest -->
+	<NPCSET id="506" name="MC2" basenpc="147">
+		<ADDNPC npc_id="147" min_rate="15" max_rate="15" /> 
+		<ADDNPC npc_id="148" min_rate="15" max_rate="15" /> 
+		<ADDNPC npc_id="149" min_rate="15" max_rate="15" /> 
+		<ADDNPC npc_id="150" min_rate="15" max_rate="15" /> 
+	</NPCSET>
+	<NPCSET id="507" name="MC6" basenpc="147">
+		<ADDNPC npc_id="81" min_rate="15" max_rate="15" /> 
+		<ADDNPC npc_id="82" min_rate="15" max_rate="15" />
+		<ADDNPC npc_id="83" min_rate="15" max_rate="15" />	
+		<ADDNPC npc_id="149" min_rate="15" max_rate="15" />	
+	</NPCSET>
+	
+	<!-- Ghost King Quest -->
+	<NPCSET id="508" name="Gh1" basenpc="209">
+		<ADDNPC npc_id="208" min_rate="30" max_rate="30" />
+		<ADDNPC npc_id="210" min_rate="30" max_rate="30" />            
+	</NPCSET>
+	<NPCSET id="509" name="Gh2" basenpc="209">
+		<ADDNPC npc_id="208" min_rate="30" max_rate="30" />
+		<ADDNPC npc_id="210" min_rate="30" max_rate="30" />            
+	</NPCSET>
+	<NPCSET id="510" name="Gh3" basenpc="210">
+		<ADDNPC npc_id="208" min_rate="30" max_rate="30" />            
+	</NPCSET>
+	<NPCSET id="511" name="Gh4" basenpc="210">
+		<ADDNPC npc_id="208" min_rate="30" max_rate="30" />
+		<ADDNPC npc_id="209" min_rate="30" max_rate="30" />            
+	</NPCSET>
+	
+	<!-- Schools Quest -->
+	<NPCSET id="1233" name="SC1" basenpc="70">
+		<ADDNPC npc_id="71" min_rate="15" max_rate="15"/> 
+	</NPCSET>
+	
+	<!-- Zombie Quest -->
+	<NPCSET id="19998" name="Z19" basenpc="126">
+	<ADDNPC npc_id="127" min_rate="15" max_rate="15" />
+	<ADDNPC npc_id="126" min_rate="15" max_rate="15" />
+</NPCSET>
+
+</XML>

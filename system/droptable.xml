@@ -1,0 +1,1432 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<XML id="droptable">
+
+<!-- 병정 고블린 -->
+<DROPSET id="11" name="G11">
+	<ITEMSET QL="0">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+</DROPSET>
+
+<!-- 고블린거너 -->
+<DROPSET id="12" name="G12">
+	<ITEMSET QL="0">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+</DROPSET>
+
+<!-- 고블린 위저드 -->
+<DROPSET id="13" name="G13">
+	<ITEMSET QL="0">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+</DROPSET>
+
+<!-- 대장 고블린 -->
+<DROPSET id="14" name="G14">
+	<ITEMSET QL="0">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+</DROPSET>
+
+<!-- 고블린 족장 -->
+<DROPSET id="15" name="G15">
+	<ITEMSET QL="0">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+</DROPSET>
+
+<!-- Goblin King - SMGx2s -->
+<DROPSET id="16" name="G16">
+	<ITEMSET QL="0">
+		<ITEM id="244"	rate="0.25" 	rent_period="168" />	<!-- 남성용 고블린 모자 -->
+		<ITEM id="245"	rate="0.25" 	rent_period="168" />	<!-- 여성용 고블린 모자 -->
+		<ITEM id="246"	rate="0.50"  	rent_period="168" />	<!-- 고블린 런쳐 -->
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="244"	rate="0.25" 	rent_period="168" />	<!-- 남성용 고블린 모자 -->
+		<ITEM id="245"	rate="0.25" 	rent_period="168" />	<!-- 여성용 고블린 모자 -->
+		<ITEM id="246"	rate="0.50"  	rent_period="168" />	<!-- 고블린 런쳐 -->
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="244"	rate="0.25" 	rent_period="168" />	<!-- 남성용 고블린 모자 -->
+		<ITEM id="245"	rate="0.25" 	rent_period="168" />	<!-- 여성용 고블린 모자 -->
+		<ITEM id="246"	rate="0.50"  	rent_period="168" />	<!-- 고블린 런쳐 -->
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="244"	rate="0.25" 	rent_period="168" />	<!-- 남성용 고블린 모자 -->
+		<ITEM id="245"	rate="0.25" 	rent_period="168" />	<!-- 여성용 고블린 모자 -->
+		<ITEM id="246"	rate="0.50"  	rent_period="168" />	<!-- 고블린 런쳐 -->
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="244"	rate="0.25" 	rent_period="168" />	<!-- 남성용 고블린 모자 -->
+		<ITEM id="245"	rate="0.25" 	rent_period="168" />	<!-- 여성용 고블린 모자 -->
+		<ITEM id="246"	rate="0.50"  	rent_period="168" />	<!-- 고블린 런쳐 -->
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="244"	rate="0.25" 	rent_period="168" />	<!-- 남성용 고블린 모자 -->
+		<ITEM id="245"	rate="0.25" 	rent_period="168" />	<!-- 여성용 고블린 모자 -->
+		<ITEM id="246"	rate="0.50"  	rent_period="168" />	<!-- 고블린 런쳐 -->
+	</ITEMSET>
+</DROPSET>
+
+<!-- Fake Goblin King - MG x1s-->
+<DROPSET id="17" name="G17">
+	<ITEMSET QL="0">
+		<ITEM id="402"	rate="0.25" 	rent_period="168" />	<!-- 남성용 고블린 위자드 팔보호대 -->
+		<ITEM id="403"	rate="0.25" 	rent_period="168" />	<!-- 여성용 고블린 위자드 팔보호대 -->
+		<ITEM id="404"	rate="0.50"  	rent_period="168" />	<!-- 고블린 대장 몽둥이 -->
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="402"	rate="0.25" 	rent_period="168" />	<!-- 남성용 고블린 위자드 팔보호대 -->
+		<ITEM id="403"	rate="0.25" 	rent_period="168" />	<!-- 여성용 고블린 위자드 팔보호대 -->
+		<ITEM id="404"	rate="0.50"  	rent_period="168" />	<!-- 고블린 대장 몽둥이 -->
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="402"	rate="0.25" 	rent_period="168" />	<!-- 남성용 고블린 위자드 팔보호대 -->
+		<ITEM id="403"	rate="0.25" 	rent_period="168" />	<!-- 여성용 고블린 위자드 팔보호대 -->
+		<ITEM id="404"	rate="0.50"  	rent_period="168" />	<!-- 고블린 대장 몽둥이 -->
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="402"	rate="0.25" 	rent_period="168" />	<!-- 남성용 고블린 위자드 팔보호대 -->
+		<ITEM id="403"	rate="0.25" 	rent_period="168" />	<!-- 여성용 고블린 위자드 팔보호대 -->
+		<ITEM id="404"	rate="0.50"  	rent_period="168" />	<!-- 고블린 대장 몽둥이 -->
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="402"	rate="0.25" 	rent_period="168" />	<!-- 남성용 고블린 위자드 팔보호대 -->
+		<ITEM id="403"	rate="0.25" 	rent_period="168" />	<!-- 여성용 고블린 위자드 팔보호대 -->
+		<ITEM id="404"	rate="0.50"  	rent_period="168" />	<!-- 고블린 대장 몽둥이 -->
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="402"	rate="0.25" 	rent_period="168" />	<!-- 남성용 고블린 위자드 팔보호대 -->
+		<ITEM id="403"	rate="0.25" 	rent_period="168" />	<!-- 여성용 고블린 위자드 팔보호대 -->
+		<ITEM id="404"	rate="0.50"  	rent_period="168" />	<!-- 고블린 대장 몽둥이 -->
+	</ITEMSET>
+</DROPSET>
+
+<!-- Thunder Goblin King - Revolvers -->
+<DROPSET id="18" name="G18">
+	<ITEMSET QL="0">
+		<ITEM id="186"	rate="0.25" 	rent_period="168" />	<!-- 향상된 남성용 고블린 모자 : 황금색 -->
+		<ITEM id="187"	rate="0.25" 	rent_period="168" />	<!-- 향상된 여성용 고블린 모자 : 황금색 -->
+		<ITEM id="188"	rate="0.50"  	rent_period="168" />	<!-- 향상된 고블린 런쳐 : 황금색 -->
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="186"	rate="0.25" 	rent_period="168" />	<!-- 향상된 남성용 고블린 모자 : 황금색 -->
+		<ITEM id="187"	rate="0.25" 	rent_period="168" />	<!-- 향상된 여성용 고블린 모자 : 황금색 -->
+		<ITEM id="188"	rate="0.50"  	rent_period="168" />	<!-- 향상된 고블린 런쳐 : 황금색 -->
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="186"	rate="0.25" 	rent_period="168" />	<!-- 향상된 남성용 고블린 모자 : 황금색 -->
+		<ITEM id="187"	rate="0.25" 	rent_period="168" />	<!-- 향상된 여성용 고블린 모자 : 황금색 -->
+		<ITEM id="188"	rate="0.50"  	rent_period="168" />	<!-- 향상된 고블린 런쳐 : 황금색 -->
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="186"	rate="0.25" 	rent_period="168" />	<!-- 향상된 남성용 고블린 모자 : 황금색 -->
+		<ITEM id="187"	rate="0.25" 	rent_period="168" />	<!-- 향상된 여성용 고블린 모자 : 황금색 -->
+		<ITEM id="188"	rate="0.50"  	rent_period="168" />	<!-- 향상된 고블린 런쳐 : 황금색 -->
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="186"	rate="0.25" 	rent_period="168" />	<!-- 향상된 남성용 고블린 모자 : 황금색 -->
+		<ITEM id="187"	rate="0.25" 	rent_period="168" />	<!-- 향상된 여성용 고블린 모자 : 황금색 -->
+		<ITEM id="188"	rate="0.50"  	rent_period="168" />	<!-- 향상된 고블린 런쳐 : 황금색 -->
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="186"	rate="0.25" 	rent_period="168" />	<!-- 향상된 남성용 고블린 모자 : 황금색 -->
+		<ITEM id="187"	rate="0.25" 	rent_period="168" />	<!-- 향상된 여성용 고블린 모자 : 황금색 -->
+		<ITEM id="188"	rate="0.50"  	rent_period="168" />	<!-- 향상된 고블린 런쳐 : 황금색 -->
+	</ITEMSET>
+</DROPSET>
+
+<!-- 썬더 고블린킹 주니어 -->
+<DROPSET id="181" name="G181">
+	<ITEMSET QL="0">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+</DROPSET>
+
+<!-- Goblin King Multiples - Pistols -->
+<DROPSET id="19" name="G19">
+	<ITEMSET QL="0">
+		<ITEM id="167"	rate="0.25" 	rent_period="168" />	<!-- 향상된 남성용 고블린 위자드 팔보호대 : 황금색 -->
+		<ITEM id="168"	rate="0.25" 	rent_period="168" />	<!-- 향상된 여성용 고블린 위자드 팔보호대 : 황금색 -->
+		<ITEM id="169"	rate="0.50"  	rent_period="168" />	<!-- 향상된 고블린 대장 몽둥이 : 황금색 -->
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="167"	rate="0.25" 	rent_period="168" />	<!-- 향상된 남성용 고블린 위자드 팔보호대 : 황금색 -->
+		<ITEM id="168"	rate="0.25" 	rent_period="168" />	<!-- 향상된 여성용 고블린 위자드 팔보호대 : 황금색 -->
+		<ITEM id="169"	rate="0.50"  	rent_period="168" />	<!-- 향상된 고블린 대장 몽둥이 : 황금색 -->
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="167"	rate="0.25" 	rent_period="168" />	<!-- 향상된 남성용 고블린 위자드 팔보호대 : 황금색 -->
+		<ITEM id="168"	rate="0.25" 	rent_period="168" />	<!-- 향상된 여성용 고블린 위자드 팔보호대 : 황금색 -->
+		<ITEM id="169"	rate="0.50"  	rent_period="168" />	<!-- 향상된 고블린 대장 몽둥이 : 황금색 -->
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="167"	rate="0.25" 	rent_period="168" />	<!-- 향상된 남성용 고블린 위자드 팔보호대 : 황금색 -->
+		<ITEM id="168"	rate="0.25" 	rent_period="168" />	<!-- 향상된 여성용 고블린 위자드 팔보호대 : 황금색 -->
+		<ITEM id="169"	rate="0.50"  	rent_period="168" />	<!-- 향상된 고블린 대장 몽둥이 : 황금색 -->
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="167"	rate="0.25" 	rent_period="168" />	<!-- 향상된 남성용 고블린 위자드 팔보호대 : 황금색 -->
+		<ITEM id="168"	rate="0.25" 	rent_period="168" />	<!-- 향상된 여성용 고블린 위자드 팔보호대 : 황금색 -->
+		<ITEM id="169"	rate="0.50"  	rent_period="168" />	<!-- 향상된 고블린 대장 몽둥이 : 황금색 -->
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="167"	rate="0.25" 	rent_period="168" />	<!-- 향상된 남성용 고블린 위자드 팔보호대 : 황금색 -->
+		<ITEM id="168"	rate="0.25" 	rent_period="168" />	<!-- 향상된 여성용 고블린 위자드 팔보호대 : 황금색 -->
+		<ITEM id="169"	rate="0.50"  	rent_period="168" />	<!-- 향상된 고블린 대장 몽둥이 : 황금색 -->
+	</ITEMSET>
+</DROPSET>
+
+<!-- 난쟁이 고블린킹 주니어 -->
+<DROPSET id="191" name="G191">
+	<ITEMSET QL="0">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+</DROPSET>
+
+
+<!--
+////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+ 리쟈드
+        
+////////////////////////////////////////////////////////////////////////////////////////////////////////
+-->
+<!-- 리쟈드 -->
+<DROPSET id="21" name="K21">
+	<ITEMSET QL="0">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+</DROPSET>
+
+<!-- 리쟈드 샤만 -->
+<DROPSET id="22" name="K22">
+	<ITEMSET QL="0">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+</DROPSET>
+
+<!-- 대장 리쟈드 -->
+<DROPSET id="23" name="K23">
+	<ITEMSET QL="0">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+</DROPSET>
+
+<!-- 리쟈드 왕 -->
+<DROPSET id="24" name="K24">
+	<ITEMSET QL="0">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+</DROPSET>
+
+<!-- Kobold King - x2 SGs -->
+<DROPSET id="25" name="K25">
+	<ITEMSET QL="0">
+		<ITEM id="368"	rate="0.25" 	rent_period="168" />	<!-- 남성용 도마뱀가죽 장갑 -->
+		<ITEM id="369"	rate="0.25" 	rent_period="168" />	<!-- 여성용 도마뱀가죽 장갑 -->
+		<ITEM id="370"	rate="0.50" 	rent_period="168" />	<!-- 배틀 엑스 -->
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="368"	rate="0.25" 	rent_period="168" />	<!-- 남성용 도마뱀가죽 장갑 -->
+		<ITEM id="369"	rate="0.25" 	rent_period="168" />	<!-- 여성용 도마뱀가죽 장갑 -->
+		<ITEM id="370"	rate="0.50" 	rent_period="168" />	<!-- 배틀 엑스 -->
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="368"	rate="0.25" 	rent_period="168" />	<!-- 남성용 도마뱀가죽 장갑 -->
+		<ITEM id="369"	rate="0.25" 	rent_period="168" />	<!-- 여성용 도마뱀가죽 장갑 -->
+		<ITEM id="370"	rate="0.50" 	rent_period="168" />	<!-- 배틀 엑스 -->
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="368"	rate="0.25" 	rent_period="168" />	<!-- 남성용 도마뱀가죽 장갑 -->
+		<ITEM id="369"	rate="0.25" 	rent_period="168" />	<!-- 여성용 도마뱀가죽 장갑 -->
+		<ITEM id="370"	rate="0.50" 	rent_period="168" />	<!-- 배틀 엑스 -->
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="368"	rate="0.25" 	rent_period="168" />	<!-- 남성용 도마뱀가죽 장갑 -->
+		<ITEM id="369"	rate="0.25" 	rent_period="168" />	<!-- 여성용 도마뱀가죽 장갑 -->
+		<ITEM id="370"	rate="0.50" 	rent_period="168" />	<!-- 배틀 엑스 -->
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="368"	rate="0.25" 	rent_period="168" />	<!-- 남성용 도마뱀가죽 장갑 -->
+		<ITEM id="369"	rate="0.25" 	rent_period="168" />	<!-- 여성용 도마뱀가죽 장갑 -->
+		<ITEM id="370"	rate="0.50" 	rent_period="168" />	<!-- 배틀 엑스 -->
+	</ITEMSET>
+</DROPSET>
+
+<!-- Iron Golem - High-End MGs x2s. Considered hardest boss in game at time of writing.. -->
+<DROPSET id="26" name="K26">
+	<ITEMSET QL="0">
+		<ITEM id="417"	rate="0.25" 	rent_period="168" />	<!-- 남성용 안드로이드 가면 -->
+		<ITEM id="418"	rate="0.25" 	rent_period="168" />	<!-- 여성용 안드로이드 가면 -->
+		<ITEM id="419"	rate="0.50" 	rent_period="168" />	<!-- 새터드 아이언 -->
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="417"	rate="0.25" 	rent_period="168" />	<!-- 남성용 안드로이드 가면 -->
+		<ITEM id="418"	rate="0.25" 	rent_period="168" />	<!-- 여성용 안드로이드 가면 -->
+		<ITEM id="419"	rate="0.50" 	rent_period="168" />	<!-- 새터드 아이언 -->
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="417"	rate="0.25" 	rent_period="168" />	<!-- 남성용 안드로이드 가면 -->
+		<ITEM id="418"	rate="0.25" 	rent_period="168" />	<!-- 여성용 안드로이드 가면 -->
+		<ITEM id="419"	rate="0.50" 	rent_period="168" />	<!-- 새터드 아이언 -->
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="417"	rate="0.25" 	rent_period="168" />	<!-- 남성용 안드로이드 가면 -->
+		<ITEM id="418"	rate="0.25" 	rent_period="168" />	<!-- 여성용 안드로이드 가면 -->
+		<ITEM id="419"	rate="0.50" 	rent_period="168" />	<!-- 새터드 아이언 -->
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="417"	rate="0.25" 	rent_period="168" />	<!-- 남성용 안드로이드 가면 -->
+		<ITEM id="418"	rate="0.25" 	rent_period="168" />	<!-- 여성용 안드로이드 가면 -->
+		<ITEM id="419"	rate="0.50" 	rent_period="168" />	<!-- 새터드 아이언 -->
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="417"	rate="0.25" 	rent_period="168" />	<!-- 남성용 안드로이드 가면 -->
+		<ITEM id="418"	rate="0.25" 	rent_period="168" />	<!-- 여성용 안드로이드 가면 -->
+		<ITEM id="419"	rate="0.50" 	rent_period="168" />	<!-- 새터드 아이언 -->
+	</ITEMSET>
+</DROPSET>
+
+
+
+<!--
+////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+ 스켈레톤
+        
+////////////////////////////////////////////////////////////////////////////////////////////////////////
+-->
+<!-- 스켈레톤 -->
+<DROPSET id="31" name="S31">
+	<ITEMSET QL="0">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+</DROPSET>
+
+<!-- 스켈레톤 메이지 -->
+<DROPSET id="32" name="S32">
+	<ITEMSET QL="0">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+</DROPSET>
+
+<!-- 대장 스켈레톤 -->
+<DROPSET id="33" name="S33">
+	<ITEMSET QL="0">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+</DROPSET>
+
+<!-- 거대 스켈레톤 -->
+<DROPSET id="34" name="S34">
+	<ITEMSET QL="0">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+			<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+</DROPSET>
+
+<!-- 저주받은 시신 -->
+<DROPSET id="35" name="S35">
+	<ITEMSET QL="0">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+</DROPSET>
+
+<!-- 리치 폰 -->
+<DROPSET id="36" name="S36">
+	<ITEMSET QL="0">
+		<ITEM id="mag1"		rate="1.0" />
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="mag1"		rate="1.0" />
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="mag1"		rate="1.0" />
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="mag1"		rate="1.0" />
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="mag1"		rate="1.0" />
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="mag1"		rate="1.0" />
+	</ITEMSET>
+</DROPSET>
+
+<!-- Superion The Tainted - Dual RifleZ -->
+<DROPSET id="37" name="S37">
+	<ITEMSET QL="0">
+		<ITEM id="290"	rate="0.25" 	rent_period="168" />	<!-- 남성용 데몬핸드 -->
+		<ITEM id="291"	rate="0.25" 	rent_period="168" />	<!-- 여성용 데몬핸드 -->
+		<ITEM id="295"	rate="0.50"		rent_period="168" />	<!-- 데몬브링거 -->
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="290"	rate="0.25" 	rent_period="168" />	<!-- 남성용 데몬핸드 -->
+		<ITEM id="291"	rate="0.25" 	rent_period="168" />	<!-- 여성용 데몬핸드 -->
+		<ITEM id="295"	rate="0.50"		rent_period="168" />	<!-- 데몬브링거 -->
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="290"	rate="0.25" 	rent_period="168" />	<!-- 남성용 데몬핸드 -->
+		<ITEM id="291"	rate="0.25" 	rent_period="168" />	<!-- 여성용 데몬핸드 -->
+		<ITEM id="295"	rate="0.50"		rent_period="168" />	<!-- 데몬브링거 -->
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="290"	rate="0.25" 	rent_period="168" />	<!-- 남성용 데몬핸드 -->
+		<ITEM id="291"	rate="0.25" 	rent_period="168" />	<!-- 여성용 데몬핸드 -->
+		<ITEM id="295"	rate="0.50"		rent_period="168" />	<!-- 데몬브링거 -->
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="290"	rate="0.25" 	rent_period="168" />	<!-- 남성용 데몬핸드 -->
+		<ITEM id="291"	rate="0.25" 	rent_period="168" />	<!-- 여성용 데몬핸드 -->
+		<ITEM id="295"	rate="0.50"		rent_period="168" />	<!-- 데몬브링거 -->
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="290"	rate="0.25" 	rent_period="168" />	<!-- 남성용 데몬핸드 -->
+		<ITEM id="291"	rate="0.25" 	rent_period="168" />	<!-- 여성용 데몬핸드 -->
+		<ITEM id="295"	rate="0.50"		rent_period="168" />	<!-- 데몬브링거 -->
+	</ITEMSET>
+</DROPSET>
+
+<!-- Anterdemon The Wicked - Hotshots -->
+<DROPSET id="38" name="S38">
+	<ITEMSET QL="0">
+		<ITEM id="358"	rate="0.25" 	rent_period="168" />	<!-- 남성용 레더 랩 슈즈 -->
+		<ITEM id="359"	rate="0.25" 	rent_period="168" />	<!-- 여성용 레더 랩 슈즈 -->
+		<ITEM id="360"	rate="0.50" 	rent_period="168" />	<!-- 오드 건 -->
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="358"	rate="0.25" 	rent_period="168" />	<!-- 남성용 레더 랩 슈즈 -->
+		<ITEM id="359"	rate="0.25" 	rent_period="168" />	<!-- 여성용 레더 랩 슈즈 -->
+		<ITEM id="360"	rate="0.50" 	rent_period="168" />	<!-- 오드 건 -->
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="358"	rate="0.25" 	rent_period="168" />	<!-- 남성용 레더 랩 슈즈 -->
+		<ITEM id="359"	rate="0.25" 	rent_period="168" />	<!-- 여성용 레더 랩 슈즈 -->
+		<ITEM id="360"	rate="0.50" 	rent_period="168" />	<!-- 오드 건 -->
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="358"	rate="0.25" 	rent_period="168" />	<!-- 남성용 레더 랩 슈즈 -->
+		<ITEM id="359"	rate="0.25" 	rent_period="168" />	<!-- 여성용 레더 랩 슈즈 -->
+		<ITEM id="360"	rate="0.50" 	rent_period="168" />	<!-- 오드 건 -->
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="358"	rate="0.25" 	rent_period="168" />	<!-- 남성용 레더 랩 슈즈 -->
+		<ITEM id="359"	rate="0.25" 	rent_period="168" />	<!-- 여성용 레더 랩 슈즈 -->
+		<ITEM id="360"	rate="0.50" 	rent_period="168" />	<!-- 오드 건 -->
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="358"	rate="0.25" 	rent_period="168" />	<!-- 남성용 레더 랩 슈즈 -->
+		<ITEM id="359"	rate="0.25" 	rent_period="168" />	<!-- 여성용 레더 랩 슈즈 -->
+		<ITEM id="360"	rate="0.50" 	rent_period="168" />	<!-- 오드 건 -->
+	</ITEMSET>
+</DROPSET>
+
+<!-- Lich - Ownages-->
+<DROPSET id="39" name="S39">
+	<ITEMSET QL="0">
+		<ITEM id="412"	rate="0.25" 	rent_period="168" />	<!-- 남성용 어둠의군주 바지 -->
+		<ITEM id="413"	rate="0.25" 	rent_period="168" />	<!-- 여성용 어둠의군주 바지 -->
+		<ITEM id="414"	rate="0.50" 	rent_period="168" />	<!-- 재앙의 날개 -->
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="412"	rate="0.25" 	rent_period="168" />	<!-- 남성용 어둠의군주 바지 -->
+		<ITEM id="413"	rate="0.25" 	rent_period="168" />	<!-- 여성용 어둠의군주 바지 -->
+		<ITEM id="414"	rate="0.50" 	rent_period="168" />	<!-- 재앙의 날개 -->
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="412"	rate="0.25" 	rent_period="168" />	<!-- 남성용 어둠의군주 바지 -->
+		<ITEM id="413"	rate="0.25" 	rent_period="168" />	<!-- 여성용 어둠의군주 바지 -->
+		<ITEM id="414"	rate="0.50" 	rent_period="168" />	<!-- 재앙의 날개 -->
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="412"	rate="0.25" 	rent_period="168" />	<!-- 남성용 어둠의군주 바지 -->
+		<ITEM id="413"	rate="0.25" 	rent_period="168" />	<!-- 여성용 어둠의군주 바지 -->
+		<ITEM id="414"	rate="0.50" 	rent_period="168" />	<!-- 재앙의 날개 -->
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="412"	rate="0.25" 	rent_period="168" />	<!-- 남성용 어둠의군주 바지 -->
+		<ITEM id="413"	rate="0.25" 	rent_period="168" />	<!-- 여성용 어둠의군주 바지 -->
+		<ITEM id="414"	rate="0.50" 	rent_period="168" />	<!-- 재앙의 날개 -->
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="412"	rate="0.25" 	rent_period="168" />	<!-- 남성용 어둠의군주 바지 -->
+		<ITEM id="413"	rate="0.25" 	rent_period="168" />	<!-- 여성용 어둠의군주 바지 -->
+		<ITEM id="414"	rate="0.50" 	rent_period="168" />	<!-- 재앙의 날개 -->
+	</ITEMSET>
+</DROPSET>
+
+<!--
+////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+ 팜포아
+        
+////////////////////////////////////////////////////////////////////////////////////////////////////////
+-->
+<!-- 팜포우 베이비 -->
+<DROPSET id="41" name="P41">
+	<ITEMSET QL="0">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+</DROPSET>
+
+<!-- 팜포우 베이비 : 실전용 -->
+<DROPSET id="48" name="P48">
+	<ITEMSET QL="0">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+</DROPSET>
+
+<!-- 팜포아 -->
+<DROPSET id="42" name="P42">
+	<ITEMSET QL="0">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+</DROPSET>
+
+<!-- 대장 팜포아 -->
+<DROPSET id="43" name="P43">
+	<ITEMSET QL="0">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+</DROPSET>
+
+<!-- 대장 팜포아 보스 -->
+<DROPSET id="46" name="P46">
+	<ITEMSET QL="0">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+</DROPSET>
+
+<!-- 팜포우 -->
+<DROPSET id="44" name="P44">
+	<ITEMSET QL="0">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"	rate="0.50" />
+	</ITEMSET>
+</DROPSET>
+
+<!-- Mansion Palmpow - Rockets! -->
+<DROPSET id="47" name="P47">
+	<ITEMSET QL="0">
+		<ITEM id="388"	rate="0.50"	rent_period="168" />		<!-- 팜포우 런처 -->
+		<ITEM id="386"	rate="0.25"	rent_period="168" />		<!-- 남성용 팜포아 상의 -->
+		<ITEM id="387"	rate="0.25"	rent_period="168" />		<!-- 여성용 팜포아 상의 -->
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="388"	rate="0.50"	rent_period="168" />		<!-- 팜포우 런처 -->
+		<ITEM id="386"	rate="0.25"	rent_period="168" />		<!-- 남성용 팜포아 상의 -->
+		<ITEM id="387"	rate="0.25"	rent_period="168" />		<!-- 여성용 팜포아 상의 -->
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="388"	rate="0.50"	rent_period="168" />		<!-- 팜포우 런처 -->
+		<ITEM id="386"	rate="0.25"	rent_period="168" />		<!-- 남성용 팜포아 상의 -->
+		<ITEM id="387"	rate="0.25"	rent_period="168" />		<!-- 여성용 팜포아 상의 -->
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="388"	rate="0.50"	rent_period="168" />		<!-- 팜포우 런처 -->
+		<ITEM id="386"	rate="0.25"	rent_period="168" />		<!-- 남성용 팜포아 상의 -->
+		<ITEM id="387"	rate="0.25"	rent_period="168" />		<!-- 여성용 팜포아 상의 -->
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="388"	rate="0.50"	rent_period="168" />		<!-- 팜포우 런처 -->
+		<ITEM id="386"	rate="0.25"	rent_period="168" />		<!-- 남성용 팜포아 상의 -->
+		<ITEM id="387"	rate="0.25"	rent_period="168" />		<!-- 여성용 팜포아 상의 -->
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="388"	rate="0.50"	rent_period="168" />		<!-- 팜포우 런처 -->
+		<ITEM id="386"	rate="0.25"	rent_period="168" />		<!-- 남성용 팜포아 상의 -->
+		<ITEM id="387"	rate="0.25"	rent_period="168" />		<!-- 여성용 팜포아 상의 -->
+	</ITEMSET>
+</DROPSET>
+
+<!-- Prison Palmpow - Grenades-->
+<DROPSET id="45" name="P45">
+	<ITEMSET QL="0">
+		<ITEM id="421"	rate="0.50"	rent_period="168" />		<!-- 팜포우의 얼음칼 -->
+		<ITEM id="422"	rate="0.25"	rent_period="168" />		<!-- 남성용 팜포아 모자 -->
+		<ITEM id="423"	rate="0.25"	rent_period="168" />		<!-- 여성용 팜포아 모자 -->
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="421"	rate="0.50"	rent_period="168" />		<!-- 팜포우의 얼음칼 -->
+		<ITEM id="422"	rate="0.25"	rent_period="168" />		<!-- 남성용 팜포아 모자 -->
+		<ITEM id="423"	rate="0.25"	rent_period="168" />		<!-- 여성용 팜포아 모자 -->
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="421"	rate="0.50"	rent_period="168" />		<!-- 팜포우의 얼음칼 -->
+		<ITEM id="422"	rate="0.25"	rent_period="168" />		<!-- 남성용 팜포아 모자 -->
+		<ITEM id="423"	rate="0.25"	rent_period="168" />		<!-- 여성용 팜포아 모자 -->
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="421"	rate="0.50"	rent_period="168" />		<!-- 팜포우의 얼음칼 -->
+		<ITEM id="422"	rate="0.25"	rent_period="168" />		<!-- 남성용 팜포아 모자 -->
+		<ITEM id="423"	rate="0.25"	rent_period="168" />		<!-- 여성용 팜포아 모자 -->
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="421"	rate="0.50"	rent_period="168" />		<!-- 팜포우의 얼음칼 -->
+		<ITEM id="422"	rate="0.25"	rent_period="168" />		<!-- 남성용 팜포아 모자 -->
+		<ITEM id="423"	rate="0.25"	rent_period="168" />		<!-- 여성용 팜포아 모자 -->
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="421"	rate="0.50"	rent_period="168" />		<!-- 팜포우의 얼음칼 -->
+		<ITEM id="422"	rate="0.25"	rent_period="168" />		<!-- 남성용 팜포아 모자 -->
+		<ITEM id="423"	rate="0.25"	rent_period="168" />		<!-- 여성용 팜포아 모자 -->
+	</ITEMSET>
+</DROPSET>
+
+
+
+<!--
+////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+ 이벤트용 (rete=0.01는 한 퀘스트당 평균 1개 드랍 비율임)
+        
+////////////////////////////////////////////////////////////////////////////////////////////////////////
+-->
+<!-- 병정 고블린 -->
+<DROPSET id="101" name="G11EH">
+	<ITEMSET QL="0">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+</DROPSET>
+
+<!-- 리쟈드 -->
+<DROPSET id="201" name="K21EH">
+	<ITEMSET QL="0">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+</DROPSET>
+
+<!-- 스켈레톤 -->
+<DROPSET id="301" name="S31EH">
+	<ITEMSET QL="0">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+</DROPSET>
+
+<!-- 1000번대부터는 챌린지 퀘스트 -->
+<DROPSET id="1001" name="C1">
+	<ITEMSET QL="0">
+		<ITEM id="hp2"		rate="1.00" />
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="hp2"		rate="1.00" />
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="hp2"		rate="1.00" />
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="hp2"		rate="1.00" />
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="hp2"		rate="1.00" />
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="hp2"		rate="1.00" />
+	</ITEMSET>
+</DROPSET>
+
+<DROPSET id="1002" name="C2">
+	<ITEMSET QL="0">
+		<ITEM id="mag2"		rate="1.00" />
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="mag2"		rate="1.00" />
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="mag2"		rate="1.00" />
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="mag2"		rate="1.00" />
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="mag2"		rate="1.00" />
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="mag2"		rate="1.00" />
+	</ITEMSET>
+</DROPSET>
+
+<!-- SCHOOL -->
+<DROPSET id="70" name="SC1">
+	<ITEMSET QL="0">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+</DROPSET>
+<DROPSET id="71" name="SC2">
+	<ITEMSET QL="0">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="hp1"		rate="0.25" />
+		<ITEM id="ap1"		rate="0.25" />
+		<ITEM id="mag1"		rate="0.50" />
+	</ITEMSET>
+</DROPSET>
+
+<!-- School Quest - Melees -->
+<DROPSET id="72" name="Z02">
+	<ITEMSET QL="0">
+		<ITEM id="15"		rate="0.30" rent_period="168"/>
+		<ITEM id="35"		rate="0.30" rent_period="168"/>
+		<ITEM id="54"		rate="0.30" rent_period="168"/>
+		<ITEM id="74"	rate="0.10" rent_period="168"/>							<!-- 날고기 -->
+	</ITEMSET>
+	<ITEMSET QL="1">
+		<ITEM id="15"		rate="0.30" rent_period="168"/>
+		<ITEM id="35"		rate="0.30" rent_period="168"/>
+		<ITEM id="54"		rate="0.30" rent_period="168"/>
+		<ITEM id="74"	rate="0.10" rent_period="168"/>							<!-- 날고기 -->
+	</ITEMSET>
+	<ITEMSET QL="2">
+		<ITEM id="15"		rate="0.30" rent_period="168"/>
+		<ITEM id="35"		rate="0.30" rent_period="168"/>
+		<ITEM id="54"		rate="0.30" rent_period="168"/>
+		<ITEM id="74"	rate="0.10" rent_period="168"/>							<!-- 날고기 -->
+	</ITEMSET>
+	<ITEMSET QL="3">
+		<ITEM id="15"		rate="0.30" rent_period="168"/>
+		<ITEM id="35"		rate="0.30" rent_period="168"/>
+		<ITEM id="54"		rate="0.30" rent_period="168"/>
+		<ITEM id="74"	rate="0.10" rent_period="168"/>							<!-- 날고기 -->
+	</ITEMSET>
+	<ITEMSET QL="4">
+		<ITEM id="15"		rate="0.30" rent_period="168"/>
+		<ITEM id="35"		rate="0.30" rent_period="168"/>
+		<ITEM id="54"		rate="0.30" rent_period="168"/>
+		<ITEM id="74"	rate="0.10" rent_period="168"/>
+	</ITEMSET>
+	<ITEMSET QL="5">
+		<ITEM id="15"		rate="0.30" rent_period="168"/>
+		<ITEM id="35"		rate="0.30" rent_period="168"/>
+		<ITEM id="54"		rate="0.30" rent_period="168"/>
+		<ITEM id="74"	rate="0.10" rent_period="168"/>							<!-- 날고기 -->	
+	</ITEMSET>
+</DROPSET>
+
+</XML>

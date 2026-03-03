@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<XML>
+	<LOCALE>
+ 		<COUNTRY>KOR</COUNTRY>
+		<LANGUAGE>USA</LANGUAGE>		
+		<MAXPLAYERS>32</MAXPLAYERS>
+		<SELECTABLE_LANGUAGES>
+			<LANGUAGE id="USA" name="English" />
+			<LANGUAGE id="SPA" name="Español" />
+			<LANGUAGE id="POR" name="Português" />
+		</SELECTABLE_LANGUAGES>
+	</LOCALE>
+</XML>

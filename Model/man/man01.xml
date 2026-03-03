@@ -1,0 +1,1552 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<xml>
+	<!--
+		AddBaseModel 은 기본 무기 더미가 붙어있는 파일로 지정한다.
+
+		motion_type 은 무기별 에니메이션 값을 나타낸다.
+
+		1  : katana
+		2  : 1hpistol
+		3  : 2hpistol
+		4  : shotgun
+		5  : rifle
+		6  : grenade
+		7  : dagger
+		8  : item
+		9  : rocketrauncher
+		10 : 1hSMG
+		11 : 2hSMG
+		12 : sword
+		13 : blade
+		14 : 2hdagger
+		
+	-->
+
+	<CharacterModel></CharacterModel>	
+	<AddBaseModel name="manbase1" filename="man-parts00.elu"> </AddBaseModel>
+
+	<AddParts name="parts1" filename="man-parts02.elu" autoload="true"> </AddParts>
+	<AddParts name="parts2" filename="man-parts03.elu" autoload="false"> </AddParts>
+	<AddParts name="parts3" filename="man-parts04.elu" autoload="false"> </AddParts>
+	<AddParts name="parts4" filename="man-parts05.elu" autoload="false"> </AddParts>
+	<AddParts name="parts5" filename="man-parts06.elu" autoload="false"> </AddParts>
+	<AddParts name="parts6" filename="man-parts07.elu" autoload="false"> </AddParts>
+	<AddParts name="parts7" filename="man-parts08.elu" autoload="false"> </AddParts>
+	<AddParts name="parts8" filename="man-parts09.elu" autoload="false"> </AddParts>
+	<AddParts name="parts9" filename="man-parts10.elu" autoload="false"> </AddParts>
+	<AddParts name="parts10" filename="man-parts12.elu" autoload="false"> </AddParts>
+	<AddParts name="parts11" filename="man-parts13.elu" autoload="false"> </AddParts>
+	<AddParts name="parts12" filename="man-parts01.elu" autoload="false"> </AddParts>
+	<AddParts name="parts13" filename="man-parts16.elu" autoload="false"> </AddParts>
+	<AddParts name="parts14" filename="man-parts06_1.elu" autoload="false"> </AddParts>
+	<AddParts name="parts15" filename="man-parts17.elu" autoload="false"> </AddParts>
+	<AddParts name="parts16" filename="man-parts20.elu" autoload="false"> </AddParts>
+	<AddParts name="parts17" filename="man-parts21.elu" autoload="false"> </AddParts>
+	<AddParts name="parts18" filename="man-parts22.elu" autoload="false"> </AddParts>
+	<AddParts name="parts19" filename="man-parts23.elu" autoload="false"> </AddParts>
+	<AddParts name="parts20" filename="man-parts_staff.elu" autoload="false"> </AddParts>
+	<AddParts name="parts21" filename="man-parts_santa.elu" autoload="false"> </AddParts>
+	<AddParts name="parts22" filename="man-parts24.elu" autoload="false"> </AddParts>
+	<AddParts name="parts23" filename="man-parts25.elu" autoload="false"> </AddParts>
+	<AddParts name="parts24" filename="man-parts19.elu" autoload="false"> </AddParts>
+	<AddParts name="parts25" filename="man-parts18.elu" autoload="false"> </AddParts>
+	<AddParts name="parts26" filename="man-parts_bigi.elu" autoload="false"> </AddParts>
+	<AddParts name="parts27" filename="man-parts_ce.elu" autoload="false"> </AddParts>
+	<AddParts name="parts28" filename="man-parts27.elu" autoload="false"> </AddParts>
+	<AddParts name="parts29" filename="man-parts_hanbok.elu" autoload="false"> </AddParts>
+	<AddParts name="parts30" filename="man-parts26.elu" autoload="false"> </AddParts>
+	<AddParts name="parts31" filename="man-parts_worldcup.elu" autoload="false"> </AddParts>
+	<AddParts name="parts32" filename="man-parts14.elu" autoload="false"> </AddParts>
+	<AddParts name="parts33" filename="man-parts_hat.elu" autoload="false"> </AddParts>
+	<AddParts name="parts34" filename="man-parts_zeus.elu" autoload="false"> </AddParts>
+	<AddParts name="parts35" filename="man-parts_pumpkin.elu" autoload="false"> </AddParts>
+	<AddParts name="parts36" filename="man-parts29.elu" autoload="false"> </AddParts>
+	<AddParts name="parts37" filename="man-parts32.elu" autoload="false"> </AddParts>
+	<AddParts name="parts38" filename="man-parts33.elu" autoload="false"> </AddParts>
+	<AddParts name="parts39" filename="man-parts_quest.elu" autoload="false"> </AddParts>
+	<AddParts name="parts40" filename="man-parts35.elu" autoload="false"> </AddParts>
+	<AddParts name="parts41" filename="man-parts_crown.elu" autoload="false"> </AddParts>
+	<AddParts name="parts42" filename="man-parts34.elu" autoload="false"> </AddParts>
+	<AddParts name="parts43" filename="man-parts_cat.elu" autoload="false"> </AddParts>
+	<AddParts name="parts44" filename="man-parts_rabbit.elu" autoload="false"> </AddParts>
+	<AddParts name="parts45" filename="man-parts_swim.elu" autoload="false"> </AddParts>
+	<AddParts name="parts46" filename="man-parts_guard.elu" autoload="false"> </AddParts>
+	<AddParts name="parts47" filename="man-parts_quest_lizard.elu" autoload="false"> </AddParts>
+	<AddParts name="parts48" filename="man-parts_school.elu" autoload="false"> </AddParts>
+	<AddParts name="parts49" filename="man-parts_winter.elu" autoload="false"> </AddParts>
+	<AddParts name="parts50" filename="man-parts_aura.elu" autoload="false"> </AddParts>
+	<AddParts name="parts51" filename="man-parts_clanmaster.elu" autoload="false"> </AddParts>
+	<AddParts name="parts52" filename="man-parts_sum08.elu" autoload="false"> </AddParts>
+	<AddParts name="parts53" filename="man-parts_valkyrie.elu" autoload="false"> </AddParts>
+	<AddParts name="parts54" filename="man-parts_quest_gold.elu" autoload="false"> </AddParts>
+	<AddParts name="parts55" filename="man-parts_gm.elu" autoload="false"> </AddParts>
+	<AddParts name="parts56" filename="man-parts_face.elu" autoload="false"> </AddParts>
+	<AddParts name="parts57" filename="man-parts28.elu" autoload="false"> </AddParts>
+	<AddParts name="parts58" filename="man-parts30.elu" autoload="false"> </AddParts>
+	<AddParts name="parts59" filename="man-parts31.elu" autoload="false"> </AddParts>
+	<AddParts name="parts60" filename="man-parts_event08.elu" autoload="false"> </AddParts>
+	<AddParts name="parts61" filename="man-parts_assassin.elu" autoload="false"> </AddParts>
+	<AddParts name="parts62" filename="man-parts_kungfu.elu" autoload="false"> </AddParts>
+	<AddParts name="parts63" filename="man-parts_heavy.elu" autoload="false"> </AddParts>
+	<AddParts name="parts64" filename="man-parts_wed.elu" autoload="false"> </AddParts>
+	<AddParts name="parts65" filename="man-parts_judge.elu" autoload="false"> </AddParts>
+	<AddParts name="parts66" filename="man-parts_royal.elu" autoload="false"> </AddParts>
+	<AddParts name="parts67" filename="man-parts_navy.elu" autoload="false"> </AddParts>
+	<AddParts name="parts68" filename="man-parts_yohawk.elu" autoload="false"> </AddParts>		
+	<AddParts name="parts69" filename="man-parts_magic.elu" autoload="false"> </AddParts>
+	<AddParts name="parts70" filename="man-parts_devil.elu" autoload="false"> </AddParts>
+	<AddParts name="parts71" filename="man-parts_police.elu" autoload="false"> </AddParts>
+	<AddParts name="parts72" filename="man-parts_fenrir.elu" autoload="false"> </AddParts>
+	<AddParts name="parts73" filename="man-parts_santa_w.elu" autoload="false"> </AddParts>
+	<AddParts name="parts74" filename="man-parts_antler.elu" autoload="false"> </AddParts>
+	<AddParts name="parts75" filename="man-parts_sunduk.elu" autoload="false"> </AddParts>
+	<AddParts name="parts76" filename="man-parts_ach.elu" autoload="false"> </AddParts>
+	<AddParts name="parts77" filename="man-parts_eola.elu" autoload="false"> </AddParts>
+	<AddParts name="parts78" filename="man-parts_axium_high.elu" autoload="false"> </AddParts>	
+	<AddParts name="parts79" filename="man-parts_axium_uniform.elu" autoload="false"> </AddParts>	
+	<AddParts name="parts80" filename="man-parts_worldcup_hat.elu" autoload="false"> </AddParts>	
+	<AddParts name="parts81" filename="man-parts_travia_suit.elu" autoload="false"> </AddParts>	
+	<AddParts name="parts82" filename="man-parts_pirate.elu" autoload="false"> </AddParts>	
+	<AddParts name="parts83" filename="man-parts_western.elu" autoload="false"> </AddParts>	
+	<AddParts name="parts84" filename="man-parts_halloweensuit.elu" autoload="false"> </AddParts>	
+	<AddParts name="parts85" filename="man-parts_blackdragon.elu" autoload="false"> </AddParts>		
+	<AddParts name="parts86" filename="man-parts_rabbitmask.elu" autoload="false"> </AddParts>	
+	<AddParts name="parts87" filename="man-parts_halem.elu" autoload="false"> </AddParts>		
+	<AddParts name="parts88" filename="man-parts_jhunter.elu" autoload="false"> </AddParts>			
+	<AddParts name="parts89" filename="man-parts_shadow.elu" autoload="false"> </AddParts>			
+	<AddParts name="parts90" filename="man-parts_polarhunter.elu" autoload="false"> </AddParts>	
+	<AddParts name="parts91" filename="man-parts_zombie.elu" autoload="false"> </AddParts>
+	<AddParts name="parts92" filename="man-parts_eskimo.elu" autoload="false"> </AddParts>
+	<AddParts name="parts93" filename="man-parts_battlesuit.elu" autoload="false"> </AddParts>	
+	<AddParts name="parts94" filename="man-parts_shunter.elu" autoload="false"> </AddParts>	
+	<AddParts name="parts95" filename="man-parts_magician_r.elu" autoload="false"> </AddParts>	
+	<AddParts name="parts96" filename="man-parts_dryad.elu" autoload="false"> </AddParts>
+	<AddParts name="parts97" filename="man-parts_detective.elu" autoload="false"> </AddParts>
+	<AddParts name="parts98" filename="man-parts_invisible.elu" autoload="false"> </AddParts>
+	<AddParts name="parts99" filename="man-parts_panda.elu" autoload="false"> </AddParts>
+	<AddParts name="parts100" filename="man-parts_bloodsuit.elu" autoload="false"> </AddParts>
+	<AddParts name="parts101" filename="man-parts_eaglehead.elu" autoload="false"> </AddParts>
+	<AddParts name="parts102" filename="man-parts_gpunk.elu" autoload="false"> </AddParts>
+	<AddParts name="parts103" filename="man-parts_lokva.elu" autoload="false"> </AddParts>
+	<AddParts name="parts104" filename="man-parts_gunerva.elu" autoload="false"> </AddParts>
+	<AddParts name="parts105" filename="man-parts_hitva.elu" autoload="false"> </AddParts>
+	<AddParts name="parts106" filename="man-parts_drva.elu" autoload="false"> </AddParts>
+	<AddParts name="parts107" filename="man-parts_eolava.elu" autoload="false"> </AddParts>	
+	<AddParts name="parts108" filename="man-parts_perub.elu" autoload="false"> </AddParts>
+	<AddParts name="parts109" filename="man-parts_phantommask.elu" autoload="false"> </AddParts>
+	<AddParts name="parts110" filename="man-parts_sknight.elu" autoload="false"> </AddParts>
+	<AddParts name="parts111" filename="man-parts_gveteran.elu" autoload="false"> </AddParts>
+	<AddParts name="parts112" filename="man-parts_vampire.elu" autoload="false"> </AddParts>
+	<AddParts name="parts113" filename="man-parts_miner.elu" autoload="false"> </AddParts>
+	<AddParts name="parts114" filename="man-parts_racoonhead.elu" autoload="false"> </AddParts>
+	<AddParts name="parts115" filename="man-parts_doghead.elu" autoload="false"> </AddParts>
+	<AddParts name="parts116" filename="man-parts_scarecrow.elu" autoload="false"> </AddParts>
+	<AddParts name="parts117" filename="man-parts_eagleheadblack.elu" autoload="false"> </AddParts>
+	<AddParts name="parts118" filename="man-parts_bear.elu" autoload="false"> </AddParts>
+	<AddParts name="parts119" filename="man-parts_robothead.elu" autoload="false"> </AddParts>
+	<AddParts name="parts120" filename="man-parts_rabbitmaskdutch.elu" autoload="false"> </AddParts>
+	<AddParts name="parts121" filename="man-parts_gleader.elu" autoload="false"> </AddParts>
+	<AddParts name="parts122" filename="man-parts_wolfman.elu" autoload="false"> </AddParts>
+	<AddParts name="parts123" filename="man-parts_monsterhand.elu" autoload="false"> </AddParts>
+	<AddParts name="parts124" filename="man-parts_metalhand.elu" autoload="false"> </AddParts>
+	<AddParts name="parts125" filename="man-parts_leopard.elu" autoload="false"> </AddParts>
+	<AddParts name="parts126" filename="man-parts_holyarmor.elu" autoload="false"> </AddParts>
+	<AddParts name="parts127" filename="man-parts_snowhead.elu" autoload="false"> </AddParts>
+	<AddParts name="parts128" filename="man-parts_dragonhead.elu" autoload="false"> </AddParts>
+	<AddParts name="parts129" filename="man-parts_vagrant.elu" autoload="false"> </AddParts>
+	<AddParts name="parts130" filename="man-parts_mummy.elu" autoload="false"> </AddParts>
+	<AddParts name="parts131" filename="man-parts_flowerhead.elu" autoload="false"> </AddParts>
+	<AddParts name="parts132" filename="man-parts_froghead.elu" autoload="false"> </AddParts>
+	<AddParts name="parts133" filename="man-parts_primehunter.elu" autoload="false"> </AddParts>
+	<AddParts name="parts134" filename="man-parts_iceelemental.elu" autoload="false"> </AddParts>
+	<AddParts name="parts135" filename="man-parts_eliteuniform.elu" autoload="false"> </AddParts>
+	<AddParts name="parts136" filename="man-parts_DesertWarrior.elu" autoload="false"> </AddParts>
+	<AddParts name="parts137" filename="man-parts_gears.elu" autoload="false"> </AddParts>
+	<AddParts name="parts138" filename="man-parts_darkhand.elu" autoload="false"> </AddParts>
+	<AddParts name="parts139" filename="man-parts_executioner.elu" autoload="false"> </AddParts>
+	<AddParts name="parts140" filename="man-parts_flamearmor.elu" autoload="false"> </AddParts>
+	<AddParts name="parts141" filename="man-parts_raven.elu" autoload="false"> </AddParts>
+	<AddParts name="parts142" filename="man-partsglovesdon.elu" autoload="false"> </AddParts>
+	<AddParts name="parts143" filename="man-parts_don.elu" autoload="false"> </AddParts>
+	<AddParts name="parts144" filename="man-parts98.elu" autoload="false"> </AddParts>
+	<AddParts name="parts145" filename="man-parts88.elu" autoload="false"> </AddParts>
+	<!-- Galaxia Gunz Items Files 2008 -->
+	<AddParts name="parts146" filename="man-parts_shadow2.elu" autoload="false"> </AddParts>
+	<AddParts name="parts147" filename="man-parts_blue_donator.elu" autoload="false"> </AddParts>
+	<AddParts name="parts148" filename="man-parts_blue_donator2.elu" autoload="false"> </AddParts>
+	<AddParts name="parts149" filename="man-parts_blue_donator3.elu" autoload="false"> </AddParts>
+	<AddParts name="parts150" filename="man-parts_blue_donator4.elu" autoload="false"> </AddParts>
+	<AddParts name="parts151" filename="man-parts_blue_celegg1.elu" autoload="false"> </AddParts>
+	<AddParts name="parts152" filename="man-parts_blue_celegg2.elu" autoload="false"> </AddParts>
+	<AddParts name="parts153" filename="man-parts_blue_celegg3.elu" autoload="false"> </AddParts>
+	<AddParts name="parts154" filename="man-parts_blue_celegg4.elu" autoload="false"> </AddParts>
+	<AddParts name="parts155" filename="man-parts_blue_redgg1.elu" autoload="false"> </AddParts>
+	<AddParts name="parts156" filename="man-parts_blue_redgg2.elu" autoload="false"> </AddParts>
+	<AddParts name="parts157" filename="man-parts_blue_redgg3.elu" autoload="false"> </AddParts>
+	<AddParts name="parts158" filename="man-parts_blue_redgg4.elu" autoload="false"> </AddParts>
+	<AddParts name="parts159" filename="man-parts_g6body.elu" autoload="false"> </AddParts>
+	<AddParts name="parts160" filename="man-parts_g7boots.elu" autoload="false"> </AddParts>
+	<AddParts name="parts161" filename="man-parts_g8hands.elu" autoload="false"> </AddParts>
+	<AddParts name="parts162" filename="man-parts_g9head.elu" autoload="false"> </AddParts>
+	<AddParts name="parts163" filename="man-parts_ggpants.elu" autoload="false"> </AddParts>
+	<AddParts name="parts164" filename="man-parts_g1body.elu" autoload="false"> </AddParts>
+	<AddParts name="parts165" filename="man-parts_g2boots.elu" autoload="false"> </AddParts>
+	<AddParts name="parts166" filename="man-parts_g3hands.elu" autoload="false"> </AddParts>
+	<AddParts name="parts167" filename="man-parts_g4head.elu" autoload="false"> </AddParts>
+	<AddParts name="parts168" filename="man-parts_g5pants.elu" autoload="false"> </AddParts>
+	<AddParts name="parts169" filename="man-parts_evrg2.elu" autoload="false"> </AddParts>
+	<AddParts name="parts170" filename="man-parts_evceevent.elu" autoload="false"> </AddParts>
+	<AddParts name="parts171" filename="man-parts_torngg.elu" autoload="false"> </AddParts>
+	<AddParts name="parts172" filename="man-parts_evceevhh1.elu" autoload="false"> </AddParts>
+	<AddParts name="parts173" filename="man-parts_evceeveh2.elu" autoload="false"> </AddParts>
+	<AddParts name="parts174" filename="man-parts_evceeveh3.elu" autoload="false"> </AddParts>
+	<AddParts name="parts175" filename="man-parts_evceeveh4.elu" autoload="false"> </AddParts>
+	<AddParts name="parts176" filename="man-parts_evceeveh5.elu" autoload="false"> </AddParts>
+	<AddParts name="parts177" filename="man-parts_evceeveh6.elu" autoload="false"> </AddParts>
+	<AddParts name="parts178" filename="man-parts_evceeveh7.elu" autoload="false"> </AddParts>
+	<AddParts name="parts179" filename="man-parts_evceeveh8.elu" autoload="false"> </AddParts>
+	<AddParts name="parts180" filename="man-parts_evceeveh9.elu" autoload="false"> </AddParts>
+	<AddParts name="parts181" filename="man-parts_evceevh10.elu" autoload="false"> </AddParts>
+	<AddParts name="parts182" filename="man-parts_ha20.elu" autoload="false"> </AddParts>
+	<AddParts name="parts183" filename="man-parts_SetRed.elu" autoload="false"> </AddParts>
+	<AddParts name="parts184" filename="man-parts_worldc55.elu" autoload="false"> </AddParts>
+	<AddParts name="parts185" filename="man-parts_worl85up.elu" autoload="false"> </AddParts>
+	<AddParts name="parts186" filename="man-parts_wor99cup.elu" autoload="false"> </AddParts>
+	<AddParts name="parts187" filename="man-parts_worl88up.elu" autoload="false"> </AddParts>
+	<AddParts name="parts188" filename="man-parts_world66up.elu" autoload="false"> </AddParts>
+	<AddParts name="parts189" filename="man-parts_worl20up.elu" autoload="false"> </AddParts>
+	<AddParts name="parts190" filename="man-parts18azul.elu" autoload="false"> </AddParts>
+	<AddParts name="parts191" filename="man-part100.elu" autoload="false"> </AddParts>
+	<AddParts name="parts192" filename="man-part101.elu" autoload="false"> </AddParts>
+	<AddParts name="parts193" filename="man-part103.elu" autoload="false"> </AddParts>
+	<AddParts name="parts194" filename="man-part104.elu" autoload="false"> </AddParts>
+	<AddParts name="parts195" filename="man-part105.elu" autoload="false"> </AddParts>
+	<AddParts name="parts196" filename="man-part106.elu" autoload="false"> </AddParts>
+	<AddParts name="parts197" filename="man-part107.elu" autoload="false"> </AddParts>
+	<AddParts name="parts198" filename="man-part108.elu" autoload="false"> </AddParts>
+	<AddParts name="parts199" filename="man-parts_headprision.elu" autoload="false"> </AddParts>
+	<AddParts name="parts200" filename="man-parts_chestprision.elu" autoload="false"> </AddParts>
+	<AddParts name="parts201" filename="man-parts_glovesprision.elu" autoload="false"> </AddParts>
+	<AddParts name="parts202" filename="man-parts_legsprision.elu" autoload="false"> </AddParts>
+	<AddParts name="parts203" filename="man-parts_bootsprision.elu" autoload="false"> </AddParts>
+	<AddParts name="parts204" filename="man-parts_completomggac.elu" autoload="false"> </AddParts>
+	<AddParts name="parts205" filename="man-parts_completoghgagay.elu" autoload="false"> </AddParts>
+	<AddParts name="parts206" filename="man-parts_completopgagce.elu" autoload="false"> </AddParts>
+	<AddParts name="parts207" filename="man-parts_donadorbogaga.elu" autoload="false"> </AddParts>
+	<AddParts name="parts208" filename="man-parts_donadorgadga.elu" autoload="false"> </AddParts>
+	<AddParts name="parts209" filename="man-parts_donadorgadog.elu" autoload="false"> </AddParts>
+	<AddParts name="parts210" filename="man-parts_donadorghdgagny.elu" autoload="false"> </AddParts>
+	<AddParts name="parts211" filename="man-parts_donadorpagan.elu" autoload="false"> </AddParts>
+	<AddParts name="parts212" filename="man-parts_donadorbgeon.elu" autoload="false"> </AddParts>
+	<AddParts name="parts213" filename="man-parts_donadorchgegny.elu" autoload="false"> </AddParts>
+	<AddParts name="parts214" filename="man-parts_donadorgedog.elu" autoload="false"> </AddParts>
+	<AddParts name="parts215" filename="man-parts_donadorgegen.elu" autoload="false"> </AddParts>
+	<AddParts name="parts216" filename="man-parts_donadorhgdge.elu" autoload="false"> </AddParts>
+	<AddParts name="parts217" filename="man-parts24gv1.elu" autoload="false"> </AddParts>
+	<AddParts name="parts218" filename="man-parts24gv2.elu" autoload="false"> </AddParts>
+	<AddParts name="parts219" filename="man-parts24gv3.elu" autoload="false"> </AddParts>
+	<AddParts name="parts220" filename="man-parts24gv4.elu" autoload="false"> </AddParts>
+	<AddParts name="parts221" filename="man-parts24gv5.elu" autoload="false"> </AddParts>
+	<AddParts name="parts222" filename="man-parts24gv6.elu" autoload="false"> </AddParts>
+	<AddParts name="parts223" filename="man-parts24gv7.elu" autoload="false"> </AddParts>
+	<AddParts name="parts224" filename="man-parts24gv8.elu" autoload="false"> </AddParts>
+	<AddParts name="parts225" filename="man-parts24gv9.elu" autoload="false"> </AddParts>
+	<AddParts name="parts226" filename="man-parts24gv10.elu" autoload="false"> </AddParts>
+	<AddParts name="parts227" filename="man-parts_Htg_set.elu" autoload="false"> </AddParts>
+	<AddParts name="parts228" filename="man-parts_tournament_gold.elu" autoload="false"> </AddParts>
+	<AddParts name="parts229" filename="man-parts_gorracelescial.elu" autoload="false"> </AddParts>
+	<AddParts name="parts230" filename="man-parts_pechocelestial.elu" autoload="false"> </AddParts>
+	<AddParts name="parts231" filename="man-parts_pantalonescelestial.elu" autoload="false"> </AddParts>
+	<AddParts name="parts232" filename="man-parts_celestialfeethand.elu" autoload="false"> </AddParts>
+	<AddParts name="parts233" filename="man-parts_mmunisunduk.elu" autoload="false"> </AddParts>
+	<AddParts name="parts234" filename="man-parts_hack.elu" autoload="false"> </AddParts>
+	<AddParts name="parts235" filename="man-parts_reporter.elu" autoload="false"> </AddParts>
+	<AddParts name="parts236" filename="man-parts_youtube.elu" autoload="false"> </AddParts>
+	<AddParts name="parts237" filename="man-parts_swat.elu" autoload="false"> </AddParts>
+    <AddParts name="parts238" filename="man-parts_bodddon.elu" autoload="false"> </AddParts>
+	<AddParts name="parts239" filename="man-parts_padsqon.elu" autoload="false"> </AddParts>
+	<AddParts name="parts240" filename="man-parts_hzadon.elu" autoload="false"> </AddParts>
+	<AddParts name="parts241" filename="man-parts_hedsdon.elu" autoload="false"> </AddParts>
+	<AddParts name="parts242" filename="man-parts_chdonnyde.elu" autoload="false"> </AddParts>
+	<AddParts name="parts243" filename="man-parts_empants.elu" autoload="false"> </AddParts>
+	<AddParts name="parts244" filename="man-parts_embody.elu" autoload="false"> </AddParts>
+	<AddParts name="parts245" filename="man-parts_emboots.elu" autoload="false"> </AddParts>
+	<AddParts name="parts246" filename="man-parts_emhands.elu" autoload="false"> </AddParts>
+	<AddParts name="parts247" filename="man-parts_emhead.elu" autoload="false"> </AddParts>
+	<AddParts name="parts248" filename="man-eudon.elu" autoload="false"> </AddParts>
+	<AddParts name="parts249" filename="man-eudon_body.elu" autoload="false"> </AddParts>
+	<AddParts name="parts250" filename="man-eudon_head.elu" autoload="false"> </AddParts>
+	<AddParts name="parts251" filename="man-eudon_pants.elu" autoload="false"> </AddParts>
+    <AddParts name="parts252" filename="man-parts_devil_Large.elu" autoload="false"> </AddParts>
+	<AddParts name="parts253" filename="man-parts33_white.elu" autoload="false"> </AddParts>
+	<AddParts name="parts254" filename="man-parts_chdonn3.elu" autoload="false"> </AddParts>
+	<AddParts name="parts255" filename="man-parts_padon3.elu" autoload="false"> </AddParts>
+	<AddParts name="parts256" filename="man-parts_hadon3.elu" autoload="false"> </AddParts>
+	<AddParts name="parts257" filename="man-parts_bodon3.elu" autoload="false"> </AddParts>
+	<AddParts name="parts258" filename="man-parts_hedon3.elu" autoload="false"> </AddParts>
+    <!-- GalaxiaGunz New Items -->
+	<AddParts name="parts259" filename="man-FIRETHORN.elu" autoload="false"> </AddParts>
+	<AddParts name="parts260" filename="man-setlookgg.elu" autoload="false"> </AddParts>
+	<AddParts name="parts261" filename="man-partv2vol5gg.elu" autoload="false"> </AddParts>
+	<AddParts name="parts262" filename="man-parts_GGNew_Torneo.elu" autoload="false"> </AddParts>
+	<AddParts name="parts263" filename="man-parts_mrCelestial.elu" autoload="false"> </AddParts>
+	<AddParts name="parts264" filename="man-parts_dtClesthead.elu" autoload="false"> </AddParts>
+	<AddParts name="parts265" filename="man-parts_dtRedheadGG.elu" autoload="false"> </AddParts>
+	<AddParts name="parts266" filename="man-parts_irRedGG.elu" autoload="false"> </AddParts>
+	<AddParts name="parts267" filename="man-parts_kaycerchest.elu" autoload="false"> </AddParts>
+	<AddParts name="parts268" filename="man-parts_kaycerset.elu" autoload="false"> </AddParts>
+	<AddParts name="parts269" filename="man-dgsuitair.elu" autoload="false"> </AddParts>
+	<AddParts name="parts270" filename="man-pagsuit4.elu" autoload="false"> </AddParts>
+	<AddParts name="parts271" filename="man-parts_bosuiton.elu" autoload="false"> </AddParts>
+	<AddParts name="parts272" filename="man-parts_hasuiton.elu" autoload="false"> </AddParts>
+	<AddParts name="parts273" filename="man-parts_crownGG.elu" autoload="false"> </AddParts>
+	<AddParts name="parts274" filename="man_parts-Corporal.elu" autoload="false"> </AddParts>
+	<AddParts name="parts275" filename="man-parts_angry.elu" autoload="false"> </AddParts>
+	<AddParts name="parts276" filename="man-parts_bomb.elu" autoload="false"> </AddParts>
+	<AddParts name="parts277" filename="man-parts_chuck.elu" autoload="false"> </AddParts>
+	<AddParts name="parts278" filename="man-parts_Crash.elu" autoload="false"> </AddParts>
+	<AddParts name="parts279" filename="man-parts_kingm.elu" autoload="false"> </AddParts>
+	<AddParts name="parts280" filename="man-parts_terence.elu" autoload="false"> </AddParts>
+	<AddParts name="parts281" filename="man-parts_mencolor2.elu" autoload="false"> </AddParts>
+	<AddParts name="parts282" filename="man-parts_ggrabbit.elu" autoload="false"> </AddParts>
+	<AddParts name="parts283" filename="man-parts_gvdar2.elu" autoload="false"> </AddParts>
+	<AddParts name="parts284" filename="man-parts_gvdark.elu" autoload="false"> </AddParts>
+	<AddParts name="parts285" filename="man-parts_Gdarkstar.elu" autoload="false"> </AddParts>
+	<AddParts name="parts286" filename="man-parts_grainb.elu" autoload="false"> </AddParts>
+	<AddParts name="parts287" filename="man-parts_gpeaceg.elu" autoload="false"> </AddParts>
+	<AddParts name="parts288" filename="man-parts_gpeacer.elu" autoload="false"> </AddParts>
+	<AddParts name="parts289" filename="man-parts_ggvipsu.elu" autoload="false"> </AddParts>
+	<AddParts name="parts290" filename="man-parts_Gaiden1.elu" autoload="false"> </AddParts>
+	<AddParts name="parts291" filename="man-parts_Gaiden2.elu" autoload="false"> </AddParts>
+	<AddParts name="parts292" filename="man-parts_Gaiden3.elu" autoload="false"> </AddParts>
+	<AddParts name="parts293" filename="man-parts_Gaiden4.elu" autoload="false"> </AddParts>
+	<AddParts name="parts294" filename="man-event-GEVbody.elu" autoload="false"> </AddParts>
+	<AddParts name="parts295" filename="man-event-GEVboots.elu" autoload="false"> </AddParts>
+	<AddParts name="parts296" filename="man-event-GEVglove.elu" autoload="false"> </AddParts>
+	<AddParts name="parts297" filename="man-event-GEVhead.elu" autoload="false"> </AddParts>
+	<AddParts name="parts298" filename="man-event-GEVpants.elu" autoload="false"> </AddParts>
+	<AddParts name="parts299" filename="man-parts_GXdivingsuit.elu" autoload="false"> </AddParts>
+	<AddParts name="parts300" filename="man-parts_GXDivingsuitWT.elu" autoload="false"> </AddParts>
+	<AddParts name="parts301" filename="man-parts_GXJailSet1.elu" autoload="false"> </AddParts>
+	<AddParts name="parts302" filename="man-parts_GXJailSet2.elu" autoload="false"> </AddParts>
+	<AddParts name="parts303" filename="man-parts_GXJailSet3.elu" autoload="false"> </AddParts>
+	<AddParts name="parts304" filename="man-parts_GXJailSet4.elu" autoload="false"> </AddParts>
+	<AddParts name="parts305" filename="man-parts_GXJailSet5.elu" autoload="false"> </AddParts>
+	<AddParts name="parts306" filename="man-parts_GXMatrix1.elu" autoload="false"> </AddParts>
+	<AddParts name="parts307" filename="man-parts_GXMatrix2.elu" autoload="false"> </AddParts>
+	<AddParts name="parts308" filename="man-parts_GXSunRang.elu" autoload="false"> </AddParts>
+	<AddParts name="parts309" filename="man-parts_GXSunset.elu" autoload="false"> </AddParts>
+	<AddParts name="parts310" filename="man-parts_GBlackSuit1.elu" autoload="false"> </AddParts>
+	<AddParts name="parts311" filename="man-parts_GBlackSuit2.elu" autoload="false"> </AddParts>
+	<AddParts name="parts312" filename="man-parts_GOrangeSuit1.elu" autoload="false"> </AddParts>
+	<AddParts name="parts313" filename="man-parts_GOrangeSuit2.elu" autoload="false"> </AddParts>
+	<AddParts name="parts314" filename="man-parts_GWhiteSuit1.elu" autoload="false"> </AddParts>
+	<AddParts name="parts315" filename="man-parts_GWhiteSuit2.elu" autoload="false"> </AddParts>
+	<AddParts name="parts316" filename="man-parts_GDiStyle1.elu" autoload="false"> </AddParts>
+	<AddParts name="parts317" filename="man-parts_GDiStyle2.elu" autoload="false"> </AddParts>
+	<AddParts name="parts318" filename="man-parts_GDiStyle3.elu" autoload="false"> </AddParts>
+	<AddParts name="parts319" filename="man-parts_GDiStyle4.elu" autoload="false"> </AddParts>
+	<AddParts name="parts320" filename="man-parts_GDiStyle5.elu" autoload="false"> </AddParts>
+	<AddParts name="parts321" filename="man-parts_GMatrixR1.elu" autoload="false"> </AddParts>
+	<AddParts name="parts322" filename="man-parts_GMatrixR2.elu" autoload="false"> </AddParts>
+	<AddParts name="parts323" filename="man-parts_GxSnowFox1.elu" autoload="false"> </AddParts>
+	<AddParts name="parts324" filename="man-parts_GxSnowFox2.elu" autoload="false"> </AddParts>
+	<AddParts name="parts325" filename="man-parts_GxSnowFox3.elu" autoload="false"> </AddParts>
+	<AddParts name="parts326" filename="man-parts_GxSnowFox4.elu" autoload="false"> </AddParts>
+	<AddParts name="parts327" filename="man-parts_GxSnowFox5.elu" autoload="false"> </AddParts>
+	<AddParts name="parts328" filename="man-parts_GXTraviaBS.elu" autoload="false"> </AddParts>
+	<AddParts name="parts329" filename="man-parts_gxanonymous.elu" autoload="false"> </AddParts>
+	<AddParts name="parts330" filename="man-parts_trollfacegx1.elu" autoload="false"> </AddParts>
+	<AddParts name="parts331" filename="man-parts_aDDGzed.elu" autoload="false"> </AddParts>
+	<AddParts name="parts332" filename="man-parts_ADxDeathStroke.elu" autoload="false"> </AddParts>
+	<AddParts name="parts333" filename="man-parts_AxAWjv4.elu" autoload="false"> </AddParts>
+	<AddParts name="parts334" filename="man-parts_XfffAlucian.elu" autoload="false"> </AddParts>
+	<AddParts name="parts335" filename="man-parts_XgaatroxZ.elu" autoload="false"> </AddParts>
+	<AddParts name="parts336" filename="man-parts_ghost_avatar.elu" autoload="false"> </AddParts>
+	<AddParts name="parts337" filename="man-parts_zombieman.elu" autoload="false"> </AddParts>
+	<AddParts name="parts338" filename="man-parts_privatesoldier.elu" autoload="false"> </AddParts>
+	<AddParts name="parts339" filename="man-parts_ninja.elu" autoload="false"> </AddParts>
+	<AddParts name="parts340" filename="man-parts_resercher.elu" autoload="false"> </AddParts>
+	<AddParts name="parts341" filename="man-parts_blackleather.elu" autoload="false"> </AddParts>
+	<AddParts name="parts342" filename="man-parts_divingsuit.elu" autoload="false"> </AddParts>
+	<AddParts name="parts343" filename="man-parts_kaycerw.elu" autoload="false"> </AddParts>	
+	<AddParts name="parts344" filename="man-parts_galaxiazbody.elu" autoload="false"> </AddParts>
+	<AddParts name="parts345" filename="man-parts_galaxiazgloves.elu" autoload="false"> </AddParts>
+	<AddParts name="parts346" filename="man-parts_galaxiazhead.elu" autoload="false"> </AddParts>
+	<AddParts name="parts347" filename="man-parts_galaxiazpants.elu" autoload="false"> </AddParts>
+	<AddParts name="parts348" filename="man-parts_chalecoladder.elu" autoload="false"> </AddParts>
+	<AddParts name="parts349" filename="man-parts_gorroladder.elu" autoload="false"> </AddParts>
+	<AddParts name="parts350" filename="man-parts_guantesladder.elu" autoload="false"> </AddParts>
+	<AddParts name="parts351" filename="man-parts_pantalonladder.elu" autoload="false"> </AddParts>
+	<AddParts name="parts352" filename="man-parts_piesladder.elu" autoload="false"> </AddParts>
+	<AddParts name="parts353" filename="man-parts_mummybk.elu" autoload="false"> </AddParts>
+	<AddParts name="parts354" filename="man-parts_mummy_white.elu" autoload="false"> </AddParts>
+	<!-- Galaxia Gunz New Items 2025 -->
+	<AddParts name="parts355" filename="man-parts_AhPuch.elu" autoload="false"> </AddParts>
+	<AddParts name="parts356" filename="man-parts_Aioros.elu" autoload="false"> </AddParts>
+	<AddParts name="parts357" filename="man-parts_AlexMercer.elu" autoload="false"> </AddParts>
+	<AddParts name="parts358" filename="man-parts_Alucard.elu" autoload="false"> </AddParts>
+	<AddParts name="parts359" filename="man-parts_Anakin.elu" autoload="false"> </AddParts>	
+	<AddParts name="parts360" filename="man-parts_Armin.elu" autoload="false"> </AddParts>
+	<AddParts name="parts361" filename="man-parts_Erwin.elu" autoload="false"> </AddParts>
+	<AddParts name="parts362" filename="man-parts_Marco.elu" autoload="false"> </AddParts>
+	<AddParts name="parts363" filename="man-parts_AssassinsCreed.elu" autoload="false"> </AddParts>
+	<AddParts name="parts364" filename="man-parts_Astronaut.elu" autoload="false"> </AddParts>
+	<AddParts name="parts365" filename="man-parts_AvatarOrigin.elu" autoload="false"> </AddParts>
+	<AddParts name="parts367" filename="man-parts_Sokka.elu" autoload="false"> </AddParts>
+	<AddParts name="parts368" filename="man-parts_Zuko.elu" autoload="false"> </AddParts>
+	<AddParts name="parts369" filename="man-parts_BabyGohanSSJ4.elu" autoload="false"> </AddParts>
+	<AddParts name="parts370" filename="man-parts_BackpackBlack.elu" autoload="false"> </AddParts>
+	<AddParts name="parts371" filename="man-parts_BackpackGray.elu" autoload="false"> </AddParts>
+	<AddParts name="parts372" filename="man-parts_BackpackWhite.elu" autoload="false"> </AddParts>
+	<AddParts name="parts372" filename="man-parts_BackpackDog.elu" autoload="false"> </AddParts>
+	<AddParts name="parts373" filename="man-parts_BackpackFrog.elu" autoload="false"> </AddParts>
+	<AddParts name="parts374" filename="man-parts_Bafanshen.elu" autoload="false"> </AddParts>
+	<AddParts name="parts375" filename="man-parts_Baki.elu" autoload="false"> </AddParts>
+	<AddParts name="parts376" filename="man-parts_BBambooHatV2.elu" autoload="false"> </AddParts>
+	<AddParts name="parts377" filename="man-parts_Banana.elu" autoload="false"> </AddParts>
+	<AddParts name="parts378" filename="man-parts_Barney.elu" autoload="false"> </AddParts>
+	<AddParts name="parts379" filename="man-parts_Beerus.elu" autoload="false"> </AddParts>
+	<AddParts name="parts380" filename="man-parts_Broly.elu" autoload="false"> </AddParts>
+	<AddParts name="parts381" filename="man-parts_BrolySSJ.elu" autoload="false"> </AddParts>
+	<AddParts name="parts382" filename="man-parts_BrolySSJ3.elu" autoload="false"> </AddParts>
+	<AddParts name="parts383" filename="man-parts_BrolySSJ3X.elu" autoload="false"> </AddParts>
+	<AddParts name="parts384" filename="man-parts_Bumblebee.elu" autoload="false"> </AddParts>
+	<AddParts name="parts385" filename="man-parts_Buzz.elu" autoload="false"> </AddParts>
+	<AddParts name="parts386" filename="man-parts_C3-PO.elu" autoload="false"> </AddParts>
+	<AddParts name="parts387" filename="man-parts_CaptainHook.elu" autoload="false"> </AddParts>
+	<AddParts name="parts388" filename="man-parts_CasaPapel.elu" autoload="false"> </AddParts>
+	<AddParts name="parts389" filename="man-parts_Cell.elu" autoload="false"> </AddParts>
+	<AddParts name="parts390" filename="man-parts_CellJR.elu" autoload="false"> </AddParts>
+	<AddParts name="parts391" filename="man-parts_Cena.elu" autoload="false"> </AddParts>
+	<AddParts name="parts392" filename="man-parts_Chamaleon.elu" autoload="false"> </AddParts>
+	<AddParts name="parts393" filename="man-parts_Chewbacca.elu" autoload="false"> </AddParts>
+	<AddParts name="parts394" filename="man-parts_Chiken.elu" autoload="false"> </AddParts>
+	<AddParts name="parts395" filename="man-parts_Cloud.elu" autoload="false"> </AddParts>
+	<AddParts name="parts396" filename="man-parts_Dabura.elu" autoload="false"> </AddParts>
+	<AddParts name="parts397" filename="man-parts_DaffyDuck.elu " autoload="false"> </AddParts>
+	<AddParts name="parts398" filename="man-parts_DarthSion.elu" autoload="false"> </AddParts>
+	<AddParts name="parts399" filename="man-parts_DarthVader.elu" autoload="false"> </AddParts>
+	<AddParts name="parts400" filename="man-parts_Deadshot.elu" autoload="false"> </AddParts>
+	<AddParts name="parts401" filename="man-parts_DeathEater.elu" autoload="false"> </AddParts>
+	<AddParts name="parts402" filename="man-parts_Deer.elu" autoload="false"> </AddParts>
+	<AddParts name="parts403" filename="man-parts_Tanjiro.elu" autoload="false"> </AddParts>
+	<AddParts name="parts404" filename="man-parts_Devil.elu" autoload="false"> </AddParts>
+	<AddParts name="parts405" filename="man-parts_Donnie.elu" autoload="false"> </AddParts>
+	<AddParts name="parts406" filename="man-parts_ElilahWhite.elu" autoload="false"> </AddParts>
+	<AddParts name="parts407" filename="man-parts_Elilah.elu" autoload="false"> </AddParts>
+	<AddParts name="parts408" filename="man-parts_Engineer.elu" autoload="false"> </AddParts>
+	<AddParts name="parts409" filename="man-parts_Falcon.elu" autoload="false"> </AddParts>
+	<AddParts name="parts410" filename="man-parts_FateHero.elu" autoload="false"> </AddParts>
+	<AddParts name="parts411" filename="man-parts_Flash.elu" autoload="false"> </AddParts>
+	<AddParts name="parts412" filename="man-parts_Freeza.elu" autoload="false"> </AddParts>
+	<AddParts name="parts413" filename="man-parts_GhostAssassin.elu" autoload="false"> </AddParts>
+	<AddParts name="parts414" filename="man-parts_GhostPanther.elu" autoload="false"> </AddParts>
+	<AddParts name="parts415" filename="man-parts_GhostRider.elu" autoload="false"> </AddParts>
+	<AddParts name="parts416" filename="man-parts_GiantManUltron.elu" autoload="false"> </AddParts>
+	<AddParts name="parts417" filename="man-parts_Gilgamesh.elu" autoload="false"> </AddParts>
+	<AddParts name="parts418" filename="man-parts_GogetaSSJ.elu" autoload="false"> </AddParts>
+	<AddParts name="parts419" filename="man-parts_GokuBlack.elu" autoload="false"> </AddParts>
+	<AddParts name="parts420" filename="man-parts_GokuGT.elu" autoload="false"> </AddParts>
+	<AddParts name="parts421" filename="man-parts_GokuGTSSJ.elu" autoload="false"> </AddParts>
+	<AddParts name="parts422" filename="man-parts_GokuGTSSJ3.elu" autoload="false"> </AddParts>
+	<AddParts name="parts423" filename="man-parts_GokuSSJ3.elu" autoload="false"> </AddParts>
+	<AddParts name="parts424" filename="man-parts_GokuSSJ3X.elu" autoload="false"> </AddParts>
+	<AddParts name="parts425" filename="man-parts_GoldenDragon.elu" autoload="false"> </AddParts>
+	<AddParts name="parts426" filename="man-parts_Groot.elu" autoload="false"> </AddParts>	
+	<AddParts name="parts427" filename="man-parts_Ballas1GTA.elu" autoload="false"> </AddParts>
+	<AddParts name="parts428" filename="man-parts_Ballas2GTA.elu" autoload="false"> </AddParts>
+	<AddParts name="parts429" filename="man-parts_CJGTA.elu" autoload="false"> </AddParts>
+	<AddParts name="parts430" filename="man-parts_Fam1GTA.elu" autoload="false"> </AddParts>
+	<AddParts name="parts431" filename="man-parts_Fam2GTA.elu" autoload="false"> </AddParts>
+	<AddParts name="parts432" filename="man-parts_Guts.elu" autoload="false"> </AddParts>
+	<AddParts name="parts433" filename="man-parts_Harry.elu" autoload="false"> </AddParts>
+	<AddParts name="parts434" filename="man-parts_HenryJones.elu" autoload="false"> </AddParts>
+	<AddParts name="parts435" filename="man-parts_Hit.elu" autoload="false"> </AddParts>
+	<AddParts name="parts436" filename="man-parts_HouYi.elu" autoload="false"> </AddParts>
+	<AddParts name="parts437" filename="man-parts_Ikki.elu" autoload="false"> </AddParts>
+	<AddParts name="parts438" filename="man-parts_IndianaJones.elu" autoload="false"> </AddParts>
+	<AddParts name="parts439" filename="man-parts_IronMan.elu" autoload="false"> </AddParts>
+	<AddParts name="parts440" filename="man-parts_IronManOrg.elu" autoload="false"> </AddParts>
+	<AddParts name="parts441" filename="man-parts_Itachi.elu" autoload="false"> </AddParts>
+	<AddParts name="parts442" filename="man-parts_JackSparrow.elu" autoload="false"> </AddParts>
+	<AddParts name="parts443" filename="man-parts_JamesPotter.elu" autoload="false"> </AddParts>
+	<AddParts name="parts444" filename="man-parts_Jeice.elu" autoload="false"> </AddParts>
+	<AddParts name="parts445" filename="man-parts_Jiren.elu" autoload="false"> </AddParts>
+	<AddParts name="parts446" filename="man-parts_JokerNew.elu" autoload="false"> </AddParts>	
+	<AddParts name="parts447" filename="man-parts_Hanami.elu" autoload="false"> </AddParts>
+	<AddParts name="parts448" filename="man-parts_JulianMegumi.elu" autoload="false"> </AddParts>
+	<AddParts name="parts449" filename="man-parts_TodoAoi.elu" autoload="false"> </AddParts>
+	<AddParts name="parts450" filename="man-parts_Kabeyama.elu" autoload="false"> </AddParts>
+	<AddParts name="parts451" filename="man-parts_KabeyamaFat.elu" autoload="false"> </AddParts>
+	<AddParts name="parts452" filename="man-parts_KabeyamaSkinny.elu" autoload="false"> </AddParts>
+	<AddParts name="parts453" filename="man-parts_Kakachi.elu" autoload="false"> </AddParts>
+	<AddParts name="parts454" filename="man-parts_KakachiSens.elu" autoload="false"> </AddParts>
+	<AddParts name="parts455" filename="man-parts_Kane.elu" autoload="false"> </AddParts>
+	<AddParts name="parts456" filename="man-parts_Kermit.elu" autoload="false"> </AddParts>
+	<AddParts name="parts457" filename="man-parts_KidFlash.elu" autoload="false"> </AddParts>
+	<AddParts name="parts458" filename="man-parts_KidBoo.elu" autoload="false"> </AddParts>
+	<AddParts name="parts459" filename="man-parts_Kratos.elu" autoload="false"> </AddParts>
+	<AddParts name="parts460" filename="man-parts_Lacost.elu" autoload="false"> </AddParts>
+	<AddParts name="parts461" filename="man-parts_LebronJames.elu" autoload="false"> </AddParts>
+	<AddParts name="parts462" filename="man-parts_Leo.elu" autoload="false"> </AddParts>
+	<AddParts name="parts463" filename="man-parts_Luffy.elu" autoload="false"> </AddParts>
+	<AddParts name="parts464" filename="man-parts_Luigi.elu" autoload="false"> </AddParts>
+	<AddParts name="parts465" filename="man-parts_LulaMolusco.elu" autoload="false"> </AddParts>
+	<AddParts name="parts466" filename="man-parts_Maradona.elu" autoload="false"> </AddParts>
+	<AddParts name="parts467" filename="man-parts_Mario.elu" autoload="false"> </AddParts>
+	<AddParts name="parts468" filename="man-parts_McDonald.elu" autoload="false"> </AddParts>
+	<AddParts name="parts469" filename="man-parts_Medic.elu" autoload="false"> </AddParts>
+	<AddParts name="parts470" filename="man-parts_Megatron.elu" autoload="false"> </AddParts>
+	<AddParts name="parts471" filename="man-parts_Messi.elu" autoload="false"> </AddParts>
+	<AddParts name="parts472" filename="man-parts_MoonKnight.elu" autoload="false"> </AddParts>
+	<AddParts name="parts473" filename="man-parts_Morgan.elu" autoload="false"> </AddParts>
+	<AddParts name="parts474" filename="man-parts_MrKai.elu" autoload="false"> </AddParts>	
+	<AddParts name="parts475" filename="man-parts_muaqu.elu" autoload="false"> </AddParts>
+	<AddParts name="parts476" filename="man-parts_mubkw.elu" autoload="false"> </AddParts>
+	<AddParts name="parts477" filename="man-parts_mudsr.elu" autoload="false"> </AddParts>
+	<AddParts name="parts478" filename="man-parts_mufir.elu" autoload="false"> </AddParts>
+	<AddParts name="parts479" filename="man-parts_mummyblue.elu" autoload="false"> </AddParts>
+	<AddParts name="parts480" filename="man-parts_mummybronze.elu" autoload="false"> </AddParts>
+	<AddParts name="parts481" filename="man-parts_mummydark.elu" autoload="false"> </AddParts>
+	<AddParts name="parts482" filename="man-parts_mummyevil.elu" autoload="false"> </AddParts>
+	<AddParts name="parts483" filename="man-parts_mummygold.elu" autoload="false"> </AddParts>
+	<AddParts name="parts484" filename="man-parts_mummygreen.elu" autoload="false"> </AddParts>
+	<AddParts name="parts485" filename="man-parts_mummyred.elu" autoload="false"> </AddParts>
+	<AddParts name="parts486" filename="man-parts_mummysilver.elu" autoload="false"> </AddParts>
+	<AddParts name="parts487" filename="man-parts_muplt.elu" autoload="false"> </AddParts>
+	<AddParts name="parts488" filename="man-parts_mupnk.elu" autoload="false"> </AddParts>
+	<AddParts name="parts489" filename="man-parts_muprp.elu" autoload="false"> </AddParts>
+	<AddParts name="parts490" filename="man-parts_muwtb.elu" autoload="false"> </AddParts>
+	<AddParts name="parts491" filename="man-parts_Nappa.elu" autoload="false"> </AddParts>
+	<AddParts name="parts492" filename="man-parts_Neymar.elu" autoload="false"> </AddParts>
+	<AddParts name="parts493" filename="man-parts_Neymar.elu" autoload="false"> </AddParts>
+	<AddParts name="parts494" filename="man-parts_Oak.elu" autoload="false"> </AddParts>
+	<AddParts name="parts495" filename="man-parts_Ace.elu" autoload="false"> </AddParts>
+	<AddParts name="parts496" filename="man-parts_Law.elu" autoload="false"> </AddParts>
+	<AddParts name="parts497" filename="man-parts_Sanji.elu" autoload="false"> </AddParts>
+	<AddParts name="parts498" filename="man-parts_OptimusPrime.elu" autoload="false"> </AddParts>
+	<AddParts name="parts499" filename="man-parts_Soldier76.elu" autoload="false"> </AddParts>
+	<AddParts name="parts500" filename="man-parts_McCree.elu" autoload="false"> </AddParts>
+	<AddParts name="parts501" filename="man-parts_Owl.elu" autoload="false"> </AddParts>
+	<AddParts name="parts502" filename="man-parts_Pele.elu" autoload="false"> </AddParts>
+	<AddParts name="parts503" filename="man-parts_Piccolo.elu" autoload="false"> </AddParts>	
+	<AddParts name="parts504" filename="man-parts_Ash.elu" autoload="false"> </AddParts>
+	<AddParts name="parts505" filename="man-parts_Blaziken.elu" autoload="false"> </AddParts>
+	<AddParts name="parts506" filename="man-parts_James.elu" autoload="false"> </AddParts>
+	<AddParts name="parts507" filename="man-parts_Jessie.elu" autoload="false"> </AddParts>
+	<AddParts name="parts508" filename="man-parts_Lucario.elu" autoload="false"> </AddParts>
+	<AddParts name="parts509" filename="man-parts_Lysandre.elu" autoload="false"> </AddParts>
+	<AddParts name="parts510" filename="man-parts_Mewtwo.elu" autoload="false"> </AddParts>
+	<AddParts name="parts511" filename="man-parts_Zoroark.elu" autoload="false"> </AddParts>
+	<AddParts name="parts512" filename="man-parts_Obama.elu" autoload="false"> </AddParts>
+	<AddParts name="parts513" filename="man-parts_Putin.elu" autoload="false"> </AddParts>
+	<AddParts name="parts514" filename="man-parts_Trump.elu" autoload="false"> </AddParts>
+	<AddParts name="parts515" filename="man-parts_Powerman.elu" autoload="false"> </AddParts>	
+	<AddParts name="parts516" filename="man-parts_RangerBlack.elu" autoload="false"> </AddParts>
+	<AddParts name="parts517" filename="man-parts_RangerBlue.elu" autoload="false"> </AddParts>
+	<AddParts name="parts518" filename="man-parts_RangerGreen.elu" autoload="false"> </AddParts>
+	<AddParts name="parts519" filename="man-parts_RangerPink.elu" autoload="false"> </AddParts>
+	<AddParts name="parts520" filename="man-parts_RangerRed.elu" autoload="false"> </AddParts>
+	<AddParts name="parts521" filename="man-parts_RangerWhite.elu" autoload="false"> </AddParts>
+	<AddParts name="parts522" filename="man-parts_PrisonLeader.elu" autoload="false"> </AddParts>
+	<AddParts name="parts523" filename="man-parts_PrisonManMU.elu" autoload="false"> </AddParts>
+	<AddParts name="parts524" filename="man-parts_Pyro.elu" autoload="false"> </AddParts>
+	<AddParts name="parts525" filename="man-parts_Raditz.elu" autoload="false"> </AddParts>
+	<AddParts name="parts526" filename="man-parts_Raiden.elu" autoload="false"> </AddParts>
+	<AddParts name="parts527" filename="man-parts_RandyOrton.elu" autoload="false"> </AddParts>
+	<AddParts name="parts528" filename="man-parts_Morty.elu" autoload="false"> </AddParts>
+	<AddParts name="parts529" filename="man-parts_Pickle.elu" autoload="false"> </AddParts>
+	<AddParts name="parts530" filename="man-parts_Rick.elu" autoload="false"> </AddParts>
+	<AddParts name="parts531" filename="man-parts_RockLee.elu" autoload="false"> </AddParts>
+	<AddParts name="parts532" filename="man-parts_Ronaldo.elu" autoload="false"> </AddParts>
+	<AddParts name="parts533" filename="man-parts_RonWeasley.elu" autoload="false"> </AddParts>
+	<AddParts name="parts534" filename="man-parts_RyomenSukuna.elu" autoload="false"> </AddParts>
+	<AddParts name="parts535" filename="man-parts_Samus.elu" autoload="false"> </AddParts>
+	<AddParts name="parts536" filename="man-parts_Sasori.elu" autoload="false"> </AddParts>
+	<AddParts name="parts537" filename="man-parts_Scorpion.elu" autoload="false"> </AddParts>
+	<AddParts name="parts538" filename="man-parts_Scout.elu" autoload="false"> </AddParts>
+	<AddParts name="parts539" filename="man-parts_Seya.elu" autoload="false"> </AddParts>
+	<AddParts name="parts540" filename="man-parts_Gaara.elu" autoload="false"> </AddParts>
+	<AddParts name="parts541" filename="man-parts_EGokuSSJ4.elu" autoload="false"> </AddParts>
+	<AddParts name="parts542" filename="man-parts_Honoka.elu" autoload="false"> </AddParts>
+	<AddParts name="parts543" filename="man-parts_Kirito.elu" autoload="false"> </AddParts>
+	<AddParts name="parts544" filename="man-parts_Mihawk.elu" autoload="false"> </AddParts>
+	<AddParts name="parts545" filename="man-parts_Shredder.elu" autoload="false"> </AddParts>
+	<AddParts name="parts546" filename="man-parts_Shun.elu" autoload="false"> </AddParts>
+	<AddParts name="parts547" filename="man-parts_Shura.elu" autoload="false"> </AddParts>
+	<AddParts name="parts548" filename="man-parts_SiriusBlack.elu" autoload="false"> </AddParts>
+	<AddParts name="parts549" filename="man-parts_Sniper.elu" autoload="false"> </AddParts>
+	<AddParts name="parts550" filename="man-parts_Sonic.elu" autoload="false"> </AddParts>
+	<AddParts name="parts551" filename="man-parts_SpiderMultiverse.elu" autoload="false"> </AddParts>
+	<AddParts name="parts552" filename="man-parts_SpiderFemale2New.elu" autoload="false"> </AddParts>
+	<AddParts name="parts553" filename="man-parts_Splinter.elu" autoload="false"> </AddParts>
+	<AddParts name="parts554" filename="man-parts_SquidGameCircle.elu" autoload="false"> </AddParts>
+	<AddParts name="parts555" filename="man-parts_SquidGameDoll.elu" autoload="false"> </AddParts>
+	<AddParts name="parts556" filename="man-parts_SquidGameSquare.elu" autoload="false"> </AddParts>
+	<AddParts name="parts557" filename="man-parts_SquidGameTriangle.elu" autoload="false"> </AddParts>
+	<AddParts name="parts558" filename="man-parts_Akuma.elu" autoload="false"> </AddParts>
+	<AddParts name="parts559" filename="man-parts_Cammy.elu" autoload="false"> </AddParts>
+	<AddParts name="parts560" filename="man-parts_ChunLi.elu" autoload="false"> </AddParts>
+	<AddParts name="parts561" filename="man-parts_Guile.elu" autoload="false"> </AddParts>
+	<AddParts name="parts562" filename="man-parts_Ken.elu" autoload="false"> </AddParts>
+	<AddParts name="parts563" filename="man-parts_MBison.elu" autoload="false"> </AddParts>
+	<AddParts name="parts564" filename="man-parts_Ryu.elu" autoload="false"> </AddParts>
+	<AddParts name="parts565" filename="man-parts_Subzero.elu" autoload="false"> </AddParts>
+	<AddParts name="parts566" filename="man-parts_SuperBoo.elu" autoload="false"> </AddParts>
+	<AddParts name="parts567" filename="man-parts_Superman.elu" autoload="false"> </AddParts>
+	<AddParts name="parts568" filename="man-parts_TaoPaiPai.elu" autoload="false"> </AddParts>
+	<AddParts name="parts569" filename="man-parts_Bruce.elu" autoload="false"> </AddParts>
+	<AddParts name="parts570" filename="man-parts_Eddy.elu" autoload="false"> </AddParts>
+	<AddParts name="parts571" filename="man-parts_GunJack.elu" autoload="false"> </AddParts>
+	<AddParts name="parts572" filename="man-parts_Heihachi.elu" autoload="false"> </AddParts>
+	<AddParts name="parts573" filename="man-parts_Jack.elu" autoload="false"> </AddParts>
+	<AddParts name="parts574" filename="man-parts_JinKazama.elu" autoload="false"> </AddParts>
+	<AddParts name="parts575" filename="man-parts_Kazuya.elu" autoload="false"> </AddParts>
+	<AddParts name="parts576" filename="man-parts_King.elu" autoload="false"> </AddParts>
+	<AddParts name="parts577" filename="man-parts_TKLaw.elu" autoload="false"> </AddParts>
+	<AddParts name="parts578" filename="man-parts_Mokujin.elu" autoload="false"> </AddParts>
+	<AddParts name="parts579" filename="man-parts_Nina.elu" autoload="false"> </AddParts>
+	<AddParts name="parts580" filename="man-parts_Paul.elu" autoload="false"> </AddParts>
+	<AddParts name="parts581" filename="man-parts_Roger.elu" autoload="false"> </AddParts>
+	<AddParts name="parts582" filename="man-parts_Steve.elu" autoload="false"> </AddParts>
+	<AddParts name="parts583" filename="man-parts_Yoshimitsu.elu" autoload="false"> </AddParts>
+	<AddParts name="parts584" filename="man-parts_TheRock.elu" autoload="false"> </AddParts>
+	<AddParts name="parts585" filename="man-parts_Tigress.elu" autoload="false"> </AddParts>
+	<AddParts name="parts586" filename="man-parts_TJuuzou.elu" autoload="false"> </AddParts>
+    <AddParts name="parts587" filename="man-parts_TKaneki.elu" autoload="false"> </AddParts>
+    <AddParts name="parts588" filename="man-parts_TKichimura.elu" autoload="false"> </AddParts>
+    <AddParts name="parts589" filename="man-parts_TNaki.elu" autoload="false"> </AddParts>
+    <AddParts name="parts590" filename="man-parts_TTsukiyama.elu" autoload="false"> </AddParts>	
+	<AddParts name="parts591" filename="man-parts_GWoody.elu" autoload="false"> </AddParts>
+    <AddParts name="parts592" filename="man-parts_GYoda.elu" autoload="false"> </AddParts>
+    <AddParts name="parts593" filename="man-parts_GYujiro.elu" autoload="false"> </AddParts>
+    <AddParts name="parts594" filename="man-parts_GYunli.elu" autoload="false"> </AddParts>
+    <AddParts name="parts595" filename="man-parts_Trooper.elu" autoload="false"> </AddParts>
+    <AddParts name="parts596" filename="man-parts_Usopp.elu" autoload="false"> </AddParts>
+    <AddParts name="parts597" filename="man-parts_VegetaOrigin.elu" autoload="false"> </AddParts>
+    <AddParts name="parts598" filename="man-parts_Voldemort.elu" autoload="false"> </AddParts>
+    <AddParts name="parts599" filename="man-parts_Waluigi.elu" autoload="false"> </AddParts>
+    <AddParts name="parts600" filename="man-parts_Wolverine.elu" autoload="false"> </AddParts>
+    <AddParts name="parts601" filename="man-parts_Yulian.elu" autoload="false"> </AddParts>
+
+
+ 
+
+<!--
+
+                            ///////////////////////////////////////////
+                            ///                                     ///
+                            ///  GalaxiaGunz New Items Finalizado.  ///
+                            ///                                     ///
+                            ///////////////////////////////////////////
+
+
+-->
+
+
+
+<!--	<MakeAnimationMap size=15 ></MakeAnimationMap> -->
+	<MakeAnimationMap ></MakeAnimationMap>
+
+	<AddAnimation name="idle"		filename="man_1hpistol_idle.elu.ani" 	 	gm="1"	motion_type="2" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="run"		filename="man_1hpistol_run.elu.ani"			gm="1" 	motion_type="2" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="runB"		filename="man_1hpistol_run_back.elu.ani"	gm="1"	motion_type="2" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="runW"		filename="man_run_wall.elu.ani"				gm="1"	motion_type="2" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runW_downF"	filename="man_run_wall_downf.elu.ani" 	gm="1"	motion_type="2" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runW_downB"	filename="man_run_wall_downb.elu.ani" 	gm="1"	motion_type="2" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runLW"		filename="man_run_Lwall.elu.ani"			gm="1"	motion_type="2" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="runLW_down" filename="man_run_Lwall_down.elu.ani" 		gm="1"	motion_type="2" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runRW"		filename="man_run_Rwall.elu.ani" 			gm="1"	motion_type="2" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="runRW_down" filename="man_run_Rwall_down.elu.ani" 		gm="1"	motion_type="2" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="jumpU"		filename="man_1hpistol_jump_up.elu.ani"	 	gm="1"	motion_type="2" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="jumpD"		filename="man_1hpistol_jump_down.elu.ani"	gm="1"	sound="man_jump" motion_type="2" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="attackS"	filename="man_1hpistol_standshot.elu.ani"	gm="1"	motion_type="2" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="die"	filename="man_die.elu.ani"		gm="1"	motion_type="2" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die2" 	filename="man_die2.elu.ani"		gm="1"	motion_type="2" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die3" 	filename="man_die3.elu.ani"		gm="1"	motion_type="2" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die4" 	filename="man_die4.elu.ani"		gm="1"	motion_type="2" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="load" 		filename="man_1hpistol_load.elu.ani"		gm="1"	motion_type="2" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="reload"		filename="man_1hpistol_reload.elu.ani"		gm="1"	motion_type="2" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="tumbleF"	filename="man_tumbleF.elu.ani" 	gm="1"	motion_type="2" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleB"	filename="man_tumbleB.elu.ani"	 	gm="1"	motion_type="2" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleR"	filename="man_tumbleR.elu.ani"	 	gm="1"	motion_type="2" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleL"	filename="man_tumbleL.elu.ani"	 	gm="1"	motion_type="2" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="jumpwallB"   filename="man_1hpistol_run_wall_down.elu.ani"	gm="1"	motion_type="2" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallF"   filename="man_jump_wallB.elu.ani"			gm="1"	motion_type="2" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallL"   filename="man_jump_wallL.elu.ani"			gm="1"	motion_type="2" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallR"   filename="man_jump_wallR.elu.ani"			gm="1"	motion_type="2" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="blast"		filename="man_blast.elu.ani"	 			gm="1"  motion_type="2" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_fall"	filename="man_blast_fall.elu.ani"	 	gm="1"  motion_type="2" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_drop"	filename="man_blast_drop.elu.ani"	 	gm="1"  motion_type="2" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_stand"  filename="man_blast_stand.elu.ani"	 	gm="1"  motion_type="2" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="blast_dagger"   filename="man_blast_dagger.elu.ani"	 				gm="1"	motion_type="2" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_drop_dagger"	filename="man_blast_drop_dagger.elu.ani"	 			gm="1"	motion_type="2" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="damage"		filename="man_damage.elu.ani"				gm="1"	motion_type="2" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="damage2"	filename="man_damage2.elu.ani"				gm="1"	motion_type="2" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="damage_down"  filename="man_damage_down.elu.ani"		gm="1"	motion_type="2" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="blast_airmove"	filename="man_blast_airmove.elu.ani"	gm="1"  motion_type="2" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="login_intro"   filename="man_login_1hpistol_intro.elu.ani"			motion_type="2" motion_loop_type="onceLowerbody" 	> </AddAnimation>
+	<AddAnimation name="login_idle"	filename="man_login_1hpistol_idle.elu.ani"	 	motion_type="2" motion_loop_type="loop" 	> </AddAnimation>
+	<AddAnimation name="login_walk"	filename="man_login_1hpistol_walk.elu.ani"	 	motion_type="2" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="taunt"  filename="man_1hpistol_taunt.elu.ani"			gm="1"  motion_type="2" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="pit"  filename="man_pit.elu.ani"						gm="1"	motion_type="2" motion_loop_type="loop"> </AddAnimation>
+	<AddAnimation name="bow"	filename="man_1hpistol_bow.elu.ani" 	 	gm="1"	motion_type="2" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="wave"	filename="man_1hpistol_wave.elu.ani" 	 	gm="1"	motion_type="2" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="cry"	filename="man_1hpistol_cry.elu.ani" 	 	gm="1"	motion_type="2" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="laugh"	filename="man_1hpistol_laugh.elu.ani" 	 	gm="1"	motion_type="2" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance1"	filename="man_dance1.elu.ani" 		 	gm="1"	motion_type="2" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance2"	filename="man_dance2.elu.ani" 		 	gm="1"	motion_type="2" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance3"	filename="man_dance3.elu.ani" 		 	gm="1"	motion_type="2" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance4"	filename="man_dance4.elu.ani" 		 	gm="1"	motion_type="2" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance5"	filename="man_dance5.elu.ani" 		 	gm="1"	motion_type="2" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="lightning"	filename="man_damage_lightning.elu.ani" 	gm="1"	motion_type="2" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="stun"	filename="man_stun.elu.ani" 		 	gm="1"	motion_type="2" motion_loop_type="loop" 		> </AddAnimation>
+
+
+	<AddAnimation name="idle"	filename="man_2hpistol_idle.elu.ani" 	 	gm="1"	motion_type="3" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="run"	 filename="man_2hpistol_run.elu.ani"		gm="1" 	motion_type="3" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="runB"	filename="man_2hpistol_run_back.elu.ani"	gm="1" 	motion_type="3" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="runW"	filename="man_run_wall.elu.ani"			gm="1"	motion_type="3" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runW_downF"	filename="man_run_wall_downf.elu.ani" 	gm="1"	motion_type="3" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runW_downB"	filename="man_run_wall_downb.elu.ani" 	gm="1"	motion_type="3" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runLW"   filename="man_run_Lwall.elu.ani"			gm="1"	motion_type="3" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="runLW_down"   filename="man_run_Lwall_down.elu.ani" gm="1"		motion_type="3" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runRW"   filename="man_run_Rwall.elu.ani" 			gm="1"	motion_type="3" motion_loop_type="lonceidle" 		> </AddAnimation>
+	<AddAnimation name="runRW_down"   filename="man_run_Rwall_down.elu.ani" gm="1"		motion_type="3" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="jumpU"	filename="man_2hpistol_jump_up.elu.ani"	gm="1" 		motion_type="3" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="jumpD"	filename="man_2hpistol_jump_down.elu.ani"	gm="1" 		sound="man_jump" motion_type="3" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="attackS" filename="man_2hpistol_standshot.elu.ani"	gm="1"		motion_type="3" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="die"	filename="man_die.elu.ani"		gm="1"	motion_type="3" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die2" 	filename="man_die2.elu.ani"		gm="1"	motion_type="3" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die3" 	filename="man_die3.elu.ani"		gm="1"	motion_type="3" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die4" 	filename="man_die4.elu.ani"		gm="1"	motion_type="3" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="load" 	 filename="man_2hpistol_load.elu.ani"		gm="1"	motion_type="3" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="reload"	 filename="man_2hpistol_reload.elu.ani"		gm="1"	motion_type="3" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="tumbleF" filename="man_tumbleF.elu.ani" 	gm="1"		motion_type="3" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleB" filename="man_tumbleB.elu.ani"	gm="1" 		motion_type="3" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleR" filename="man_tumbleR.elu.ani"	gm="1" 		motion_type="3" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleL" filename="man_tumbleL.elu.ani"	gm="1" 		motion_type="3" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="jumpwallB"   filename="man_2hpistol_run_wall_down.elu.ani"	gm="1"	motion_type="3" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallF"   filename="man_jump_wallB.elu.ani"		gm="1"	motion_type="3" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallL"   filename="man_jump_wallL.elu.ani"		gm="1"	motion_type="3" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallR"   filename="man_jump_wallR.elu.ani"		gm="1"	motion_type="3" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="blast"   filename="man_blast.elu.ani"	 			gm="1"		motion_type="3" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_fall"	filename="man_blast_fall.elu.ani"	gm="1" 			motion_type="3" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_drop"	filename="man_blast_drop.elu.ani"	gm="1" 			motion_type="3" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_stand"  filename="man_blast_stand.elu.ani"	gm="1" 			motion_type="3" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="blast_dagger"   filename="man_blast_dagger.elu.ani"	 				gm="1"	motion_type="3" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_drop_dagger"	filename="man_blast_drop_dagger.elu.ani"	 			gm="1"	motion_type="3" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="damage"  filename="man_damage.elu.ani"			gm="1"	motion_type="3" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="damage2"  filename="man_damage2.elu.ani"		gm="1"		motion_type="3" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="damage_down"  filename="man_damage_down.elu.ani"	gm="1"		motion_type="3" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="blast_airmove"	filename="man_blast_airmove.elu.ani"	 gm="1"			motion_type="3" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="login_intro"   filename="man_login_2hpistol_intro.elu.ani"			motion_type="3" motion_loop_type="onceLowerbody" 	> </AddAnimation>
+	<AddAnimation name="login_idle"	filename="man_login_2hpistol_idle.elu.ani"	 	motion_type="3" motion_loop_type="loop" 	> </AddAnimation>
+	<AddAnimation name="login_walk"  filename="man_login_2hpistol_walk.elu.ani"			motion_type="3" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="taunt"  filename="man_2hpistol_taunt.elu.ani"			gm="1"  motion_type="3" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="pit"  filename="man_pit.elu.ani"						gm="1"	motion_type="3" motion_loop_type="loop"> </AddAnimation>
+	<AddAnimation name="bow"	filename="man_2hpistol_bow.elu.ani" 	 	gm="1"	motion_type="3" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="wave"	filename="man_2hpistol_wave.elu.ani" 	 	gm="1"	motion_type="3" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="cry"	filename="man_2hpistol_cry.elu.ani" 	 	gm="1"	motion_type="3" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="laugh"	filename="man_2hpistol_laugh.elu.ani" 	 	gm="1"	motion_type="3" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance1"	filename="man_dance1.elu.ani" 		 	gm="1"	motion_type="3" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance2"	filename="man_dance2.elu.ani" 		 	gm="1"	motion_type="3" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance3"	filename="man_dance3.elu.ani" 		 	gm="1"	motion_type="3" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance4"	filename="man_dance4.elu.ani" 		 	gm="1"	motion_type="3" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="lightning"	filename="man_damage_lightning.elu.ani" 	gm="1"	motion_type="3" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="stun"	filename="man_stun.elu.ani" 		 	gm="1"	motion_type="3" motion_loop_type="loop" 		> </AddAnimation>
+
+
+	<AddAnimation name="idle"	filename="man_knife_idle.elu.ani" 	 			gm="1"	motion_type="1" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="run"	 filename="man_knife_run.elu.ani"		 		gm="1"	motion_type="1" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="runB"	filename="man_knife_run_back.elu.ani"	 		gm="1"	motion_type="1" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="runW"	filename="man_run_wall_melee.elu.ani"				gm="1"	motion_type="1" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runW_downF"   filename="man_run_wall_down_meleef.elu.ani" gm="1"	motion_type="1" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runW_downB"   filename="man_run_wall_down_meleeb.elu.ani" gm="1"	motion_type="1" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runLW"   filename="man_run_Lwall_melee.elu.ani"				gm="1"	motion_type="1" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="runLW_down"   filename="man_run_Lwall_down_melee.elu.ani" 	gm="1"	motion_type="1" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runRW"   filename="man_run_Rwall_melee.elu.ani" 				gm="1"	motion_type="1" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="runRW_down"   filename="man_run_Rwall_down_melee.elu.ani" 	gm="1"	motion_type="1" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="jumpU"	filename="man_knife_jump_up.elu.ani"	 		gm="1"	motion_type="1" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="jumpD"	filename="man_knife_jump_down.elu.ani"	 	gm="1"	sound="man_jump" motion_type="1" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="bind"	filename="man_knife_bind.elu.ani"	 			gm="1"	motion_type="1" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die"	filename="man_die.elu.ani"		gm="1"	motion_type="1" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die2" 	filename="man_die2.elu.ani"		gm="1"	motion_type="1" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die3" 	filename="man_die3.elu.ani"		gm="1"	motion_type="1" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die4" 	filename="man_die4.elu.ani"		gm="1"	motion_type="1" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="load" 	 filename="man_knife_load.elu.ani"				gm="1"	motion_type="1" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="tumbleF" filename="man_knife_dash.elu.ani"	 			sound="fx_dash" gm="1"	motion_type="1" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleB" filename="man_knife_dash_back.elu.ani"	 	 	sound="fx_dash" gm="1"	motion_type="1" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleR" filename="man_knife_dash_Rside.elu.ani"	 	sound="fx_dash" gm="1"	motion_type="1" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleL" filename="man_knife_dash_Lside.elu.ani"	 	sound="fx_dash" gm="1"	motion_type="1" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="jumpwallB"   filename="man_run_wall_down_melee.elu.ani"	gm="1"	motion_type="1" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallF"   filename="man_jump_wallB.elu.ani"			gm="1"	motion_type="1" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallL"   filename="man_jump_wallL.elu.ani"			gm="1"	motion_type="1" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallR"   filename="man_jump_wallR.elu.ani"			gm="1"	motion_type="1" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="blast"   filename="man_blast.elu.ani"	 				gm="1"	motion_type="1" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_fall"	filename="man_blast_fall.elu.ani"	 	gm="1"	motion_type="1" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_drop"	filename="man_blast_drop.elu.ani"	 	gm="1"	motion_type="1" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_stand"  filename="man_blast_stand.elu.ani"	 	gm="1"		motion_type="1" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="blast_dagger"   filename="man_blast_dagger.elu.ani"	 				gm="1"	motion_type="1" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_drop_dagger"	filename="man_blast_drop_dagger.elu.ani"	 			gm="1"	motion_type="1" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="attack1" filename="man_knife_standshot_1.elu.ani"		gm="1"		motion_type="1" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="attack1_ret" filename="man_knife_standshot_1_return.elu.ani"	gm="1"	motion_type="1" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="attack2" filename="man_knife_standshot_2.elu.ani"				gm="1"	motion_type="1" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="attack2_ret" filename="man_knife_standshot_2_return.elu.ani"	gm="1"	motion_type="1" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="attack3" filename="man_knife_standshot_3.elu.ani"				gm="1"	motion_type="1" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="attack3_ret" filename="man_knife_standshot_3_return.elu.ani"	gm="1"	motion_type="1" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="attack4" filename="man_knife_standshot_4.elu.ani"				gm="1"	motion_type="1" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="attack_Jump" filename="man_knife_attack_jump.elu.ani"			gm="1"	motion_type="1" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="uppercut" filename="man_knife_uppercut.elu.ani"					gm="1"	motion_type="1" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="damage"  filename="man_damage.elu.ani"							gm="1"	motion_type="1" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="damage2"  filename="man_damage2.elu.ani"						gm="1"	motion_type="1" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="damage_down"  filename="man_damage_down.elu.ani"				gm="1"	motion_type="1" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="blast_airmove"	filename="man_blast_airmove_melee.elu.ani"	 		gm="1"  motion_type="1" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="login_intro"   filename="man_login_knife_intro.elu.ani"					motion_type="1" motion_loop_type="onceLowerbody" 	> </AddAnimation>
+	<AddAnimation name="login_idle"	filename="man_login_knife_idle.elu.ani"	 				motion_type="1" motion_loop_type="loop" 	> </AddAnimation>
+	<AddAnimation name="login_walk"  filename="man_login_knife_walk.elu.ani"					motion_type="1" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="guard_start"   filename="man_knife_guard_start2.elu.ani"				gm="1"	motion_type="1" motion_loop_type="onceLowerbody" 	> </AddAnimation>
+	<AddAnimation name="guard_idle"	filename="man_knife_guard_idle.elu.ani"	 			gm="1"	motion_type="1" motion_loop_type="loop" 	> </AddAnimation>
+	<AddAnimation name="guard_block1" filename="man_knife_guard_block_1.elu.ani"			gm="1"	motion_type="1" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="guard_block1_ret" filename="man_knife_guard_block_1_return.elu.ani"	gm="1"	motion_type="1" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="guard_block2" filename="man_knife_guard_block_2.elu.ani"			gm="1"	motion_type="1" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="guard_cancel"   filename="man_knife_guard_cancel.elu.ani"			gm="1"	motion_type="1" motion_loop_type="onceLowerbody" 	> </AddAnimation>
+	<AddAnimation name="taunt"   filename="man_knife_taunt.elu.ani"			gm="1"	motion_type="1" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="pit"  filename="man_pit.elu.ani"						gm="1"	motion_type="1" motion_loop_type="loop"> </AddAnimation>
+	<AddAnimation name="bow"	filename="man_knife_bow.elu.ani" 	 	gm="1"	motion_type="1" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="wave"	filename="man_knife_wave.elu.ani" 	 	gm="1"	motion_type="1" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="cry"	filename="man_knife_cry.elu.ani" 	 	gm="1"	motion_type="1" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="laugh"	filename="man_knife_laugh.elu.ani" 	 	gm="1"	motion_type="1" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance1"	filename="man_dance1.elu.ani" 		 	gm="1"	motion_type="1" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance2"	filename="man_dance2.elu.ani" 		 	gm="1"	motion_type="1" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance3"	filename="man_dance3.elu.ani" 		 	gm="1"	motion_type="1" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance4"	filename="man_dance4.elu.ani" 		 	gm="1"	motion_type="1" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="cancel"	filename="man_knife_cancel.elu.ani" 	gm="1"	motion_type="1" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="charge"	filename="man_knife_charge.elu.ani" 	gm="1"	motion_type="1" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="slash"	filename="man_knife_slash.elu.ani"			gm="1"	motion_type="1" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="jump_slash1" filename="man_knife_jump_slash1.elu.ani"		gm="1"		motion_type="1" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="jump_slash2" filename="man_knife_jump_slash2.elu.ani"		gm="1"		motion_type="1" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="lightning"	filename="man_damage_lightning.elu.ani" 	gm="1"	motion_type="1" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="stun"	filename="man_stun.elu.ani" 		 	gm="1"	motion_type="1" motion_loop_type="loop" 		> </AddAnimation>
+
+
+	<AddAnimation name="idle"	filename="man_shotgun_idle.elu.ani" 	 		gm="1"		motion_type="4" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="run"	 filename="man_shotgun_run.elu.ani"		 		gm="1"		motion_type="4" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="runB"	filename="man_shotgun_run_back.elu.ani"	 	gm="1"		motion_type="4" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="runW"	filename="man_run_wall.elu.ani"			 	gm="1"		motion_type="4" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runW_downF"	filename="man_run_wall_downf.elu.ani" 	gm="1"	motion_type="4" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runW_downB"	filename="man_run_wall_downb.elu.ani" 	gm="1"	motion_type="4" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runLW"   filename="man_run_Lwall.elu.ani"	 			gm="1"		motion_type="4" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="runLW_down"   filename="man_run_Lwall_down.elu.ani" 	gm="1"		motion_type="4" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runRW"   filename="man_run_Rwall.elu.ani"	 			gm="1"		motion_type="4" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="runRW_down"   filename="man_run_Rwall_down.elu.ani" 	gm="1"		motion_type="4" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="jumpU"	filename="man_shotgun_jump_up.elu.ani"	 	gm="1"		motion_type="4" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="jumpD"	filename="man_shotgun_jump_down.elu.ani"	 	gm="1"		sound="man_jump" motion_type="4" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="attackS" filename="man_shotgun_standshot.elu.ani"		gm="1"		motion_type="4" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="die"	filename="man_die.elu.ani"		gm="1"	motion_type="4" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die2" 	filename="man_die2.elu.ani"		gm="1"	motion_type="4" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die3" 	filename="man_die3.elu.ani"		gm="1"	motion_type="4" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die4" 	filename="man_die4.elu.ani"		gm="1"	motion_type="4" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="load" 	 filename="man_shotgun_load.elu.ani"			gm="1"		motion_type="4" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="reload"	 filename="man_shotgun_reload.elu.ani"			gm="1"		motion_type="4" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="tumbleF" filename="man_tumbleF.elu.ani" 		gm="1"		motion_type="4" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleB" filename="man_tumbleB.elu.ani"		 	gm="1"		motion_type="4" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleR" filename="man_tumbleR.elu.ani"	 		gm="1"		motion_type="4" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleL" filename="man_tumbleL.elu.ani"	 		gm="1"		motion_type="4" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="jumpwallB"   filename="man_run_wall_down.elu.ani"		gm="1"		motion_type="4" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallF"   filename="man_jump_wallB.elu.ani"				gm="1"	motion_type="4" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallL"   filename="man_jump_wallL.elu.ani"				gm="1"	motion_type="4" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallR"   filename="man_jump_wallR.elu.ani"				gm="1"	motion_type="4" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="blast"   filename="man_blast.elu.ani"	 					gm="1"	motion_type="4" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_fall"	filename="man_blast_fall.elu.ani"	 		gm="1"	motion_type="4" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_drop"	filename="man_blast_drop.elu.ani"	 		gm="1"	motion_type="4" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_stand"  filename="man_blast_stand.elu.ani"	 		gm="1"	motion_type="4" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="blast_dagger"   filename="man_blast_dagger.elu.ani"	 				gm="1"	motion_type="4" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_drop_dagger"	filename="man_blast_drop_dagger.elu.ani"	 			gm="1"	motion_type="4" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="damage"  filename="man_damage.elu.ani"						gm="1"	motion_type="4" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="damage2"  filename="man_damage2.elu.ani"					gm="1"	motion_type="4" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="damage_down"  filename="man_damage_down.elu.ani"			gm="1"	motion_type="4" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="blast_airmove"	filename="man_blast_airmove.elu.ani"	 	gm="1"	motion_type="4" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="login_intro"   filename="man_login_shotgun_intro.elu.ani"		motion_type="4" motion_loop_type="onceLowerbody" 	> </AddAnimation>
+	<AddAnimation name="login_idle"	filename="man_login_shotgun_idle.elu.ani"	 	motion_type="4" motion_loop_type="loop" 	> </AddAnimation>
+	<AddAnimation name="login_walk"  filename="man_login_shotgun_walk.elu.ani"			motion_type="4" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="taunt"  filename="man_shotgun_taunt.elu.ani"			gm="1"  motion_type="4" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="pit"  filename="man_pit.elu.ani"						gm="1"	motion_type="4" motion_loop_type="loop"> </AddAnimation>
+	<AddAnimation name="bow"	filename="man_shotgun_bow.elu.ani" 	 	gm="1"	motion_type="4" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="wave"	filename="man_shotgun_wave.elu.ani" 	 	gm="1"	motion_type="4" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="cry"	filename="man_shotgun_cry.elu.ani" 	 	gm="1"	motion_type="4" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="laugh"	filename="man_shotgun_laugh.elu.ani" 	 	gm="1"	motion_type="4" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance1"	filename="man_dance1.elu.ani" 		 	gm="1"	motion_type="4" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance2"	filename="man_dance2.elu.ani" 		 	gm="1"	motion_type="4" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance3"	filename="man_dance3.elu.ani" 		 	gm="1"	motion_type="4" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance4"	filename="man_dance4.elu.ani" 		 	gm="1"	motion_type="4" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="lightning"	filename="man_damage_lightning.elu.ani" 	gm="1"	motion_type="4" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="stun"	filename="man_stun.elu.ani" 		 	gm="1"	motion_type="4" motion_loop_type="loop" 		> </AddAnimation>
+
+
+	<AddAnimation name="idle"	filename="man_rifle_idle.elu.ani" 	 			gm="1"		motion_type="5" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="run"	 filename="man_rifle_run.elu.ani"		 		gm="1"		motion_type="5" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="runB"	filename="man_rifle_run_back.elu.ani"	 		gm="1"		motion_type="5" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="runW"	filename="man_run_wall.elu.ani"	 			gm="1"		motion_type="5" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runW_downF"	filename="man_run_wall_downf.elu.ani" 	gm="1"	motion_type="5" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runW_downB"	filename="man_run_wall_downb.elu.ani" 	gm="1"	motion_type="5" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runLW"   filename="man_run_Lwall.elu.ani"				gm="1"		motion_type="5" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="runLW_down"   filename="man_run_Lwall_down.elu.ani" 	gm="1"		motion_type="5" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runRW"   filename="man_run_Rwall.elu.ani"				gm="1"		motion_type="5" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="runRW_down"   filename="man_run_Rwall_down.elu.ani" 	gm="1"		motion_type="5" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="jumpU"	filename="man_rifle_jump_up.elu.ani"	 		gm="1"		motion_type="5" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="jumpD"	filename="man_rifle_jump_down.elu.ani"	 	gm="1"		sound="man_jump" motion_type="5" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="attackS" filename="man_rifle_standshot.elu.ani"			gm="1"		motion_type="5" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="die"	filename="man_die.elu.ani"		gm="1"	motion_type="5" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die2" 	filename="man_die2.elu.ani"		gm="1"	motion_type="5" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die3" 	filename="man_die3.elu.ani"		gm="1"	motion_type="5" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die4" 	filename="man_die4.elu.ani"		gm="1"	motion_type="5" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="load" 	 filename="man_rifle_load.elu.ani"				gm="1"		motion_type="5" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="reload"	 filename="man_rifle_reload.elu.ani"			gm="1"		motion_type="5" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="tumbleF" filename="man_tumbleF.elu.ani" 			gm="1"		motion_type="5" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleB" filename="man_tumbleB.elu.ani"	 		gm="1"		motion_type="5" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleR" filename="man_tumbleR.elu.ani"	 		gm="1"		motion_type="5" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleL" filename="man_tumbleL.elu.ani"		 	gm="1"		motion_type="5" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="jumpwallB"   filename="man_run_wall_down.elu.ani"		gm="1"		motion_type="5" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallF"   filename="man_jump_wallB.elu.ani"			gm="1"		motion_type="5" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallL"   filename="man_jump_wallL.elu.ani"			gm="1"		motion_type="5" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallR"   filename="man_jump_wallR.elu.ani"			gm="1"		motion_type="5" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="blast"   filename="man_blast.elu.ani"	 				gm="1"		motion_type="5" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_fall"	filename="man_blast_fall.elu.ani"	 	gm="1"		motion_type="5" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_drop"	filename="man_blast_drop.elu.ani"	 	gm="1"		motion_type="5" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_stand"  filename="man_blast_stand.elu.ani"	 	gm="1"		motion_type="5" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="blast_dagger"   filename="man_blast_dagger.elu.ani"	 				gm="1"	motion_type="5" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_drop_dagger"	filename="man_blast_drop_dagger.elu.ani"	 			gm="1"	motion_type="5" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="damage"  filename="man_damage.elu.ani"					gm="1"		motion_type="5" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="damage2"  filename="man_damage2.elu.ani"				gm="1"		motion_type="5" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="damage_down"  filename="man_damage_down.elu.ani"		gm="1"		motion_type="5" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="blast_airmove"	filename="man_blast_airmove.elu.ani"	gm="1" 		motion_type="5" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="login_intro"   filename="man_login_rifle_intro.elu.ani"			motion_type="5" motion_loop_type="onceLowerbody" 	> </AddAnimation>
+	<AddAnimation name="login_idle"	filename="man_login_rifle_idle.elu.ani"	 		motion_type="5" motion_loop_type="loop" 	> </AddAnimation>
+	<AddAnimation name="login_walk"  filename="man_login_rifle_walk.elu.ani"			motion_type="5" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="taunt"  filename="man_rifle_taunt.elu.ani"			gm="1"  motion_type="5" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="pit"  filename="man_pit.elu.ani"						gm="1"	motion_type="5" motion_loop_type="loop"> </AddAnimation>
+	<AddAnimation name="bow"	filename="man_rifle_bow.elu.ani" 	 	gm="1"	motion_type="5" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="wave"	filename="man_rifle_wave.elu.ani" 	 	gm="1"	motion_type="5" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="cry"	filename="man_rifle_cry.elu.ani" 	 	gm="1"	motion_type="5" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="laugh"	filename="man_rifle_laugh.elu.ani" 	 	gm="1"	motion_type="5" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance1"	filename="man_dance1.elu.ani" 		 	gm="1"	motion_type="5" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance2"	filename="man_dance2.elu.ani" 		 	gm="1"	motion_type="5" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance3"	filename="man_dance3.elu.ani" 		 	gm="1"	motion_type="5" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance4"	filename="man_dance4.elu.ani" 		 	gm="1"	motion_type="5" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="lightning"	filename="man_damage_lightning.elu.ani" 	gm="1"	motion_type="5" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="stun"	filename="man_stun.elu.ani" 		 	gm="1"	motion_type="5" motion_loop_type="loop" 		> </AddAnimation>
+
+
+	<AddAnimation name="idle"	filename="man_grenade_idle.elu.ani" 	 		gm="1"		motion_type="6" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="run"	 filename="man_grenade_run.elu.ani"		 		gm="1"		motion_type="6" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="runB"	filename="man_grenade_run_back.elu.ani"		gm="1"		motion_type="6" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="runW"	filename="man_run_wall.elu.ani"				gm="1"		motion_type="6" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runW_downF"	filename="man_run_wall_downf.elu.ani" 	gm="1"	motion_type="6" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runW_downB"	filename="man_run_wall_downb.elu.ani" 	gm="1"	motion_type="6" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runLW"   filename="man_run_Lwall_melee.elu.ani"				gm="1"		motion_type="6" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="runLW_down"   filename="man_run_Lwall_down_melee.elu.ani" 	gm="1"		motion_type="6" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runRW"   filename="man_run_Rwall_melee.elu.ani"				gm="1"		motion_type="6" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="runRW_down"   filename="man_run_Rwall_down_melee.elu.ani" 	gm="1"		motion_type="6" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="jumpU"	filename="man_grenade_jump_up.elu.ani"	 	gm="1"		motion_type="6" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="jumpD"	filename="man_grenade_jump_down.elu.ani"	 	gm="1"		sound="man_jump" motion_type="6" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="attackS" filename="man_grenade_standshot.elu.ani"		gm="1"		motion_type="6" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="die"	filename="man_die.elu.ani"		gm="1"	motion_type="6" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die2" 	filename="man_die2.elu.ani"		gm="1"	motion_type="6" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die3" 	filename="man_die3.elu.ani"		gm="1"	motion_type="6" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die4" 	filename="man_die4.elu.ani"		gm="1"	motion_type="6" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="load" 	 filename="man_grenade_load.elu.ani"			gm="1"		motion_type="6" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="tumbleF" filename="man_tumbleF.elu.ani" 		gm="1"		motion_type="6" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleB" filename="man_tumbleB.elu.ani"	 		gm="1"		motion_type="6" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleR" filename="man_tumbleR.elu.ani"	 		gm="1"		motion_type="6" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleL" filename="man_tumbleL.elu.ani"	 		gm="1"		motion_type="6" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="jumpwallB"   filename="man_run_wall_down.elu.ani"		gm="1"		motion_type="6" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallF"   filename="man_jump_wallB.elu.ani"			gm="1"		motion_type="6" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallL"   filename="man_jump_wallL.elu.ani"			gm="1"		motion_type="6" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallR"   filename="man_jump_wallR.elu.ani"			gm="1"		motion_type="6" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="blast"   filename="man_blast.elu.ani"	 				gm="1"		motion_type="6" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_fall"	filename="man_blast_fall.elu.ani"	 	gm="1"		motion_type="6" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_drop"	filename="man_blast_drop.elu.ani"	 	gm="1"		motion_type="6" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_stand"  filename="man_blast_stand.elu.ani"	 	gm="1"		motion_type="6" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="blast_dagger"   filename="man_blast_dagger.elu.ani"	 				gm="1"	motion_type="6" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_drop_dagger"	filename="man_blast_drop_dagger.elu.ani"	 			gm="1"	motion_type="6" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="damage"  filename="man_damage.elu.ani"					gm="1"		motion_type="6" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="damage2"  filename="man_damage2.elu.ani"				gm="1"		motion_type="6" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="damage_down"  filename="man_damage_down.elu.ani"		gm="1"		motion_type="6" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="blast_airmove"	filename="man_blast_airmove_melee.elu.ani"	gm="1" 		motion_type="6" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="login_intro"	filename="man_login_item_idle.elu.ani"	 		motion_type="6" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="login_idle"	filename="man_login_item_idle.elu.ani"	 		motion_type="6" motion_loop_type="loop" 	> </AddAnimation>
+	<AddAnimation name="login_walk"  filename="man_login_item_walk.elu.ani"			motion_type="6" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="taunt"  filename="man_grenade_taunt.elu.ani"			gm="1"  motion_type="6" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="login_idle"	filename="man_login_item_idle.elu.ani"	 		motion_type="6" motion_loop_type="loop" 	> </AddAnimation>
+	<AddAnimation name="pit"  filename="man_pit.elu.ani"						gm="1"	motion_type="6" motion_loop_type="loop"> </AddAnimation>
+	<AddAnimation name="bow"	filename="man_grenade_bow.elu.ani" 	 	gm="1"	motion_type="6" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="wave"	filename="man_grenade_wave.elu.ani" 	 	gm="1"	motion_type="6" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="cry"	filename="man_grenade_cry.elu.ani" 	 	gm="1"	motion_type="6" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="laugh"	filename="man_grenade_laugh.elu.ani" 	 	gm="1"	motion_type="6" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance1"	filename="man_dance1.elu.ani" 		 	gm="1"	motion_type="6" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance2"	filename="man_dance2.elu.ani" 		 	gm="1"	motion_type="6" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance3"	filename="man_dance3.elu.ani" 		 	gm="1"	motion_type="6" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance4"	filename="man_dance4.elu.ani" 		 	gm="1"	motion_type="6" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="lightning"	filename="man_damage_lightning.elu.ani" 	gm="1"	motion_type="6" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="stun"	filename="man_stun.elu.ani" 		 	gm="1"	motion_type="6" motion_loop_type="loop" 		> </AddAnimation>
+
+
+	<AddAnimation name="idle"	filename="man_dagger_idle.elu.ani" 	 		gm="1"		motion_type="7" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="run"	 filename="man_dagger_run.elu.ani"		 		gm="1"		motion_type="7" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="runB"	filename="man_dagger_run_back.elu.ani"			gm="1"		motion_type="7" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="runW"	filename="man_run_wall_melee.elu.ani"				gm="1"		motion_type="7" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runW_downF"   filename="man_run_wall_down_meleef.elu.ani" gm="1"	motion_type="7" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runW_downB"   filename="man_run_wall_down_meleeb.elu.ani" gm="1"	motion_type="7" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runW_down"   filename="man_run_wall_down_melee.elu.ani" 		gm="1"		motion_type="7" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runLW"   filename="man_run_Lwall_melee.elu.ani"				gm="1"		motion_type="7" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="runLW_down"   filename="man_run_Lwall_down_melee.elu.ani" 	gm="1"		motion_type="7" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runRW"   filename="man_run_Rwall_melee.elu.ani"				gm="1"		motion_type="7" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="runRW_down"   filename="man_run_Rwall_down_melee.elu.ani" 	gm="1"		motion_type="7" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="jumpU"	filename="man_dagger_jump_up.elu.ani"	 		gm="1"		motion_type="7" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="jumpD"	filename="man_dagger_jump_down.elu.ani"	 	gm="1"		sound="man_jump" motion_type="7" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="attackS" filename="man_dagger_standshot.elu.ani"		gm="1"		motion_type="7" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="die"	filename="man_die.elu.ani"		gm="1"	motion_type="7" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die2" 	filename="man_die2.elu.ani"		gm="1"	motion_type="7" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die3" 	filename="man_die3.elu.ani"		gm="1"	motion_type="7" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die4" 	filename="man_die4.elu.ani"		gm="1"	motion_type="7" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="tumbleF" filename="man_dagger_tumble.elu.ani"		sound="fx_dash" gm="1"		motion_type="7" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="tumbleB" filename="man_dagger_tumble_back.elu.ani"		sound="fx_dash" gm="1"		motion_type="7" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="tumbleL" filename="man_dagger_tumble_Lside.elu.ani"		sound="fx_dash" gm="1"		motion_type="7" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="tumbleR" filename="man_dagger_tumble_Rside.elu.ani"		sound="fx_dash" gm="1"		motion_type="7" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast"   filename="man_blast.elu.ani"	 				gm="1"		motion_type="7" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_fall"	filename="man_blast_fall.elu.ani"	 	gm="1"	  motion_type="7" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_drop"	filename="man_blast_drop.elu.ani"	 	gm="1"	  motion_type="7" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_stand"  filename="man_blast_stand.elu.ani"	 	gm="1"	  motion_type="7" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="blast_dagger"   filename="man_blast_dagger.elu.ani"	 				gm="1"	motion_type="7" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_drop_dagger"	filename="man_blast_drop_dagger.elu.ani"	 			gm="1"	motion_type="7" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="jumpwallB"   filename="man_run_wall_down_melee.elu.ani"	 	gm="1"		motion_type="7" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="jumpwallF"  filename="man_jump_wallB.elu.ani"	 		gm="1"		motion_type="7" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="jumpwallL"   filename="man_jump_wallL.elu.ani"			gm="1"		motion_type="7" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallR"   filename="man_jump_wallR.elu.ani"			gm="1"		motion_type="7" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="load"  filename="man_dagger_load.elu.ani"	 			gm="1"		motion_type="7" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="bind"	filename="man_knife_bind.elu.ani"	 			gm="1"	motion_type="7" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="damage"  filename="man_damage.elu.ani"					gm="1"		motion_type="7" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="damage2"  filename="man_damage2.elu.ani"				gm="1"		motion_type="7" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="damage_down"  filename="man_damage_down.elu.ani"		gm="1"		motion_type="7" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="blast_airmove"	filename="man_blast_airmove_melee.elu.ani"	gm="1" 		motion_type="7" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="login_intro"   filename="man_login_dagger_intro.elu.ani"		motion_type="7" motion_loop_type="onceLowerbody" 	> </AddAnimation>
+	<AddAnimation name="login_idle"	filename="man_login_dagger_idle.elu.ani"	 		motion_type="7" motion_loop_type="loop" 	> </AddAnimation>
+	<AddAnimation name="login_walk"  filename="man_login_dagger_walk.elu.ani"			motion_type="7" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="taunt"  filename="man_dagger_taunt.elu.ani"			gm="1"  motion_type="7" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="pit"  filename="man_pit.elu.ani"						gm="1"	motion_type="7" motion_loop_type="loop"> </AddAnimation>
+	<AddAnimation name="uppercut" filename="man_dagger_uppercut.elu.ani"					gm="1"	motion_type="7" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="bow"	filename="man_dagger_bow.elu.ani" 	 	gm="1"	motion_type="7" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="wave"	filename="man_dagger_wave.elu.ani" 	 	gm="1"	motion_type="7" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="cry"	filename="man_dagger_cry.elu.ani" 	 	gm="1"	motion_type="7" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="laugh"	filename="man_dagger_laugh.elu.ani" 	 	gm="1"	motion_type="7" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance1"	filename="man_dance1.elu.ani" 		 	gm="1"	motion_type="7" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance2"	filename="man_dance2.elu.ani" 		 	gm="1"	motion_type="7" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance3"	filename="man_dance3.elu.ani" 		 	gm="1"	motion_type="7" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance4"	filename="man_dance4.elu.ani" 		 	gm="1"	motion_type="7" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="cancel"	filename="man_knife_cancel.elu.ani" 	gm="1"	motion_type="7" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="charge"	filename="man_dagger_charge.elu.ani" 	gm="1"	motion_type="7" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="slash"	filename="man_dagger_slash.elu.ani"			gm="1"	motion_type="7" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="jump_slash1" filename="man_dagger_jump_slash1.elu.ani"		gm="1"		motion_type="7" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="jump_slash2" filename="man_dagger_jump_slash2.elu.ani"		gm="1"		motion_type="7" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="lightning"	filename="man_damage_lightning.elu.ani" 	gm="1"	motion_type="7" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="stun"	filename="man_stun.elu.ani" 		 	gm="1"	motion_type="7" motion_loop_type="loop" 		> </AddAnimation>
+
+
+	<AddAnimation name="idle"	filename="man_medikit_idle.elu.ani" 	 		gm="1"	motion_type="8" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="run"	 filename="man_medikit_run.elu.ani"		 		gm="1"	motion_type="8" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="runB"	filename="man_medikit_run_back.elu.ani"		gm="1"	motion_type="8" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="runW"	filename="man_run_wall.elu.ani"				gm="1"	motion_type="8" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runW_downF"	filename="man_run_wall_downf.elu.ani" 	gm="1"	motion_type="8" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runW_downB"	filename="man_run_wall_downb.elu.ani" 	gm="1"	motion_type="8" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runLW"   filename="man_run_Lwall_melee.elu.ani"				gm="1"	motion_type="8" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="runLW_down"   filename="man_run_Lwall_down_melee.elu.ani" 	gm="1"	motion_type="8" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runRW"   filename="man_run_Rwall_melee.elu.ani"				gm="1"	motion_type="8" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="runRW_down"   filename="man_run_Rwall_down_melee.elu.ani" 	gm="1"	motion_type="8" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="jumpU"	filename="man_medikit_jump_up.elu.ani"	 	gm="1"	motion_type="8" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="jumpD"	filename="man_medikit_jump_down.elu.ani"	 	sound="man_jump" gm="1"	motion_type="8" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="attackS" filename="man_medikit_standshot.elu.ani"				gm="1"	motion_type="8" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="die"	filename="man_die.elu.ani"		gm="1"	motion_type="8" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die2" 	filename="man_die2.elu.ani"		gm="1"	motion_type="8" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die3" 	filename="man_die3.elu.ani"		gm="1"	motion_type="8" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die4" 	filename="man_die4.elu.ani"		gm="1"	motion_type="8" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="tumbleF" filename="man_tumbleF.elu.ani" 				gm="1"		motion_type="8" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleB" filename="man_tumbleB.elu.ani"	 		gm="1"		motion_type="8" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleR" filename="man_tumbleR.elu.ani"	 		gm="1"		motion_type="8" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleL" filename="man_tumbleL.elu.ani"	 		gm="1"		motion_type="8" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="blast"   filename="man_blast.elu.ani"	 				gm="1"	motion_type="8" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_fall"	filename="man_blast_fall.elu.ani"	 	gm="1"	motion_type="8" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_drop"	filename="man_blast_drop.elu.ani"	 	gm="1"	motion_type="8" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_stand"  filename="man_blast_stand.elu.ani"	 	gm="1"	motion_type="8" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="blast_dagger"   filename="man_blast_dagger.elu.ani"	 				gm="1"	motion_type="8" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_drop_dagger"	filename="man_blast_drop_dagger.elu.ani"	 			gm="1"	motion_type="8" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="jumpwallB"   filename="man_run_wall_down.elu.ani"	 	gm="1"	motion_type="8" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="jumpwallF"  filename="man_jump_wallB.elu.ani"	 		gm="1"	motion_type="8" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="jumpwallL"   filename="man_jump_wallL.elu.ani"			gm="1"	motion_type="8" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallR"   filename="man_jump_wallR.elu.ani"			gm="1"	motion_type="8" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="load"  filename="man_medikit_load.elu.ani"	 				gm="1"	motion_type="8" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="damage"  filename="man_damage.elu.ani"					gm="1"	motion_type="8" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="damage2"  filename="man_damage2.elu.ani"				gm="1"	motion_type="8" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="damage_down"  filename="man_damage_down.elu.ani"		gm="1"	motion_type="8" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="blast_airmove"	filename="man_blast_airmove_melee.elu.ani"	gm="1" 	motion_type="8" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="login_intro"	filename="man_login_item_idle.elu.ani"	 		motion_type="8" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="login_idle"	filename="man_login_item_idle.elu.ani"	 		motion_type="8" motion_loop_type="loop" 	> </AddAnimation>
+	<AddAnimation name="login_walk"  filename="man_login_item_walk.elu.ani"			motion_type="8" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="pit"  filename="man_pit.elu.ani"						gm="1"	motion_type="8" motion_loop_type="loop"> </AddAnimation>
+	<AddAnimation name="bow"	filename="man_medikit_bow.elu.ani" 	 	gm="1"	motion_type="8" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="wave"	filename="man_medikit_wave.elu.ani" 	 	gm="1"	motion_type="8" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="cry"	filename="man_medikit_cry.elu.ani" 	 	gm="1"	motion_type="8" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="laugh"	filename="man_medikit_laugh.elu.ani" 	 	gm="1"	motion_type="8" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance1"	filename="man_dance1.elu.ani" 		 	gm="1"	motion_type="8" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance2"	filename="man_dance2.elu.ani" 		 	gm="1"	motion_type="8" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance3"	filename="man_dance3.elu.ani" 		 	gm="1"	motion_type="8" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance4"	filename="man_dance4.elu.ani" 		 	gm="1"	motion_type="8" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="lightning"	filename="man_damage_lightning.elu.ani" 	gm="1"	motion_type="8" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="stun"	filename="man_stun.elu.ani" 		 	gm="1"	motion_type="8" motion_loop_type="loop" 		> </AddAnimation>
+
+
+	<AddAnimation name="idle"	filename="man_rl_idle.elu.ani" 	 			gm="1"	motion_type="9" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="run"	 filename="man_rl_run.elu.ani"		 			gm="1"	motion_type="9" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="runB"	filename="man_rl_run_back.elu.ani"	 			gm="1"	motion_type="9" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="runW"	filename="man_run_wall.elu.ani"			 	gm="1"	motion_type="9" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runW_downF"	filename="man_run_wall_downf.elu.ani" 	gm="1"	motion_type="9" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runW_downB"	filename="man_run_wall_downb.elu.ani" 	gm="1"	motion_type="9" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runLW"   filename="man_run_Lwall.elu.ani"	 			gm="1"	motion_type="9" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="runLW_down"   filename="man_run_Lwall_down.elu.ani" 	gm="1"	motion_type="9" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runRW"   filename="man_run_Rwall.elu.ani"	 			gm="1"	motion_type="9" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="runRW_down"   filename="man_run_Rwall_down.elu.ani" 	gm="1"	motion_type="9" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="jumpU"	filename="man_rl_jump_up.elu.ani"	 			gm="1"	motion_type="9" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="jumpD"	filename="man_rl_jump_down.elu.ani"	 		gm="1"	sound="man_jump" motion_type="9" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="attackS" filename="man_rl_standshot.elu.ani"			gm="1"	motion_type="9" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="die"	filename="man_die.elu.ani"		gm="1"	motion_type="9" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die2" 	filename="man_die2.elu.ani"		gm="1"	motion_type="9" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die3" 	filename="man_die3.elu.ani"		gm="1"	motion_type="9" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die4" 	filename="man_die4.elu.ani"		gm="1"	motion_type="9" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="load" 	 filename="man_rl_load.elu.ani"					gm="1"	motion_type="9" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="reload"	 filename="man_rl_reload.elu.ani"				gm="1"	motion_type="9" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="tumbleF" filename="man_tumbleF.elu.ani" 				gm="1"		motion_type="9" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleB" filename="man_tumbleB.elu.ani"	 		gm="1"		motion_type="9" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleR" filename="man_tumbleR.elu.ani"	 		gm="1"		motion_type="9" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleL" filename="man_tumbleL.elu.ani"	 		gm="1"		motion_type="9" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="jumpwallB"   filename="man_run_wall_down.elu.ani"		gm="1"	motion_type="9" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallF"   filename="man_jump_wallB.elu.ani"			gm="1"	motion_type="9" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallL"   filename="man_jump_wallL.elu.ani"			gm="1"	motion_type="9" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallR"   filename="man_jump_wallR.elu.ani"			gm="1"	motion_type="9" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="blast"   filename="man_blast.elu.ani"	 				gm="1"	motion_type="9" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_fall"	filename="man_blast_fall.elu.ani"	 	gm="1"	motion_type="9" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_drop"	filename="man_blast_drop.elu.ani"	 	gm="1"	motion_type="9" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_stand"  filename="man_blast_stand.elu.ani"	 	gm="1"	motion_type="9" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="blast_dagger"   filename="man_blast_dagger.elu.ani"	 				gm="1"	motion_type="9" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_drop_dagger"	filename="man_blast_drop_dagger.elu.ani"	 			gm="1"	motion_type="9" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="damage"  filename="man_damage.elu.ani"					gm="1"	motion_type="9" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="damage2"  filename="man_damage2.elu.ani"				gm="1"	motion_type="9" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="damage_down"  filename="man_damage_down.elu.ani"		gm="1"	motion_type="9" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="blast_airmove"	filename="man_blast_airmove.elu.ani"	gm="1" 	motion_type="9" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="login_intro"   filename="man_login_rl_intro.elu.ani"		motion_type="9" motion_loop_type="onceLowerbody" 	> </AddAnimation>
+	<AddAnimation name="login_idle"	filename="man_login_rl_idle.elu.ani"	 		motion_type="9" motion_loop_type="loop" 	> </AddAnimation>
+	<AddAnimation name="login_walk"  filename="man_login_rl_walk.elu.ani"			motion_type="9" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="taunt"  filename="man_rl_taunt.elu.ani"			gm="1"  motion_type="9" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="pit"  filename="man_pit.elu.ani"						gm="1"	motion_type="9" motion_loop_type="loop"> </AddAnimation>
+	<AddAnimation name="bow"	filename="man_rl_bow.elu.ani" 	 	gm="1"	motion_type="9" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="wave"	filename="man_rl_wave.elu.ani" 	 	gm="1"	motion_type="9" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="cry"	filename="man_rl_cry.elu.ani" 	 	gm="1"	motion_type="9" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="laugh"	filename="man_rl_laugh.elu.ani" 	 	gm="1"	motion_type="9" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance1"	filename="man_dance1.elu.ani" 		 	gm="1"	motion_type="9" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance2"	filename="man_dance2.elu.ani" 		 	gm="1"	motion_type="9" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance3"	filename="man_dance3.elu.ani" 		 	gm="1"	motion_type="9" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance4"	filename="man_dance4.elu.ani" 		 	gm="1"	motion_type="9" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="lightning"	filename="man_damage_lightning.elu.ani" 	gm="1"	motion_type="9" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="stun"	filename="man_stun.elu.ani" 		 	gm="1"	motion_type="9" motion_loop_type="loop" 		> </AddAnimation>
+
+
+
+	<AddAnimation name="idle"	filename="man_1hpistol_idle.elu.ani" 	 			gm="1"	motion_type="10" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="run"	 filename="man_1hpistol_run.elu.ani"		 		gm="1"	motion_type="10" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="runB"	filename="man_1hpistol_run_back.elu.ani"	 		gm="1"	motion_type="10" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="runW"	filename="man_run_wall.elu.ani"					gm="1"	motion_type="10" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runW_downF"	filename="man_run_wall_downf.elu.ani" 	gm="1"	motion_type="10" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runW_downB"	filename="man_run_wall_downb.elu.ani" 	gm="1"	motion_type="10" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runLW"   filename="man_run_Lwall.elu.ani"					gm="1"	motion_type="10" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="runLW_down"   filename="man_run_Lwall_down.elu.ani" 		gm="1"	motion_type="10" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runRW"   filename="man_run_Rwall.elu.ani" 					gm="1"	motion_type="10" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="runRW_down"   filename="man_run_Rwall_down.elu.ani" 		gm="1"	motion_type="10" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="jumpU"	filename="man_1hpistol_jump_up.elu.ani"	 		gm="1"	motion_type="10" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="jumpD"	filename="man_1hpistol_jump_down.elu.ani"	 		gm="1"	sound="man_jump" motion_type="10" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="attackS" filename="man_1hpistol_standshot.elu.ani"			gm="1"	motion_type="10" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="die"	filename="man_die.elu.ani"		gm="1"	motion_type="10" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die2" 	filename="man_die2.elu.ani"		gm="1"	motion_type="10" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die3" 	filename="man_die3.elu.ani"		gm="1"	motion_type="10" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die4" 	filename="man_die4.elu.ani"		gm="1"	motion_type="10" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="load" 	 filename="man_1hpistol_load.elu.ani"				gm="1"	motion_type="10" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="reload"	 filename="man_1hpistol_reload.elu.ani"				gm="1"	motion_type="10" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="tumbleF" filename="man_tumbleF.elu.ani" 				gm="1"		motion_type="10" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleB" filename="man_tumbleB.elu.ani"	 		gm="1"		motion_type="10" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleR" filename="man_tumbleR.elu.ani"	 		gm="1"		motion_type="10" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleL" filename="man_tumbleL.elu.ani"	 		gm="1"		motion_type="10" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="jumpwallB"   filename="man_1hpistol_run_wall_down.elu.ani"	gm="1"	motion_type="10" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallF"   filename="man_jump_wallB.elu.ani"				gm="1"	motion_type="10" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallL"   filename="man_jump_wallL.elu.ani"				gm="1"	motion_type="10" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallR"   filename="man_jump_wallR.elu.ani"				gm="1"	motion_type="10" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="blast"   filename="man_blast.elu.ani"	 					gm="1"	motion_type="10" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_fall"	filename="man_blast_fall.elu.ani"	 		gm="1"	motion_type="10" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_drop"	filename="man_blast_drop.elu.ani"	 		gm="1"	motion_type="10" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_stand"  filename="man_blast_stand.elu.ani"	 		gm="1"	motion_type="10" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="blast_dagger"   filename="man_blast_dagger.elu.ani"	 				gm="1"	motion_type="10" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_drop_dagger"	filename="man_blast_drop_dagger.elu.ani"	 			gm="1"	motion_type="10" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="damage"  filename="man_damage.elu.ani"						gm="1"	motion_type="10" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="damage2"  filename="man_damage2.elu.ani"					gm="1"	motion_type="10" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="damage_down"  filename="man_damage_down.elu.ani"			gm="1"	motion_type="10" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="blast_airmove"	filename="man_blast_airmove.elu.ani"	 	gm="1"	motion_type="10" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="login_intro"   filename="man_login_1hsmg_intro.elu.ani"			motion_type="10" motion_loop_type="onceLowerbody" 	> </AddAnimation>
+	<AddAnimation name="login_idle"	filename="man_login_1hsmg_idle.elu.ani"	 		motion_type="10" motion_loop_type="loop" 	> </AddAnimation>
+	<AddAnimation name="login_walk"  filename="man_login_1hsmg_walk.elu.ani"			motion_type="10" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="taunt"  filename="man_1hsmg_taunt.elu.ani"			gm="1"  motion_type="10" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="pit"  filename="man_pit.elu.ani"						gm="1"	motion_type="10" motion_loop_type="loop"> </AddAnimation>
+	<AddAnimation name="bow"	filename="man_1hpistol_bow.elu.ani" 	 	gm="1"	motion_type="10" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="wave"	filename="man_1hpistol_wave.elu.ani" 	 	gm="1"	motion_type="10" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="cry"	filename="man_1hpistol_cry.elu.ani" 	 	gm="1"	motion_type="10" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="laugh"	filename="man_1hpistol_laugh.elu.ani" 	 	gm="1"	motion_type="10" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance1"	filename="man_dance1.elu.ani" 		 	gm="1"	motion_type="10" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance2"	filename="man_dance2.elu.ani" 		 	gm="1"	motion_type="10" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance3"	filename="man_dance3.elu.ani" 		 	gm="1"	motion_type="10" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance4"	filename="man_dance4.elu.ani" 		 	gm="1"	motion_type="10" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="lightning"	filename="man_damage_lightning.elu.ani" 	gm="1"	motion_type="10" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="stun"	filename="man_stun.elu.ani" 		 	gm="1"	motion_type="10" motion_loop_type="loop" 		> </AddAnimation>
+
+
+	<AddAnimation name="idle"	filename="man_2hpistol_idle.elu.ani" 	 			gm="1"	motion_type="11" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="run"	 filename="man_2hpistol_run.elu.ani"		 		gm="1"	motion_type="11" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="runB"	filename="man_2hpistol_run_back.elu.ani"			gm="1"	motion_type="11" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="runW"	filename="man_run_wall.elu.ani"					gm="1"	motion_type="11" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runW_downF"	filename="man_run_wall_downf.elu.ani" 	gm="1"	motion_type="11" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runW_downB"	filename="man_run_wall_downb.elu.ani" 	gm="1"	motion_type="11" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runLW"   filename="man_run_Lwall.elu.ani"					gm="1"	motion_type="11" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="runLW_down"   filename="man_run_Lwall_down.elu.ani" 		gm="1"	motion_type="11" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runRW"   filename="man_run_Rwall.elu.ani" 					gm="1"	motion_type="11" motion_loop_type="lonceidle" 		> </AddAnimation>
+	<AddAnimation name="runRW_down"   filename="man_run_Rwall_down.elu.ani" 		gm="1"	motion_type="11" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="jumpU"	filename="man_2hpistol_jump_up.elu.ani"	 		gm="1"	motion_type="11" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="jumpD"	filename="man_2hpistol_jump_down.elu.ani"	 		gm="1"	sound="man_jump" motion_type="11" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="attackS" filename="man_2hpistol_standshot.elu.ani"			gm="1"	motion_type="11" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="die"	filename="man_die.elu.ani"		gm="1"	motion_type="11" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die2" 	filename="man_die2.elu.ani"		gm="1"	motion_type="11" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die3" 	filename="man_die3.elu.ani"		gm="1"	motion_type="11" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die4" 	filename="man_die4.elu.ani"		gm="1"	motion_type="11" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="load" 	 filename="man_2hpistol_load.elu.ani"				gm="1"	motion_type="11" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="reload"	 filename="man_2hpistol_reload.elu.ani"				gm="1"	motion_type="11" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="tumbleF" filename="man_tumbleF.elu.ani" 				gm="1"		motion_type="11" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleB" filename="man_tumbleB.elu.ani"	 		gm="1"		motion_type="11" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleR" filename="man_tumbleR.elu.ani"	 		gm="1"		motion_type="11" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleL" filename="man_tumbleL.elu.ani"	 		gm="1"		motion_type="11" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="jumpwallB"   filename="man_2hpistol_run_wall_down.elu.ani"	gm="1"	motion_type="11" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallF"   filename="man_jump_wallB.elu.ani"				gm="1"	motion_type="11" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallL"   filename="man_jump_wallL.elu.ani"				gm="1"	motion_type="11" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallR"   filename="man_jump_wallR.elu.ani"				gm="1"	motion_type="11" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="blast"   filename="man_blast.elu.ani"	 					gm="1"	motion_type="11" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_fall"	filename="man_blast_fall.elu.ani"	 		gm="1"	motion_type="11" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_drop"	filename="man_blast_drop.elu.ani"	 		gm="1"	motion_type="11" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_stand"  filename="man_blast_stand.elu.ani"	 		gm="1"	motion_type="11" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="blast_dagger"   filename="man_blast_dagger.elu.ani"	 				gm="1"	motion_type="11" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_drop_dagger"	filename="man_blast_drop_dagger.elu.ani"	 			gm="1"	motion_type="11" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="damage"  filename="man_damage.elu.ani"						gm="1"	motion_type="11" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="damage2"  filename="man_damage2.elu.ani"					gm="1"	motion_type="11" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="damage_down"  filename="man_damage_down.elu.ani"			gm="1"	motion_type="11" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="blast_airmove"	filename="man_blast_airmove.elu.ani"	 	gm="1"	motion_type="11" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="login_intro"   filename="man_login_2hsmg_intro.elu.ani"			motion_type="11" motion_loop_type="onceLowerbody" 	> </AddAnimation>
+	<AddAnimation name="login_idle"	filename="man_login_2hsmg_idle.elu.ani"	 		motion_type="11" motion_loop_type="loop" 	> </AddAnimation>
+	<AddAnimation name="login_walk"  filename="man_login_2hsmg_walk.elu.ani"			motion_type="11" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="taunt"  filename="man_2hsmg_taunt.elu.ani"			gm="1"  motion_type="11" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="pit"  filename="man_pit.elu.ani"						gm="1"	motion_type="11" motion_loop_type="loop"> </AddAnimation>
+	<AddAnimation name="bow"	filename="man_2hpistol_bow.elu.ani" 	 	gm="1"	motion_type="11" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="wave"	filename="man_2hpistol_wave.elu.ani" 	 	gm="1"	motion_type="11" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="cry"	filename="man_2hpistol_cry.elu.ani" 	 	gm="1"	motion_type="11" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="laugh"	filename="man_2hpistol_laugh.elu.ani" 	 	gm="1"	motion_type="11" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance1"	filename="man_dance1.elu.ani" 		 	gm="1"	motion_type="11" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance2"	filename="man_dance2.elu.ani" 		 	gm="1"	motion_type="11" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance3"	filename="man_dance3.elu.ani" 		 	gm="1"	motion_type="11" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance4"	filename="man_dance4.elu.ani" 		 	gm="1"	motion_type="11" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="lightning"	filename="man_damage_lightning.elu.ani" 	gm="1"	motion_type="11" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="stun"	filename="man_stun.elu.ani" 		 	gm="1"	motion_type="11" motion_loop_type="loop" 		> </AddAnimation>
+
+
+	<AddAnimation name="idle"	filename="man_sword_idle.elu.ani" 	 			gm="1"	motion_type="12" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="run"	 filename="man_sword_run.elu.ani"		 		gm="1"	motion_type="12" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="runB"	filename="man_sword_run_back.elu.ani"	 		gm="1"	motion_type="12" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="runW"	filename="man_run_wall_melee.elu.ani"				gm="1"	motion_type="12" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runW_downF"   filename="man_run_wall_down_meleef.elu.ani" gm="1"	motion_type="12" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runW_downB"   filename="man_run_wall_down_meleeb.elu.ani" gm="1"	motion_type="12" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runLW"   filename="man_run_Lwall_melee.elu.ani"				gm="1"	motion_type="12" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="runLW_down"   filename="man_run_Lwall_down_melee.elu.ani" 	gm="1"	motion_type="12" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runRW"   filename="man_run_Rwall_melee.elu.ani" 				gm="1"	motion_type="12" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="runRW_down"   filename="man_run_Rwall_down_melee.elu.ani" 	gm="1"	motion_type="12" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="jumpU"	filename="man_sword_jump_up.elu.ani"	 		gm="1"	motion_type="12" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="jumpD"	filename="man_sword_jump_down.elu.ani"	 	gm="1"	sound="man_jump" motion_type="12" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die"	filename="man_die.elu.ani"		gm="1"	motion_type="12" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die2" 	filename="man_die2.elu.ani"		gm="1"	motion_type="12" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die3" 	filename="man_die3.elu.ani"		gm="1"	motion_type="12" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die4" 	filename="man_die4.elu.ani"		gm="1"	motion_type="12" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="load" 	 filename="man_sword_load.elu.ani"				gm="1"	motion_type="12" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="tumbleF" filename="man_sword_ftumble.elu.ani"	 			sound="fx_dash" gm="1"	motion_type="12" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleB" filename="man_sword_btumble.elu.ani"	 	 	sound="fx_dash" gm="1"	motion_type="12" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleR" filename="man_sword_rtumble.elu.ani"	 	sound="fx_dash" gm="1"	motion_type="12" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleL" filename="man_sword_ltumble.elu.ani"	 	sound="fx_dash" gm="1"	motion_type="12" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="bind"	filename="man_knife_bind.elu.ani"	 			gm="1"	motion_type="12" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="jumpwallB"   filename="man_run_wall_down_melee.elu.ani"	gm="1"	motion_type="12" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallF"   filename="man_jump_wallB.elu.ani"			gm="1"	motion_type="12" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallL"   filename="man_jump_wallL.elu.ani"			gm="1"	motion_type="12" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallR"   filename="man_jump_wallR.elu.ani"			gm="1"	motion_type="12" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="blast"   filename="man_blast.elu.ani"	 				gm="1"	motion_type="12" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_fall"	filename="man_blast_fall.elu.ani"	 	gm="1"	motion_type="12" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_drop"	filename="man_blast_drop.elu.ani"	 	gm="1"	motion_type="12" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_stand"  filename="man_blast_stand.elu.ani"	 	gm="1"		motion_type="12" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="blast_dagger"   filename="man_blast_dagger.elu.ani"	 				gm="1"	motion_type="12" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_drop_dagger"	filename="man_blast_drop_dagger.elu.ani"	 			gm="1"	motion_type="12" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="attack1" filename="man_sword_standshot_1.elu.ani"		gm="1"		motion_type="12" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="attack1_ret" filename="man_sword_standshot_1_return.elu.ani"	gm="1"	motion_type="12" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="attack2" filename="man_sword_standshot_2.elu.ani"				gm="1"	motion_type="12" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="attack2_ret" filename="man_sword_standshot_2_return.elu.ani"	gm="1"	motion_type="12" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="attack3" filename="man_sword_standshot_3.elu.ani"				gm="1"	motion_type="12" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="attack3_ret" filename="man_sword_standshot_3_return.elu.ani"	gm="1"	motion_type="12" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="attack4" filename="man_sword_standshot_4.elu.ani"				gm="1"	motion_type="12" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="attack_Jump" filename="man_sword_attack_jump.elu.ani"			gm="1"	motion_type="12" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="damage"  filename="man_damage.elu.ani"							gm="1"	motion_type="12" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="damage2"  filename="man_damage2.elu.ani"						gm="1"	motion_type="12" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="damage_down"  filename="man_damage_down.elu.ani"				gm="1"	motion_type="12" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="blast_airmove"	filename="man_blast_airmove_melee.elu.ani"	 		gm="1"  motion_type="12" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="login_intro"   filename="man_login_sword_intro.elu.ani"					motion_type="12" motion_loop_type="onceLowerbody" 	> </AddAnimation>
+	<AddAnimation name="login_idle"	filename="man_login_sword_idle.elu.ani"	 				motion_type="12" motion_loop_type="loop" 	> </AddAnimation>
+	<AddAnimation name="login_walk"  filename="man_login_sword_walk.elu.ani"					motion_type="12" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="taunt"   filename="man_sword_taunt.elu.ani"			gm="1"	motion_type="12" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="pit"  filename="man_pit.elu.ani"						gm="1"	motion_type="12" motion_loop_type="loop"> </AddAnimation>
+	<AddAnimation name="bow"	filename="man_sword_bow.elu.ani" 	 	gm="1"	motion_type="12" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="wave"	filename="man_sword_wave.elu.ani" 	 	gm="1"	motion_type="12" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="cry"	filename="man_sword_cry.elu.ani" 	 	gm="1"	motion_type="12" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="laugh"	filename="man_sword_laugh.elu.ani" 	 	gm="1"	motion_type="12" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance1"	filename="man_dance1.elu.ani" 		 	gm="1"	motion_type="12" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance2"	filename="man_dance2.elu.ani" 		 	gm="1"	motion_type="12" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance3"	filename="man_dance3.elu.ani" 		 	gm="1"	motion_type="12" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance4"	filename="man_dance4.elu.ani" 		 	gm="1"	motion_type="12" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="uppercut" filename="man_sword_uppercut.elu.ani"		gm="1"	motion_type="12" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="cancel"	filename="man_knife_cancel.elu.ani" 	gm="1"	motion_type="12" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="lightning"	filename="man_damage_lightning.elu.ani" 	gm="1"	motion_type="12" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="charge"	filename="man_sword_charge.elu.ani" 	gm="1"	motion_type="12" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="slash"	filename="man_sword_slash.elu.ani"			gm="1"	motion_type="12" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="jump_slash1" filename="man_sword_jump_slash1.elu.ani"		gm="1"		motion_type="12" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="jump_slash2" filename="man_sword_jump_slash2.elu.ani"		gm="1"		motion_type="12" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="guard_idle"	filename="man_sword_guard_idle.elu.ani"	 			gm="1"	motion_type="12" motion_loop_type="loop" 	> </AddAnimation>
+	<AddAnimation name="guard_block1" filename="man_sword_guard_block.elu.ani"			gm="1"	motion_type="12" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="guard_cancel"   filename="man_sword_guard_cancel.elu.ani"			gm="1"	motion_type="12" motion_loop_type="onceLowerbody" 	> </AddAnimation>
+	<AddAnimation name="stun"	filename="man_stun.elu.ani" 		 	gm="1"	motion_type="12" motion_loop_type="loop" 		> </AddAnimation>
+
+
+
+
+	<AddAnimation name="idle"	filename="man_blade_idle.elu.ani" 	 			gm="1"	motion_type="13" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="run"	 filename="man_blade_run.elu.ani"		 		gm="1"	motion_type="13" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="runB"	filename="man_blade_run_back.elu.ani"	 		gm="1"	motion_type="13" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="runW"	filename="man_run_wall_melee.elu.ani"				gm="1"	motion_type="13" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runW_downF"   filename="man_run_wall_down_meleef.elu.ani" gm="1"	motion_type="13" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runW_downB"   filename="man_run_wall_down_meleeb.elu.ani" gm="1"	motion_type="13" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runLW"   filename="man_run_Lwall_melee.elu.ani"				gm="1"	motion_type="13" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="runLW_down"   filename="man_run_Lwall_down_melee.elu.ani" 	gm="1"	motion_type="13" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runRW"   filename="man_run_Rwall_melee.elu.ani" 				gm="1"	motion_type="13" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="runRW_down"   filename="man_run_Rwall_down_melee.elu.ani" 	gm="1"	motion_type="13" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="jumpU"	filename="man_blade_jump_up.elu.ani"	 		gm="1"	motion_type="13" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="jumpD"	filename="man_blade_jump_down.elu.ani"	 	gm="1"	sound="man_jump" motion_type="13" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die"	filename="man_die.elu.ani"		gm="1"	motion_type="13" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die2" 	filename="man_die2.elu.ani"		gm="1"	motion_type="13" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die3" 	filename="man_die3.elu.ani"		gm="1"	motion_type="13" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die4" 	filename="man_die4.elu.ani"		gm="1"	motion_type="13" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="load" 	 filename="man_blade_load.elu.ani"				gm="1"	motion_type="13" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="tumbleF" filename="man_blade_ftumble.elu.ani"	 			sound="fx_dash" gm="1"	motion_type="13" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleB" filename="man_blade_btumble.elu.ani"	 	 	sound="fx_dash" gm="1"	motion_type="13" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleR" filename="man_blade_rtumble.elu.ani"	 	sound="fx_dash" gm="1"	motion_type="13" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleL" filename="man_blade_ltumble.elu.ani"	 	sound="fx_dash" gm="1"	motion_type="13" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="bind"	filename="man_knife_bind.elu.ani"	 			gm="1"	motion_type="13" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="jumpwallB"   filename="man_run_wall_down_melee.elu.ani"	gm="1"	motion_type="13" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallF"   filename="man_jump_wallB.elu.ani"			gm="1"	motion_type="13" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallL"   filename="man_jump_wallL.elu.ani"			gm="1"	motion_type="13" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallR"   filename="man_jump_wallR.elu.ani"			gm="1"	motion_type="13" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="blast"   filename="man_blast.elu.ani"	 				gm="1"	motion_type="13" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_fall"	filename="man_blast_fall.elu.ani"	 	gm="1"	motion_type="13" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_drop"	filename="man_blast_drop.elu.ani"	 	gm="1"	motion_type="13" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_stand"  filename="man_blast_stand.elu.ani"	 	gm="1"		motion_type="13" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="blast_dagger"   filename="man_blast_dagger.elu.ani"	 				gm="1"	motion_type="13" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_drop_dagger"	filename="man_blast_drop_dagger.elu.ani"	 			gm="1"	motion_type="13" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="attack1" filename="man_blade_standshot_1.elu.ani"		gm="1"		motion_type="13" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="attack1_ret" filename="man_blade_standshot_1_return.elu.ani"	gm="1"	motion_type="13" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="attack2" filename="man_blade_standshot_2.elu.ani"				gm="1"	motion_type="13" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="attack2_ret" filename="man_blade_standshot_2_return.elu.ani"	gm="1"	motion_type="13" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="attack3" filename="man_blade_standshot_3.elu.ani"				gm="1"	motion_type="13" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="attack3_ret" filename="man_blade_standshot_3_return.elu.ani"	gm="1"	motion_type="13" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="attack4" filename="man_blade_standshot_4.elu.ani"				gm="1"	motion_type="13" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="attack_Jump" filename="man_blade_attack_jump.elu.ani"			gm="1"	motion_type="13" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="damage"  filename="man_damage.elu.ani"							gm="1"	motion_type="13" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="damage2"  filename="man_damage2.elu.ani"						gm="1"	motion_type="13" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="damage_down"  filename="man_damage_down.elu.ani"				gm="1"	motion_type="13" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="guard_start"   filename="man_blade_guard_start2.elu.ani"				gm="1"	motion_type="13" motion_loop_type="onceLowerbody" 	> </AddAnimation>
+	<AddAnimation name="guard_idle"	filename="man_knife_guard_idle.elu.ani"	 			gm="1"	motion_type="13" motion_loop_type="loop" 	> </AddAnimation>
+	<AddAnimation name="guard_block1" filename="man_knife_guard_block_1.elu.ani"			gm="1"	motion_type="13" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="guard_block1_ret" filename="man_knife_guard_block_1_return.elu.ani"	gm="1"	motion_type="13" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="guard_block2" filename="man_knife_guard_block_2.elu.ani"			gm="1"	motion_type="13" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="guard_cancel"   filename="man_blade_guard_cancel.elu.ani"			gm="1"	motion_type="13" motion_loop_type="onceLowerbody" 	> </AddAnimation>
+	<AddAnimation name="blast_airmove"	filename="man_blast_airmove_melee.elu.ani"	 		gm="1"  motion_type="13" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="login_intro"   filename="man_login_blade_intro.elu.ani"					motion_type="13" motion_loop_type="onceLowerbody" 	> </AddAnimation>
+	<AddAnimation name="login_idle"	filename="man_login_blade_idle.elu.ani"	 				motion_type="13" motion_loop_type="loop" 	> </AddAnimation>
+	<AddAnimation name="login_walk"  filename="man_login_blade_walk.elu.ani"					motion_type="13" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="taunt"   filename="man_blade_taunt.elu.ani"			gm="1"	motion_type="13" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="pit"  filename="man_pit.elu.ani"						gm="1"	motion_type="13" motion_loop_type="loop"> </AddAnimation>
+	<AddAnimation name="bow"	filename="man_blade_bow.elu.ani" 	 	gm="1"	motion_type="13" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="wave"	filename="man_blade_wave.elu.ani" 	 	gm="1"	motion_type="13" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="cry"	filename="man_blade_cry.elu.ani" 	 	gm="1"	motion_type="13" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="laugh"	filename="man_blade_laugh.elu.ani" 	 	gm="1"	motion_type="13" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance1"	filename="man_dance1.elu.ani" 		 	gm="1"	motion_type="13" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance2"	filename="man_dance2.elu.ani" 		 	gm="1"	motion_type="13" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance3"	filename="man_dance3.elu.ani" 		 	gm="1"	motion_type="13" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance4"	filename="man_dance4.elu.ani" 		 	gm="1"	motion_type="13" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="uppercut" filename="man_blade_uppercut.elu.ani"		gm="1"	motion_type="13" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="cancel"	filename="man_knife_cancel.elu.ani" 	gm="1"	motion_type="13" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="charge"	filename="man_blade_charge.elu.ani" 	gm="1"	motion_type="13" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="slash"	filename="man_blade_slash.elu.ani"			gm="1"	motion_type="13" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="jump_slash1" filename="man_blade_jump_slash1.elu.ani"		gm="1"		motion_type="13" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="jump_slash2" filename="man_blade_jump_slash2.elu.ani"		gm="1"		motion_type="13" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="lightning"	filename="man_damage_lightning.elu.ani" 	gm="1"	motion_type="13" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="stun"	filename="man_stun.elu.ani" 		 	gm="1"	motion_type="13" motion_loop_type="loop" 		> </AddAnimation>
+
+
+
+	<AddAnimation name="idle"	filename="man_2hdagger_idle.elu.ani" 	 		gm="1"		motion_type="14" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="run"	 filename="man_2hdagger_run.elu.ani"		 		gm="1"		motion_type="14" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="runB"	filename="man_2hdagger_run_back.elu.ani"			gm="1"		motion_type="14" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="runW_downF"   filename="man_run_wall_down_meleef.elu.ani" gm="1"	motion_type="14" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runW_downB"   filename="man_run_wall_down_meleeb.elu.ani" gm="1"	motion_type="14" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runW_down"   filename="man_run_wall_down_melee.elu.ani" 		gm="1"		motion_type="14" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runLW"   filename="man_run_Lwall_melee.elu.ani"				gm="1"		motion_type="14" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="runLW_down"   filename="man_run_Lwall_down_melee.elu.ani" 	gm="1"		motion_type="14" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runRW"   filename="man_run_Rwall_melee.elu.ani"				gm="1"		motion_type="14" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="runRW_down"   filename="man_run_Rwall_down_melee.elu.ani" 	gm="1"		motion_type="14" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="jumpU"	filename="man_2hdagger_jump_up.elu.ani"	 		gm="1"		motion_type="14" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="jumpD"	filename="man_2hdagger_jump_down.elu.ani"	 	gm="1"		sound="man_jump" motion_type="14" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="attack1" filename="man_2hdagger_standshot_1.elu.ani"		gm="1"		motion_type="14" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="attack1_ret" filename="man_2hdagger_standshot_1_return.elu.ani"		gm="1"		motion_type="14" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="attack2" filename="man_2hdagger_standshot_2.elu.ani"		gm="1"		motion_type="14" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="attack_Jump" filename="man_2hdagger_attack_jump.elu.ani"			gm="1"	motion_type="14" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="die"	filename="man_die.elu.ani"		gm="1"	motion_type="14" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die2" 	filename="man_die2.elu.ani"		gm="1"	motion_type="14" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die3" 	filename="man_die3.elu.ani"		gm="1"	motion_type="14" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die4" 	filename="man_die4.elu.ani"		gm="1"	motion_type="14" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="tumbleF" filename="man_dagger_tumble.elu.ani"		sound="fx_dash" gm="1"		motion_type="14" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="tumbleB" filename="man_dagger_tumble_back.elu.ani"		sound="fx_dash" gm="1"		motion_type="14" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="tumbleL" filename="man_dagger_tumble_Lside.elu.ani"		sound="fx_dash" gm="1"		motion_type="14" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="tumbleR" filename="man_dagger_tumble_Rside.elu.ani"		sound="fx_dash" gm="1"		motion_type="14" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast"   filename="man_blast.elu.ani"	 				gm="1"		motion_type="14" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_fall"	filename="man_blast_fall.elu.ani"	 	gm="1"	  motion_type="14" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_drop"	filename="man_blast_drop.elu.ani"	 	gm="1"	  motion_type="14" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_stand"  filename="man_blast_stand.elu.ani"	 	gm="1"	  motion_type="14" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="blast_dagger"   filename="man_blast_dagger.elu.ani"	 				gm="1"	motion_type="14" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_drop_dagger"	filename="man_blast_drop_dagger.elu.ani"	 			gm="1"	motion_type="14" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="jumpwallB"   filename="man_run_wall_down_melee.elu.ani"	 	gm="1"		motion_type="14" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="jumpwallF"  filename="man_jump_wallB.elu.ani"	 		gm="1"		motion_type="14" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="jumpwallL"   filename="man_jump_wallL.elu.ani"			gm="1"		motion_type="14" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallR"   filename="man_jump_wallR.elu.ani"			gm="1"		motion_type="14" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="load"  filename="man_2hdagger_load.elu.ani"	 			gm="1"		motion_type="14" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="bind"	filename="man_knife_bind.elu.ani"	 			gm="1"	motion_type="14" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="damage"  filename="man_damage.elu.ani"					gm="1"		motion_type="14" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="damage2"  filename="man_damage2.elu.ani"				gm="1"		motion_type="14" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="damage_down"  filename="man_damage_down.elu.ani"		gm="1"		motion_type="14" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="blast_airmove"	filename="man_blast_airmove_melee.elu.ani"	gm="1" 		motion_type="14" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="login_intro"   filename="man_login_dagger_intro.elu.ani"		motion_type="14" motion_loop_type="onceLowerbody" 	> </AddAnimation>
+	<AddAnimation name="login_idle"	filename="man_login_dagger_idle.elu.ani"	 		motion_type="14" motion_loop_type="loop" 	> </AddAnimation>
+	<AddAnimation name="login_walk"  filename="man_login_dagger_walk.elu.ani"			motion_type="14" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="taunt"  filename="man_2hdagger_taunt.elu.ani"			gm="1"  motion_type="14" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="pit"  filename="man_pit.elu.ani"						gm="1"	motion_type="14" motion_loop_type="loop"> </AddAnimation>
+	<AddAnimation name="bow"	filename="man_2hdagger_bow.elu.ani" 	 	gm="1"	motion_type="14" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="wave"	filename="man_2hdagger_wave.elu.ani" 	 	gm="1"	motion_type="14" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="cry"	filename="man_2hdagger_cry.elu.ani" 	 	gm="1"	motion_type="14" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="laugh"	filename="man_2hdagger_laugh.elu.ani" 	 	gm="1"	motion_type="14" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance1"	filename="man_dance1.elu.ani" 		 	gm="1"	motion_type="13" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance2"	filename="man_dance2.elu.ani" 		 	gm="1"	motion_type="13" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance3"	filename="man_dance3.elu.ani" 		 	gm="1"	motion_type="13" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance4"	filename="man_dance4.elu.ani" 		 	gm="1"	motion_type="13" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="uppercut" filename="man_2hdagger_uppercut.elu.ani"		gm="1"	motion_type="14" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="cancel"	filename="man_knife_cancel.elu.ani" 	gm="1"	motion_type="14" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="lightning"	filename="man_damage_lightning.elu.ani" 	gm="1"	motion_type="14" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="guard_start"   filename="man_2hdagger_guard_start.elu.ani"				gm="1"	motion_type="14" motion_loop_type="onceLowerbody" 	> </AddAnimation>
+	<AddAnimation name="guard_idle"	filename="man_knife_guard_idle.elu.ani"	 			gm="1"	motion_type="14" motion_loop_type="loop" 	> </AddAnimation>
+	<AddAnimation name="guard_block1" filename="man_knife_guard_block_1.elu.ani"			gm="1"	motion_type="14" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="guard_block1_ret" filename="man_knife_guard_block_1_return.elu.ani"	gm="1"	motion_type="14" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="guard_block2" filename="man_knife_guard_block_2.elu.ani"			gm="1"	motion_type="14" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="guard_cancel"   filename="man_2hdagger_guard_cancel.elu.ani"			gm="1"	motion_type="14" motion_loop_type="onceLowerbody" 	> </AddAnimation>
+	<AddAnimation name="stun"	filename="man_stun.elu.ani" 		 	gm="1"	motion_type="14" motion_loop_type="loop" 		> </AddAnimation>
+
+	
+	<AddAnimation name="idle"    filename="man_knife_idle.elu.ani" 	 			gm="1"	motion_type="15" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="run"     filename="man_spycase_run.elu.ani"		 		gm="1"	motion_type="15" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="runB"    filename="man_knife_run_back.elu.ani"	 		gm="1"	motion_type="15" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="runW"    filename="man_run_wall_melee.elu.ani"				gm="1"	motion_type="15" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runW_downF"   filename="man_run_wall_down_meleef.elu.ani" gm="1"	motion_type="15" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runW_downB"   filename="man_run_wall_down_meleeb.elu.ani" gm="1"	motion_type="15" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runLW"   filename="man_run_Lwall_melee.elu.ani"				gm="1"	motion_type="15" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="runLW_down"   filename="man_run_Lwall_down_melee.elu.ani" 	gm="1"	motion_type="15" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="runRW"   filename="man_run_Rwall_melee.elu.ani" 				gm="1"	motion_type="15" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="runRW_down"   filename="man_run_Rwall_down_melee.elu.ani" 	gm="1"	motion_type="15" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="jumpU"    filename="man_knife_jump_up.elu.ani"	 		gm="1"	motion_type="15" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="jumpD"    filename="man_knife_jump_down.elu.ani"	 	gm="1"	sound="man_jump" motion_type="15" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="bind"    filename="man_knife_bind.elu.ani"	 			gm="1"	motion_type="15" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die"	filename="man_die.elu.ani"		gm="1"	motion_type="15" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die2" 	filename="man_die2.elu.ani"		gm="1"	motion_type="15" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die3" 	filename="man_die3.elu.ani"		gm="1"	motion_type="15" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="die4" 	filename="man_die4.elu.ani"		gm="1"	motion_type="15" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="load" 	 filename="man_knife_load.elu.ani"				gm="1"	motion_type="15" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="tumbleF" filename="man_knife_dash.elu.ani"	 			sound="fx_dash" gm="1"	motion_type="15" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleB" filename="man_knife_dash_back.elu.ani"	 	 	sound="fx_dash" gm="1"	motion_type="15" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleR" filename="man_knife_dash_Rside.elu.ani"	 	sound="fx_dash" gm="1"	motion_type="15" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="tumbleL" filename="man_knife_dash_Lside.elu.ani"	 	sound="fx_dash" gm="1"	motion_type="15" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="jumpwallB"   filename="man_run_wall_down_melee.elu.ani"	gm="1"	motion_type="15" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallF"   filename="man_jump_wallB.elu.ani"			gm="1"	motion_type="15" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallL"   filename="man_jump_wallL.elu.ani"			gm="1"	motion_type="15" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="jumpwallR"   filename="man_jump_wallR.elu.ani"			gm="1"	motion_type="15" motion_loop_type="onceidle" 		> </AddAnimation>
+	<AddAnimation name="blast"   filename="man_blast.elu.ani"	 	            gm="1"    motion_type="15" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_fall"    filename="man_blast_fall.elu.ani"	 	gm="1"    motion_type="15" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_drop"    filename="man_blast_drop.elu.ani"	 	gm="1"    motion_type="15" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_stand"  filename="man_blast_stand.elu.ani"	 	gm="1"		motion_type="15" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="blast_dagger"   filename="man_blast_dagger.elu.ani"	 				gm="1"	motion_type="15" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="blast_drop_dagger"    filename="man_blast_drop_dagger.elu.ani"	 			gm="1"	motion_type="15" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="attack1" filename="man_spycase_standshot_1.elu.ani"		gm="1"		motion_type="15" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="attack1_ret" filename="man_spycase_standshot_1_return.elu.ani"	gm="1"	motion_type="15" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="attack2" filename="man_spycase_standshot_2.elu.ani"				gm="1"	motion_type="15" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="attack2_ret" filename="man_spycase_standshot_2_return.elu.ani"	gm="1"	motion_type="15" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="attack_Jump" filename="man_spycase_attack_jump.elu.ani"			gm="1"	motion_type="15" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="uppercut" filename="man_spycase_smash.elu.ani"					gm="1"	motion_type="15" motion_loop_type="onceLowerbody"> </AddAnimation>
+	<AddAnimation name="damage"  filename="man_damage.elu.ani"							gm="1"	motion_type="15" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="damage2"  filename="man_damage2.elu.ani"						gm="1"	motion_type="15" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="damage_down"  filename="man_damage_down.elu.ani"				gm="1"	motion_type="15" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="blast_airmove"    filename="man_blast_airmove_melee.elu.ani"	 		gm="1"  motion_type="15" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="login_intro"   filename="man_login_knife_intro.elu.ani"	        		motion_type="15" motion_loop_type="onceLowerbody" 	> </AddAnimation>
+	<AddAnimation name="login_idle"    filename="man_login_knife_idle.elu.ani"	 				motion_type="15" motion_loop_type="loop" 	> </AddAnimation>
+	<AddAnimation name="login_walk"  filename="man_login_knife_walk.elu.ani"					motion_type="15" motion_loop_type="lastframe" 	> </AddAnimation>
+	<AddAnimation name="guard_start"   filename="man_knife_guard_start2.elu.ani"				gm="1"	motion_type="15" motion_loop_type="onceLowerbody" 	> </AddAnimation>
+	<AddAnimation name="guard_idle"    filename="man_spycase_guard_idle.elu.ani"	 			gm="1"	motion_type="15" motion_loop_type="loop" 	> </AddAnimation>
+	<AddAnimation name="guard_block1" filename="man_spycase_guard_block_1.elu.ani"			gm="1"	motion_type="15" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="guard_block1_ret" filename="man_knife_guard_block_1_return.elu.ani"	gm="1"	motion_type="15" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="guard_block2" filename="man_spycase_guard_block_1.elu.ani"			gm="1"	motion_type="15" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="guard_cancel"   filename="man_knife_guard_cancel.elu.ani"			gm="1"	motion_type="15" motion_loop_type="onceLowerbody" 	> </AddAnimation>
+	<AddAnimation name="taunt"   filename="man_knife_taunt.elu.ani"			gm="1"	motion_type="15" motion_loop_type="onceidle" 	> </AddAnimation>
+	<AddAnimation name="pit"  filename="man_pit.elu.ani"						gm="1"	motion_type="15" motion_loop_type="loop"> </AddAnimation>
+	<AddAnimation name="bow"	filename="man_knife_bow.elu.ani" 	 	gm="1"	motion_type="15" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="wave"	filename="man_knife_wave.elu.ani" 	 	gm="1"	motion_type="15" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="cry"	filename="man_knife_cry.elu.ani" 	 	gm="1"	motion_type="15" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="laugh"	filename="man_knife_laugh.elu.ani" 	 	gm="1"	motion_type="15" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance1"	filename="man_dance1.elu.ani" 		 	gm="1"	motion_type="13" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance2"	filename="man_dance2.elu.ani" 		 	gm="1"	motion_type="13" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance3"	filename="man_dance3.elu.ani" 		 	gm="1"	motion_type="13" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="dance4"	filename="man_dance4.elu.ani" 		 	gm="1"	motion_type="13" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="cancel"	filename="man_knife_cancel.elu.ani" 	gm="1"	motion_type="15" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="charge"	filename="man_knife_charge.elu.ani" 	gm="1"	motion_type="15" motion_loop_type="lastframe" 		> </AddAnimation>
+	<AddAnimation name="slash"	filename="man_knife_slash.elu.ani"			gm="1"	motion_type="15" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="jump_slash1" filename="man_knife_jump_slash1.elu.ani"		gm="1"		motion_type="15" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="jump_slash2" filename="man_knife_jump_slash2.elu.ani"		gm="1"		motion_type="15" motion_loop_type="lastframe"> </AddAnimation>
+	<AddAnimation name="lightning"	filename="man_damage_lightning.elu.ani" 	gm="1"	motion_type="15" motion_loop_type="loop" 		> </AddAnimation>
+	<AddAnimation name="stun"	filename="man_stun.elu.ani" 		 	gm="1"	motion_type="15" motion_loop_type="loop" 		> </AddAnimation>
+
+</xml>

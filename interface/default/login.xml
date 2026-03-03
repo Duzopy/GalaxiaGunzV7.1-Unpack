@@ -1,0 +1,256 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<XML ID="Login">
+	<Schema xmlns="MaietData" xmlns:dt="MaietDataTypes" />
+
+<!--
+   Login 윈도우   
+   Last Update : 29.OCT.2004
+   Editor      : Lim Dong Hwan
+-->
+
+
+<!-- 프레임 생성 : Login -->
+	<FRAME item="Login">
+		<FRAMELOOK>NullFrameLook</FRAMELOOK>
+		<BOUNDS>
+			<X>0</X>
+			<Y>0</Y>
+			<W>800</W>
+			<H>600</H>
+		</BOUNDS>
+		<TITLEBAR>false</TITLEBAR>
+		<RESIZABLE>false</RESIZABLE>
+		<FOCUSABLE>false</FOCUSABLE>
+		<VISIBLE>false</VISIBLE>
+	</FRAME>
+
+	
+<!-- Picture : 배경 이미지 -->
+	<PICTURE item="Login_BackgrdImg" parent="Login">
+		<BOUNDS>
+			<X>0</X>
+			<Y>0</Y>
+			<W>800</W>
+			<H>600</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP></BITMAP>
+	</PICTURE>
+
+<!-- LABEL : 연결중 -->
+<!--	<LABEL item="Login_ConnectingMsg" parent="Login">
+		<FONT>FONTb5b</FONT>
+		<TEXTCOLOR>
+			<R>0</R>
+			<G>255</G>
+			<B>0</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>200</X>
+			<Y>280</Y>
+			<W>400</W>
+			<H>25</H>
+		</BOUNDS>
+		<STRETCH/>
+		<VISIBLE>false</VISIBLE>
+		<TEXT></TEXT>
+	</LABEL>-->
+		
+	 <ANIMATION item="Login_ConnectingMsg" parent="Login">
+		<PLAYMODE>repetition</PLAYMODE>
+		<ANIMTEMPLATE>NewConnect</ANIMTEMPLATE>
+		<BOUNDS>
+			<X>0</X>
+			<Y>0</Y>
+			<W>136</W>
+			<H>134</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>center</HALIGN>
+			<VALIGN>center</VALIGN>
+		</ALIGN>
+		<VISIBLE>true</VISIBLE>
+	</ANIMATION>
+
+<!-- 프레임 생성 : LoginFrame -->
+	<PICTURE item="LoginFrame" parent="Login">
+		<BOUNDS>
+			<X>0</X>
+			<Y>0</Y>
+			<W>296</W>
+			<H>419</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>center</HALIGN>
+			<VALIGN>center</VALIGN>
+		</ALIGN>
+		<RESIZABLE>false</RESIZABLE>
+		<FOCUSABLE>true</FOCUSABLE>
+		<MOVABLE>true</MOVABLE>
+		<VISIBLE>false</VISIBLE>
+		<STRETCH/>
+		<BITMAP>GalaxiaLogin.png</BITMAP>
+	</PICTURE>
+	
+	<!-- SERVERVIEW : 서버 선택 -->
+	<SERVERVIEW item="SelectedServer" parent="LoginFrame">
+		<BOUNDS>
+			<X>70</X>
+			<Y>278</Y>
+			<W>300</W>
+			<H>300</H>
+		</BOUNDS>
+	</SERVERVIEW>
+
+	<EDITLOOKS>
+	  <EDITLOOK name="Transparent">
+		<!-- Sin texturas de fondo ni de borde -->
+		<Texture normal="" hover="" pressed="" disabled=""/>
+		<!-- O bien, explícitamente sin marco ni relleno -->
+		<Border thickness="0"/>
+		<Background color="0x00000000"/>
+	  </EDITLOOK>
+	</EDITLOOKS>
+
+	<EDIT item="LoginID" parent="LoginFrame">
+		<EDITLOOK>Transparent</EDITLOOK>
+		<BOUNDS>
+			<X>80</X>
+			<Y>196</Y>
+			<W>188</W>
+			<H>18</H>
+		</BOUNDS>
+		<!-- ocultamos fondo y marco -->
+		<BACKGROUND>false</BACKGROUND>
+		<BORDER>false</BORDER>
+		<TEXT></TEXT>
+		<VISIBLE>true</VISIBLE>
+	</EDIT>
+
+	<EDIT item="LoginPassword" parent="LoginFrame">
+		<EDITLOOK>Transparent</EDITLOOK>
+		<PASSWORD>true</PASSWORD>
+		<BOUNDS>
+			<X>80</X>
+			<Y>223</Y>
+			<W>188</W>
+			<H>18</H>
+		</BOUNDS>
+		<BACKGROUND>false</BACKGROUND>
+		<BORDER>false</BORDER>
+		<TEXT></TEXT>
+		<VISIBLE>true</VISIBLE>
+	</EDIT>
+	
+	<!-- REMEMBER PASSWORD -->
+	<LABEL item="Label_Password_Remember" parent="LoginFrame">
+		<FONT>FONTa10_O2Wht</FONT>
+		<TEXTCOLOR>
+			<R>200</R>
+			<G>200</G>
+			<B>200</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>60</X>
+			<Y>245</Y>
+			<W>150</W>
+			<H>22</H>
+		</BOUNDS>
+		<TEXT>Remember Password:</TEXT> <!-- TEMP -->
+		<VISIBLE>true</VISIBLE>
+	</LABEL>
+
+	<BUTTON item="LoginRememberPass" parent="LoginFrame">
+		<BUTTONLOOK>Custom1ButtonLook</BUTTONLOOK>
+		<PUSHBUTTON/>
+		<BOUNDS>
+			<X>170</X>
+			<Y>245</Y>
+			<W>130</W>
+			<H>24</H>
+		</BOUNDS>
+	</BUTTON>
+
+<!-- Label : 로그인 에러 -->
+	<LABEL item="LoginError" parent="LoginFrame">
+		<TEXTCOLOR>
+			<R>200</R>
+			<G>0</G>
+			<B>0</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>203</X>
+			<Y>430</Y>
+			<W>200</W>
+			<H>25</H>
+		</BOUNDS>
+		<TEXT></TEXT>
+	</LABEL>	
+	
+	<BUTTON item="LoginOK" parent="LoginFrame">
+		<BUTTONLOOK>DefaultButtonLook</BUTTONLOOK>
+		<BOUNDS>
+			<X>1</X>
+			<Y>1</Y>
+			<W>1</W>
+			<H>1</H>
+		</BOUNDS>
+		<DEFAULTKEY>ENTER</DEFAULTKEY>
+		<TEXT></TEXT>
+		<FOCUSABLE>FALSE</FOCUSABLE>
+	</BUTTON>
+	
+<!-- 버튼 -->
+	<!-- Button : 로그인 버튼 -->
+	<BMBUTTON item ="LoginOK" parent="LoginFrame">
+	<BUTTONLOOK>NormalBmButtonLook</BUTTONLOOK>
+		<BOUNDS>
+			<X>220</X>
+			<Y>325</Y>
+			<W>65</W>
+			<H>65</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP type="up">LEntrar_OFF.png</BITMAP>
+		<BITMAP type="over">LEntrar_ON.png</BITMAP>
+		<BITMAP type="down">LEntrar_ON.png</BITMAP>
+		<FOCUSABLE>FALSE</FOCUSABLE>
+	</BMBUTTON>
+	
+<!-- BUTTON : 종료 버튼 -->
+	<BMBUTTON item ="Exit" parent="LoginFrame">
+	<BUTTONLOOK>NormalBmButtonLook</BUTTONLOOK>
+		<BOUNDS>
+			<X>260</X>
+			<Y>115</Y>
+			<W>20</W>
+			<H>20</H>
+		</BOUNDS>
+		<STRETCH/>
+		<DEFAULTKEY>ESC</DEFAULTKEY>
+		<BITMAP type="up">LSalir_OFF.png</BITMAP>
+		<BITMAP type="over">LSalir_ON.png</BITMAP>
+		<BITMAP type="down">LSalir_ON.png</BITMAP>
+		<CONFIRMMESSAGE>Sure You Want to Close GalaxiaGunz?</CONFIRMMESSAGE>
+		<CONFIRMLOOK>DefaultFrameLook</CONFIRMLOOK>
+		<FOCUSABLE>FALSE</FOCUSABLE>
+	</BMBUTTON>	
+	
+<!-- BUTTON : 종료 버튼 -->
+	<BMBUTTON item ="LoginOptionFrame" parent="LoginFrame">
+	<BUTTONLOOK>NormalBmButtonLook</BUTTONLOOK>
+		<BOUNDS>
+			<X>235</X>
+			<Y>115</Y>
+			<W>20</W>
+			<H>20</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP type="up">LSetting_OFF.png</BITMAP>
+		<BITMAP type="over">LSetting_ON.png</BITMAP>
+		<BITMAP type="down">LSetting_ON.png</BITMAP>
+		<CONFIRMLOOK>DefaultFrameLook</CONFIRMLOOK>
+		<FOCUSABLE>FALSE</FOCUSABLE>
+	</BMBUTTON>	
+
+</XML>
